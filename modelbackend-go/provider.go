@@ -159,7 +159,13 @@ func ForwardThrough(client *http.Client, provider, upstream, apiKey, apiVersion 
 	default:
 		return 0, nil, fmt.Errorf("unknown provider %q", provider)
 	}
-	resp, err := client.Do(req)
+	// Go keeps a custom header such as x-api-key on a redirect to another
+	// host, so the key would follow it. A provider call follows no redirect.
+	noRedirectClient := *client
+	noRedirectClient.CheckRedirect = func(redirected *http.Request, _ []*http.Request) error {
+		return fmt.Errorf("the upstream redirected to %s, and a request that holds a key follows no redirect", redirected.URL.Redacted())
+	}
+	resp, err := noRedirectClient.Do(req)
 	if err != nil {
 		return 0, nil, err
 	}
