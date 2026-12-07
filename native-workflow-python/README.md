@@ -1,0 +1,252 @@
+# Native CX agents in a vision-guided host workflow
+
+Use cx-agent to read and edit a small set of files, then let a host program build
+the output, capture pictures, and start the next role. This works with an
+OpenAI-compatible vision endpoint through `backendstore`; it does not require
+agent-server, the web GUI, TinyGo, or a browser.
+
+This example provides the **one-role launcher**, not a renderer or a complete
+benchmark. A renderer, application-specific build API, reference images, and
+role prompts are supplied by the caller. The host-loop contract below explains
+how to connect them.
+
+## Version and prerequisites
+
+- Build the pinned native runtime and tools with `make cx tools` from the repo
+  root. Python 3.10+ and a POSIX host (macOS/Linux) are needed for this launcher.
+- The live workflow behind this guide used revision
+  `a1623eb839ca4b788cfbfc091aba4fe85be7702d`, including the image-root and provider
+  redirect hardening in [PR #62](https://github.com/skycoin/skycoin-cx-agents/pull/62).
+  Use that hardening for credentialed/image runs. This documentation change does
+  not duplicate those pending fixes or certify the repository's supply chain.
+- The endpoint must support images and function/tool calls. A model's display
+  name alone does not establish its actual checkpoint or vision configuration.
+- Use a full completion endpoint, such as
+  `http://127.0.0.1:8000/v1/chat/completions`, not just the server's base URL.
+
+The provider key belongs to `backendstore`. It is not part of a task, prompt,
+image, tape, or agent subprocess environment.
+
+## Run one fresh role
+
+Stage only the files this role may see. This example asks for a visual inventory;
+replace the prompt with a maker's instructions when connecting a build system.
+
+```sh
+make cx tools
+mkdir -p build/vision-inputs
+cp /path/to/reference.png build/vision-inputs/reference.png
+cat > build/vision-prompt.txt <<'EOF'
+Inspect the attached reference image. Write /spiffs/observations.txt with five
+concrete visible features, including the main parts and their relative placement.
+Do not invent exact dimensions. Then reply DONE.
+EOF
+
+# Set these to the model ID and endpoint from your inference service.
+export VISION_MODEL='your-vision-model-id'
+export VISION_UPSTREAM='http://127.0.0.1:8000/v1/chat/completions'
+# Load OPENAI_API_KEY using your normal credential mechanism; do not put it here.
+python3 native-workflow-python/role_run.py \
+  --work build/vision-run-001 \
+  --input-directory build/vision-inputs \
+  --prompt build/vision-prompt.txt \
+  --image reference.png \
+  --model "$VISION_MODEL" \
+  --upstream "$VISION_UPSTREAM"
+
+cat build/vision-run-001/spiffs/observations.txt
+cat build/vision-run-001/transcript.txt
+```
+
+For an unauthenticated local server, explicitly pass `--api-key-env ''`. For a
+different credential variable, pass its **name**, never its value. `--provider`
+also accepts `anthropic` and `openrouter`; supply the corresponding full endpoint.
+There is no automatic model/provider fallback.
+
+The work directory must not already exist. Use another one for each role call,
+including a retry. Inputs are copied into `<work>/spiffs`; input symlinks are
+rejected. Repeat `--image` in presentation order, using paths relative to the
+staged input directory. For example:
+
+```sh
+# Add these to the command above after staging these files:
+# --image reference.png --image a.png --image b.png
+```
+
+The launcher starts a loopback-only proxy with memoization disabled, runs a new
+CX process, records its calls, and shuts down the agent/proxy on completion or
+timeout. It leaves all work files for inspection. It does not enable `run_cx`
+or `check`; the model can edit files but does not execute the generated script.
+The host chooses when and where to execute it.
+
+The essential native arguments are:
+
+```text
+cx --enable=file,net,osproc --heap-max=256M --sandbox=<work> <repo>/t0-cx-agent-cx
+  ++task=<task text>
+  ++model-name=<model>
+  ++model-backend-url=http://127.0.0.1:<proxy port>
+  ++host-client-command=<absolute path to backendstore>
+  ++host-calls=record
+  ++recording-file=tape.txt
+  ++transcript-file=transcript.txt
+  ++round-timings-file=timings.txt
+  ++image-paths=/spiffs/reference.png,/spiffs/a.png,/spiffs/b.png
+```
+
+Both the process working directory and `--sandbox` are `<work>`. Agent paths such
+as `/spiffs/build.lua` refer to `<work>/spiffs/build.lua`. The posting helper also
+resolves image references from that working directory. Setting only `--sandbox`
+while launching from the repository root can therefore break image resolution.
+Use absolute executable/source paths; the launcher handles this.
+
+`--max-tokens` controls the proxy's reply-token override (default 16000 here).
+The native tape can still show the agent's original request limit: the override
+is applied at forwarding time. Sampling settings are not exposed by this launcher;
+record the actual serving settings separately. A token limit is not a dollar cap.
+
+## Host-owned maker / rater / mentor / judge loop
+
+Each call starts with empty conversation state. The host copies selected files
+into a new role sandbox; files, not a continuing chat, carry the useful history.
+
+| Role | Inputs | Output |
+| --- | --- | --- |
+| Maker | Reference, build API instructions, dimensions; later champion script, report, views, advice, private notes | `build.lua`, updated notes |
+| Rater | Reference and current build views | Defects and measurements; no fixes |
+| Mentor | Champion script, report, defects, views, prior advice/outcomes, successful lessons | At most three concrete edits |
+| Judge | Reference plus anonymous candidate views only | Winner or tie, with visible evidence |
+
+The build API should be bounded and specific to the application. For a voxel
+workflow, the host can execute a generated script inside an environment that
+exposes only approved shape/material functions. Giving the model a file-writing
+tool does not by itself make generated Lua safe to execute in an unrestricted
+engine environment.
+
+The host does the following after a maker call:
+
+1. Check that the expected script exists and, for an edit, actually changed.
+   Exit code zero alone is not task completion.
+2. Execute it through the application's build adapter. Save the build report and
+   measured bounds; check the engine's error channel.
+3. Capture fixed, fit-to-object views. Serialize captures when the renderer has
+   one shared camera. Use the same view conventions for both candidates.
+4. Run the rater in a fresh sandbox. Keep its score for diagnostics, not selection.
+5. Compare the challenger to the champion in both presentation orders, mapping
+   labels back to the physical builds before aggregating votes.
+6. Preserve every candidate and its evidence. Save the application's scene after
+   each batch. Advance the champion only on a valid comparison.
+
+For Virtual Matter, the host can create/select a world with the CLI and drive
+its own build/capture adapter through `run-lua`, `errors`, and `screenshot`:
+
+```sh
+npx -y virtualmatter@latest make 'CX experiment' ./world --track master
+```
+
+Read the generated world's `AGENTS.md` for its current engine API. In the tested
+voxel setup, a local `stage.py` plus a restricted shape kit provided the build
+adapter. Those project-specific files and reference assets are not included here.
+Do not push persistent Lua source files during a live generation loop if doing so
+resets the world's Lua state. Give every round a separate scene location/name,
+and save both voxel resources and hierarchy, not just screenshots.
+
+## Calibrate the judge before using a plateau as evidence
+
+A judge can prefer the last candidate and invent plausible reasons. Two swapped
+readings then produce a 1-1 split every round. Counting three such splits as a
+plateau can stop improvement without establishing that quality stopped improving.
+
+A useful calibration set includes:
+
+- Byte-identical candidates: expected `TIE`.
+- An intact object versus the same object missing a major part, against an intact
+  reference: expected intact object, in either order.
+- A candidate that exactly matches a rendered reference versus a different build.
+- Close real candidates, repeated with physical order and label assignment varied
+  independently. Put label Y first in some trials to separate letter preference
+  from last-position preference.
+- A direct API replay of the exact request forwarded by `backendstore`, including
+  the system prompt and sampling settings. Audit image hashes, MIME types, counts,
+  and order after expansion/translation, without logging authorization headers.
+
+In one 60-judgment experiment on a Qwen-labelled vision endpoint:
+
+| Configuration | Known-answer checks | Consistent close-pair order swaps |
+| --- | --- | --- |
+| Grouped images, CX path | 5/6 | 1/1 |
+| Byte-identical direct API replays | 4/6 | 1/1 |
+| Explicit adjacent labels, observations first, one view per candidate | 8/8 | 2/2 |
+| Same clearer format, two views per candidate | 8/8 | 0/2 |
+| One-view confirmation on a different control object and another candidate pair | 12/12 | 4/4 |
+
+The matched transport calls removed unrelated agent tools and requested temperature
+zero/top-p one on both paths. Identical requests still sometimes received different
+verdicts. The clearer format also used a short judge-specific system prompt. Thus
+this was a test of configurations, not proof that one isolated prompt change caused
+the improvement. The sample is small, the endpoint alias does not identify its
+actual checkpoint, and a one-view judge can miss defects visible from another side.
+These are reproduction notes, not a general model ranking or a guaranteed recipe.
+
+The native launcher's `++image-paths` attaches a grouped sequence of images. The
+clearer calibrated judge above was a separate **host-side direct API call** with
+interleaved text labels, not a feature added to CX by this launcher:
+
+```text
+text: REFERENCE
+image: reference
+text: Candidate X, front-left view
+image: candidate X
+text: Candidate Y, front-left view
+image: candidate Y
+text: Compare proportions/outline, parts/placement, colours/materials, then detail.
+      Ignore background, lighting and voxel stair-stepping. If visually identical,
+      return TIE. Give one short observation per candidate before WINNER and WHY.
+```
+
+Keep the maker in CX while calibrating or changing this host-side judge. Use the
+same model if the experiment is intended to be single-model; another provider is
+not needed to run these controls. Do not merely repeat a biased judge more times
+and assume a majority vote fixes it.
+
+### A stopping policy that distinguishes uncertainty from a plateau
+
+For a revised championship loop:
+
+```text
+compare challenger and champion in both orders
+if the physical winner agrees (or both return TIE):
+    challenger wins -> promote; consecutive_nonwins = 0
+    champion wins or consistent tie -> consecutive_nonwins += 1
+else:
+    mark INCONCLUSIVE; retry one complete swapped pair with relabelled candidates
+    if still inconsistent -> stop with JUDGE_UNRELIABLE
+    do not increment the quality-plateau counter for the inconclusive pair
+stop on three consecutive consistent non-wins -> PLATEAU
+```
+
+Keep model/build errors, budget exhaustion, round limits, and unreliable judging
+as distinct stop reasons. Put a bounded retry policy on model calls. Declare the
+spend limit before a batch when prices are available; otherwise report unknown
+cost and enforce the agreed call/round constraints rather than claiming it was free.
+
+## Evidence and local verification
+
+Each launch writes `spiffs/`, `tape.txt`, `transcript.txt`, `timings.txt`, stdout,
+stderr, the proxy log/address, and `run.json`. Tapes record image digests, not a
+portable copy of image bytes: preserve the corresponding input files as well.
+Treat prompts and transcripts as private experiment artifacts; inspect/redact them
+before publishing. Record the repo revision, native binary hashes, model/serving
+configuration, role prompts, images, votes, elapsed time, token usage, and stop reason.
+
+Run the local smoke test after building:
+
+```sh
+python3 native-workflow-python/smoke_test.py
+```
+
+It uses a loopback fake provider, not a paid model. It checks image expansion,
+provider authentication, native file-tool execution, recordings, proxy shutdown,
+refusal to overwrite a run, rejection of symlink inputs, and exclusion of provider
+credentials from the agent environment and saved artifacts. It does not assess
+vision-model quality or reproduce an application-specific scene benchmark.
