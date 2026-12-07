@@ -188,6 +188,12 @@ the improvement. The sample is small, the endpoint alias does not identify its
 actual checkpoint, and a one-view judge can miss defects visible from another side.
 These are reproduction notes, not a general model ranking or a guaranteed recipe.
 
+A subsequent fresh locker build passed its first comparison but failed order
+consistency on the next challenger, including a complete relabelled retry pair.
+The host stopped the remaining queue as `JUDGE_UNRELIABLE`. Passing the small
+calibration set therefore did not establish reliable judging on new props; keep
+the order-consistency check active throughout the real generation loop.
+
 The native launcher's `++image-paths` attaches a grouped sequence of images. The
 clearer calibrated judge above was a separate **host-side direct API call** with
 interleaved text labels, not a feature added to CX by this launcher:
