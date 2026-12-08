@@ -17,8 +17,9 @@ how to connect them.
 - The live workflow behind this guide used revision
   `a1623eb839ca4b788cfbfc091aba4fe85be7702d`, including the image-root and provider
   redirect hardening in [PR #62](https://github.com/skycoin/skycoin-cx-agents/pull/62).
-  Use that hardening for credentialed/image runs. This documentation change does
-  not duplicate those pending fixes or certify the repository's supply chain.
+  That hardening was merged as `1f08b00ec85812d1e78bf8e2cdd2f2e552f07a2b`.
+  Use a revision containing it for credentialed/image runs. This documentation
+  change does not certify the repository's supply chain.
 - The endpoint must support images and function/tool calls. A model's display
   name alone does not establish its actual checkpoint or vision configuration.
 - Use a full completion endpoint, such as
@@ -150,6 +151,10 @@ adapter. Those project-specific files and reference assets are not included here
 Do not push persistent Lua source files during a live generation loop if doing so
 resets the world's Lua state. Give every round a separate scene location/name,
 and save both voxel resources and hierarchy, not just screenshots.
+Reuse the same world for subsequent experiments: allocate another labelled row,
+with columns for rounds. Keep the model/configuration, outcome, champion, and
+stop reason in an inspectable panel. Hide experiment labels during judge captures
+and restore them in a `finally` block so they cannot reveal which build is newer.
 
 ## Calibrate the judge before using a plateau as evidence
 
@@ -235,6 +240,67 @@ Keep model/build errors, budget exhaustion, round limits, and unreliable judging
 as distinct stop reasons. Put a bounded retry policy on model calls. Declare the
 spend limit before a batch when prices are available; otherwise report unknown
 cost and enforce the agreed call/round constraints rather than claiming it was free.
+
+### Recovery with pointwise and physical checks
+
+A follow-up used the same Qwen-labelled endpoint for every model role. It replaced
+X/Y selection with independent `PASS`, `FAIL`, or `UNCERTAIN` readings of fixed
+criteria, repeated three times on identical images. A candidate gained only if it
+fixed at least one resolved criterion without regressing another. Mixed tradeoffs
+and inconsistent readings stopped the loop instead of advancing the plateau
+counter. The free-form rater score still did not select winners.
+
+This reduced some failures but did not make visual judgments trustworthy:
+
+- A broad checklist passed its first-view gate and failed its second-view gate.
+- Close-ups passed six known four-versus-five vent-count readings, but a compound
+  pitcher criterion consistently called a closed cap open.
+- Atomic questions with positive/negative controls passed all 24 known-answer
+  readings. Fresh generated candidates nevertheless produced contradictions
+  about the same pitcher opening, bench division, and shelf height.
+
+The next configuration measured those physical predicates in the actual voxel
+scene. Six positive/negative controls qualified the measurements before they were
+used for selection. Source inspection located the features; ray hits on built
+geometry supplied the evidence. Unsupported shapes, missing probes, and boundary
+measurements remained uncertain. Physical rules replaced the relevant visual
+predicates for **every** candidate, including candidates where Qwen consistently
+gave the wrong answer. All other judgments remained Qwen calls.
+
+That hybrid loop obtained a verified improvement: the mentor described an interior
+cavity cut, the maker applied it, and measured pitcher depth changed from zero to
+more than 3 cm. No model geometry was manually repaired. This demonstrates that a
+native CX/Qwen loop can make and verify a constrained physical correction; it does
+not establish reliable open-ended visual optimization. An independent inspection
+also found a substantial tabletop gap that the visual checklist repeatedly passed.
+
+A separately qualified revision added physical tabletop coverage at the task's
+specified dimensions, using complete-surface and narrow-strip controls. It also
+repaired host memory: the mentor now received prior **advice as well as outcomes**,
+and only the effective checklist rather than contradictory superseded readings.
+The next Qwen mentor identified a plank-spacing bug, and the maker rebuilt the
+missing surface. This illustrates why evaluator coverage and useful edit history
+must be checked before interpreting repeated nonwins as a model's quality limit.
+Preserve earlier states when changing this configuration; do not relabel their
+results as successful runs of the revised method.
+
+For application-specific physical predicates, validate the measurements on known
+good and bad fixtures, freeze tolerances before the generation run, and retain raw
+visual readings separately from the effective verdict. Give the mentor a concise
+effective checklist and relevant physical evidence; contradictory superseded
+readings can distract it. Do not silently add criteria or change thresholds until
+a run appears to pass. Preserve the failed configuration and qualify the next one
+separately. A three-nonwin stop under a coarse checklist is an
+`EVALUATOR_RESOLUTION_PLATEAU`, not proof that visual quality has stopped improving.
+
+These are application-specific host policies, not features of `role_run.py`.
+Passing synthetic controls is necessary evidence but does not establish that the
+judge generalizes to new generated geometry. Record the actual served checkpoint,
+vision processor, quantization, prompt template, and sampling settings when the
+inference operator makes them available; an endpoint alias alone is insufficient.
+Include failed edits and their reasons in the mentor's history, and detect exact
+repeated candidates. Repeating an unsuccessful edit because the host omitted its
+history is evidence of a search defect, not three independent quality comparisons.
 
 ## Evidence and local verification
 
