@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: generate cx cx-opcount cx-wasm tools webgui webgui-check deskrunner server vet test-go test test-wasm test-tui replay replay-results check-names check help
+.PHONY: generate cx cx-opcount cx-wasm tools workflow webgui webgui-check deskrunner server vet test-go test test-wasm test-tui replay replay-results check-names check help
 
 export GOWORK := off
 BUILD := build/microagents
@@ -18,6 +18,9 @@ cx-wasm: ## Build cx for js/wasm at the pinned version into build/microagents/cx
 tools: ## Build backendstore and codingbench (one program) into build/microagents
 	go build -o $(BUILD)/backendstore ./microagents-cx.tools
 	cp $(BUILD)/backendstore $(BUILD)/codingbench
+
+workflow: ## Build the native role launcher into build/microagents/cx-role (macOS/Linux)
+	go build -o $(BUILD)/cx-role ./native-workflow-main-go
 
 webgui: ## Build the web GUI with TinyGo into agentserver-go/webgui/agent-server.wasm.gz, committed and built into the server
 	mkdir -p build
@@ -43,7 +46,7 @@ vet: ## Run go vet on the module, and on the web GUI and the desk cx runner for 
 	go vet ./...
 	GOOS=js GOARCH=wasm go vet ./agent-server-webgui-main-go ./t1-cx-tools-deskrunner
 
-test-go: cx ## Run the Go tests of backendstore and codingbench, with the pinned cx for the harness tests
+test-go: cx tools ## Run Go tests, including native role integration with the pinned cx and backendstore
 	go test ./...
 
 test: ## Run every agent test with run-tests.sh on native cx (CX= or SKYCOIN_CX_DIR= name another cx)

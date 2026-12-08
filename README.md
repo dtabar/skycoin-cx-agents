@@ -4,10 +4,10 @@ New here? [cx-agent-and-web-gui-guide.txt](cx-agent-and-web-gui-guide.txt)
 shows step by step how to build the agents, start the agent-server web
 GUI and do a first run of cx-agent for free.
 
-[Native vision workflows](native-workflow-python/README.md) shows how to use
+[Native vision workflows](native-workflow-main-go/README.md) shows how to use
 cx-agent with an OpenAI-compatible vision model, fresh role sandboxes, and a
 host-owned build/screenshot loop, without the web GUI. It includes a runnable
-Python launcher and guidance for calibrating a model that judges its own work.
+Go launcher and guidance for calibrating a model that judges its own work.
 
 cx-agent, the primary agent, a coding agent of our own written in CX in
 t0-cx-agent-cx. agent-server and its web GUI run it by default. Beside it are

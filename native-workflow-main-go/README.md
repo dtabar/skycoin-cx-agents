@@ -12,8 +12,9 @@ how to connect them.
 
 ## Version and prerequisites
 
-- Build the pinned native runtime and tools with `make cx tools` from the repo
-  root. Python 3.10+ and a POSIX host (macOS/Linux) are needed for this launcher.
+- Build the pinned native runtime and tools with `make cx tools workflow` from the repo
+  root, using the Go version in `go.mod` on macOS or Linux. The launcher uses only
+  the Go standard library; Python is not required.
 - The live workflow behind this guide used revision
   `a1623eb839ca4b788cfbfc091aba4fe85be7702d`, including the image-root and provider
   redirect hardening in [PR #62](https://github.com/skycoin/skycoin-cx-agents/pull/62).
@@ -34,7 +35,7 @@ Stage only the files this role may see. This example asks for a visual inventory
 replace the prompt with a maker's instructions when connecting a build system.
 
 ```sh
-make cx tools
+make cx tools workflow
 mkdir -p build/vision-inputs
 cp /path/to/reference.png build/vision-inputs/reference.png
 cat > build/vision-prompt.txt <<'EOF'
@@ -47,7 +48,7 @@ EOF
 export VISION_MODEL='your-vision-model-id'
 export VISION_UPSTREAM='http://127.0.0.1:8000/v1/chat/completions'
 # Load OPENAI_API_KEY using your normal credential mechanism; do not put it here.
-python3 native-workflow-python/role_run.py \
+./build/microagents/cx-role \
   --work build/vision-run-001 \
   --input-directory build/vision-inputs \
   --prompt build/vision-prompt.txt \
@@ -64,10 +65,17 @@ different credential variable, pass its **name**, never its value. `--provider`
 also accepts `anthropic` and `openrouter`; supply the corresponding full endpoint.
 There is no automatic model/provider fallback.
 
+`cx-role` finds the repository above its executable or current directory; pass
+`--repository /absolute/path/to/skycoin-cx-agents` when installed elsewhere.
+This replaces the former `native-workflow-python/role_run.py`: the flags and
+artifact names are retained. The separate application-specific Python experiments
+are not part of this launcher port.
+
 The work directory must not already exist. Use another one for each role call,
 including a retry. Inputs are copied into `<work>/spiffs`; input symlinks are
-rejected. Repeat `--image` in presentation order, using paths relative to the
-staged input directory. For example:
+rejected, as are sockets, pipes, and other nonregular files. Keep the work
+directory outside the input directory. Repeat `--image` in presentation order,
+using paths relative to the staged input directory. For example:
 
 ```sh
 # Add these to the command above after staging these files:
@@ -75,8 +83,15 @@ staged input directory. For example:
 ```
 
 The launcher starts a loopback-only proxy with memoization disabled, runs a new
-CX process, records its calls, and shuts down the agent/proxy on completion or
-timeout. It leaves all work files for inspection. It does not enable `run_cx`
+CX process, records its calls, and shuts down the agent/proxy on completion,
+timeout, or cancellation (Ctrl-C/SIGTERM), including their child processes.
+`--timeout` defaults to 1800 seconds for CX, after proxy startup (which has its own
+10-second limit). Exit codes are 124 for a role timeout, 130 for cancellation
+during the role, or the native agent's exit code. A created work directory retains
+`run.json` even on failure, with an additional `status` field (`finished`, `failed`,
+`timeout`, or `cancelled`); `finished` means the process exited, so check `exit_code`
+as well. A failed launch may have only some of the artifacts listed below.
+It leaves all work files for inspection. It does not enable `run_cx`
 or `check`; the model can edit files but does not execute the generated script.
 The host chooses when and where to execute it.
 
@@ -299,7 +314,7 @@ a run appears to pass. Preserve the failed configuration and qualify the next on
 separately. A three-nonwin stop under a coarse checklist is an
 `EVALUATOR_RESOLUTION_PLATEAU`, not proof that visual quality has stopped improving.
 
-These are application-specific host policies, not features of `role_run.py`.
+These are application-specific host policies, not features of `cx-role`.
 Passing synthetic controls is necessary evidence but does not establish that the
 judge generalizes to new generated geometry. Record the actual served checkpoint,
 vision processor, quantization, prompt template, and sampling settings when the
@@ -320,11 +335,14 @@ configuration, role prompts, images, votes, elapsed time, token usage, and stop 
 Run the local smoke test after building:
 
 ```sh
-python3 native-workflow-python/smoke_test.py
+go test -race -v ./native-workflow-main-go
 ```
 
-It uses a loopback fake provider, not a paid model. It checks image expansion,
-provider authentication, native file-tool execution, recordings, proxy shutdown,
-refusal to overwrite a run, rejection of symlink inputs, and exclusion of provider
-credentials from the agent environment and saved artifacts. It does not assess
+Build `make cx tools` first: native integration cases skip if either executable
+is missing. `make test-go` builds both prerequisites before running the module
+tests, so CI exercises the native launcher too. The launcher tests use a loopback fake provider, not a paid model. They check
+ordered image expansion, provider authentication, native file-tool execution, recordings, proxy shutdown,
+timeout/cancellation and descendant cleanup, refusal to overwrite a run,
+rejection of symlink/nonregular inputs and unsafe image paths, and exclusion of
+provider credentials from the agent environment and saved artifacts. They do not assess
 vision-model quality or reproduce an application-specific scene benchmark.
