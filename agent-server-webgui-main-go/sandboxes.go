@@ -18,9 +18,9 @@ func sandboxesPage(p *page) {
 		elementCreate("option", attrs{"value": "operations"}, "history: every operation"),
 		elementCreate("option", attrs{"value": "snapshots"}, "history: snapshots per turn"),
 		elementCreate("option", attrs{"value": "off"}, "history: off"))
-	scope := elementCreate("select", attrs{"aria-label": "Model cache"},
-		elementCreate("option", attrs{"value": "shared"}, "cache: shared"),
-		elementCreate("option", attrs{"value": "private"}, "cache: private"))
+	scope := elementCreate("select", attrs{"aria-label": "Saved model answers", "title": "Where this sandbox's saved model answers live. A saved answer is reused when the same request is sent again, so it costs nothing."},
+		elementCreate("option", attrs{"value": "shared"}, "saved model answers: shared by all sandboxes"),
+		elementCreate("option", attrs{"value": "private"}, "saved model answers: this sandbox only"))
 	var refresh func()
 	create := p.button("Create", "primary", "sandbox-create", func() {
 		_, err := client.SandboxCreate(api.SandboxCreate{SandboxName: elementValueText(sandboxNameInput), History: elementValueText(history), CacheScope: elementValueText(scope)})

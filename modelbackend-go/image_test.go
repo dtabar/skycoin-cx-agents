@@ -149,3 +149,39 @@ func TestFunctionalImageOpenAITranslation(t *testing.T) {
 		t.Fatalf("an unresolved reference translated: %v", err)
 	}
 }
+
+// TestFunctionalImageReadConfinedToSpiffs reads images through symlinks. A
+// link that stays below spiffs works, one that leaves it is refused, and a
+// file over ImageBytesMost is refused.
+func TestFunctionalImageReadConfinedToSpiffs(t *testing.T) {
+	root := t.TempDir()
+	outside := t.TempDir()
+	inside := imageFileWrite(t, root, "images/a.png", 200)
+	imageFileWrite(t, outside, "secret.png", 100)
+	links := map[string]string{
+		"images/inside.png": "a.png",
+		"images/file.png":   filepath.Join(outside, "spiffs", "secret.png"),
+		"images/up.png":     "../../../" + filepath.Base(outside) + "/spiffs/secret.png",
+		"outside":           filepath.Join(outside, "spiffs"),
+	}
+	for link, target := range links {
+		if err := os.Symlink(target, filepath.Join(root, "spiffs", filepath.FromSlash(link))); err != nil {
+			t.Fatal(err)
+		}
+	}
+	if got, _, err := ImageRead(root, "/spiffs/images/inside.png"); err != nil || !bytes.Equal(got, inside) {
+		t.Errorf("a link below spiffs: %v", err)
+	}
+	for _, path := range []string{"/spiffs/images/file.png", "/spiffs/images/up.png", "/spiffs/outside/secret.png"} {
+		if got, _, err := ImageRead(root, path); err == nil || got != nil {
+			t.Errorf("%s: read %d bytes through a link out of spiffs", path, len(got))
+		}
+	}
+	large := append(append([]byte{}, inside...), make([]byte, ImageBytesMost)...)
+	if err := os.WriteFile(filepath.Join(root, "spiffs", "large.png"), large, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, _, err := ImageRead(root, "/spiffs/large.png"); err == nil || !strings.Contains(err.Error(), "more than the") {
+		t.Errorf("a large image: %v", err)
+	}
+}

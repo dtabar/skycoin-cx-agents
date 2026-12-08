@@ -2405,6 +2405,22 @@ func (v *Server) JSONRead(decoder *jsontext.Decoder) error {
 			return jsoncodec.IntRead(decoder, &v.RunsActive)
 		case "cache_bytes":
 			return jsoncodec.Int64Read(decoder, &v.CacheBytes)
+		case "execution_mode":
+			return jsoncodec.StringRead(decoder, &v.ExecutionMode)
+		case "turn_runner":
+			return jsoncodec.StringRead(decoder, &v.TurnRunner)
+		case "runs_most":
+			return jsoncodec.IntRead(decoder, &v.RunsMost)
+		case "hostname":
+			return jsoncodec.StringRead(decoder, &v.Hostname)
+		case "platform":
+			return jsoncodec.StringRead(decoder, &v.Platform)
+		case "memory_bytes":
+			return jsoncodec.Int64Read(decoder, &v.MemoryBytes)
+		case "heap_bytes":
+			return jsoncodec.Int64Read(decoder, &v.HeapBytes)
+		case "disk_free_bytes":
+			return jsoncodec.Int64Read(decoder, &v.DiskFreeBytes)
 		}
 		return jsoncodec.Skip(decoder)
 	})
@@ -2477,6 +2493,54 @@ func (v Server) JSONWrite(encoder *jsontext.Encoder) error {
 		return err
 	}
 	if err := jsoncodec.Int64Write(encoder, v.CacheBytes); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "execution_mode"); err != nil {
+		return err
+	}
+	if err := jsoncodec.StringWrite(encoder, v.ExecutionMode); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "turn_runner"); err != nil {
+		return err
+	}
+	if err := jsoncodec.StringWrite(encoder, v.TurnRunner); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "runs_most"); err != nil {
+		return err
+	}
+	if err := jsoncodec.IntWrite(encoder, v.RunsMost); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "hostname"); err != nil {
+		return err
+	}
+	if err := jsoncodec.StringWrite(encoder, v.Hostname); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "platform"); err != nil {
+		return err
+	}
+	if err := jsoncodec.StringWrite(encoder, v.Platform); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "memory_bytes"); err != nil {
+		return err
+	}
+	if err := jsoncodec.Int64Write(encoder, v.MemoryBytes); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "heap_bytes"); err != nil {
+		return err
+	}
+	if err := jsoncodec.Int64Write(encoder, v.HeapBytes); err != nil {
+		return err
+	}
+	if err := jsoncodec.MemberName(encoder, "disk_free_bytes"); err != nil {
+		return err
+	}
+	if err := jsoncodec.Int64Write(encoder, v.DiskFreeBytes); err != nil {
 		return err
 	}
 	return jsoncodec.ObjectEnd(encoder)

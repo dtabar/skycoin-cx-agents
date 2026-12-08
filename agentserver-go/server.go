@@ -12,6 +12,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"runtime"
 	"runtime/debug"
 	"strings"
 	"sync"
@@ -116,6 +117,9 @@ func serverOpen(options serverOptions) (*server, error) {
 		return nil, err
 	}
 	if err := s.runsRecover(); err != nil {
+		return nil, err
+	}
+	if err := s.sandboxDefaultEnsure(); err != nil {
 		return nil, err
 	}
 	return s, nil
@@ -348,17 +352,28 @@ func (s *server) serverShow(w http.ResponseWriter, r *http.Request) error {
 	s.mu.Lock()
 	active := len(s.sandboxRuns)
 	s.mu.Unlock()
+	var memory runtime.MemStats
+	runtime.ReadMemStats(&memory)
+	hostname, _ := os.Hostname()
 	return jsonWrite(w, http.StatusOK, api.Server{
-		Version:     s.version,
-		AgentsDir:   s.agentsDir,
-		CX:          s.cxPath,
-		CXVersion:   s.cxVersion,
-		Executors:   s.executors(),
-		CXFeatures:  s.cxFeatureList(),
-		StateFolder: s.stateFolder,
-		Listen:      s.listen,
-		RunsActive:  active,
-		CacheBytes:  s.cacheFileBytes(),
+		ExecutionMode: api.ExecutionModeHost,
+		TurnRunner:    s.options.turnRunnerKind,
+		RunsMost:      s.options.maxRuns,
+		Hostname:      hostname,
+		Platform:      runtime.GOOS + "/" + runtime.GOARCH,
+		MemoryBytes:   int64(memory.Sys),
+		HeapBytes:     int64(memory.HeapAlloc),
+		DiskFreeBytes: diskFreeBytes(s.stateFolder),
+		Version:       s.version,
+		AgentsDir:     s.agentsDir,
+		CX:            s.cxPath,
+		CXVersion:     s.cxVersion,
+		Executors:     s.executors(),
+		CXFeatures:    s.cxFeatureList(),
+		StateFolder:   s.stateFolder,
+		Listen:        s.listen,
+		RunsActive:    active,
+		CacheBytes:    s.cacheFileBytes(),
 	})
 }
 

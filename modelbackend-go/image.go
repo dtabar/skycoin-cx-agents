@@ -8,6 +8,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"net/http"
 	"os"
 	"path/filepath"
@@ -87,6 +88,26 @@ func ImageReferencesResolve(body []byte, root string) ([]byte, []Image, error) {
 	return resolved, images, nil
 }
 
+// imageFileRead reads rest below spiffs through an os.Root, so neither ..
+// nor a symlink leaves the folder, and reads at most ImageBytesMost+1 bytes.
+func imageFileRead(spiffs, rest string) ([]byte, error) {
+	folder, err := os.OpenRoot(spiffs)
+	if err != nil {
+		return nil, err
+	}
+	defer folder.Close()
+	file, err := folder.Open(rest)
+	if err != nil {
+		return nil, err
+	}
+	defer file.Close()
+	imageBytes, err := io.ReadAll(io.LimitReader(file, ImageBytesMost+1))
+	if err != nil {
+		return nil, err
+	}
+	return imageBytes, nil
+}
+
 // ImageRead reads the image at the spiffs path below root and checks its
 // path, size and type.
 func ImageRead(root, path string) ([]byte, Image, error) {
@@ -95,12 +116,15 @@ func ImageRead(root, path string) ([]byte, Image, error) {
 	if !found || rest == "" || strings.ContainsAny(path, "\\\t\n\r") || filepath.Clean("/"+rest) != "/"+rest {
 		return nil, image, fmt.Errorf("image %s: the path must be a file below /spiffs/ without . or .. parts", path)
 	}
-	imageBytes, err := os.ReadFile(filepath.Join(root, "spiffs", filepath.FromSlash(rest)))
+	imageBytes, err := imageFileRead(filepath.Join(root, "spiffs"), rest)
 	if err != nil {
-		return nil, image, fmt.Errorf("image %s: %w", path, errors.Unwrap(err))
+		if pathError := (*os.PathError)(nil); errors.As(err, &pathError) {
+			err = pathError.Err
+		}
+		return nil, image, fmt.Errorf("image %s: %w", path, err)
 	}
 	if len(imageBytes) > ImageBytesMost {
-		return nil, image, fmt.Errorf("image %s: %d bytes, more than the %d an image may have", path, len(imageBytes), ImageBytesMost)
+		return nil, image, fmt.Errorf("image %s: more than the %d bytes an image may have", path, ImageBytesMost)
 	}
 	image.MediaType = http.DetectContentType(imageBytes)
 	known := false

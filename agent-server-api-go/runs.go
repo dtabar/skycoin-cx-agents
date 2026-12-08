@@ -67,6 +67,10 @@ func RunActive(state string) bool {
 // one the GUI and the CLI pick.
 const AgentNameDefault = "cx-agent"
 
+// SandboxNameDefault is the sandbox the server makes on a start that finds
+// no sandbox, so the GUI can chat at once.
+const SandboxNameDefault = "default"
+
 // RunStart is the request of POST /v1/runs. An empty Agent is
 // AgentNameDefault.
 type RunStart struct {

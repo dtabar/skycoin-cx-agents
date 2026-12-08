@@ -215,10 +215,11 @@ func TestIntegrationAgentsLoadCxAgent(t *testing.T) {
 	if folder := s.agentFolder("cx-agent"); filepath.Base(folder) != "t0-cx-agent-cx" {
 		t.Fatalf("cx-agent folder %s", folder)
 	}
-	if _, err := api.ClientMake(h.URL, s.token).SandboxCreate(api.SandboxCreate{SandboxName: "default"}); err != nil {
-		t.Fatal(err)
+	sandboxes, err := api.ClientMake(h.URL, s.token).SandboxList()
+	if err != nil || len(sandboxes) != 1 || sandboxes[0].SandboxName != api.SandboxNameDefault {
+		t.Fatalf("a new server's sandboxes: %+v, %v, want only %q", sandboxes, err, api.SandboxNameDefault)
 	}
-	if info, err := s.runStartCheck(api.RunStart{Sandbox: "default", UserRequestText: "hi"}); err != nil || info.Agent != api.AgentNameDefault {
+	if info, err := s.runStartCheck(api.RunStart{Sandbox: api.SandboxNameDefault, UserRequestText: "hi"}); err != nil || info.Agent != api.AgentNameDefault {
 		t.Fatalf("a run start with no agent: %+v, %v", info, err)
 	}
 }

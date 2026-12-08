@@ -126,7 +126,28 @@ type Server struct {
 	Listen      string   `json:"listen"`
 	RunsActive  int      `json:"runs_active"`
 	CacheBytes  int64    `json:"cache_bytes"`
+	// ExecutionMode is where the agents run, ExecutionModeHost for every
+	// server (agent-execution-modes-guide.txt).
+	ExecutionMode string `json:"execution_mode"`
+	// TurnRunner is process (a cx process per turn) or in-process.
+	TurnRunner string `json:"turn_runner"`
+	RunsMost   int    `json:"runs_most"`
+	Hostname   string `json:"hostname"`
+	Platform   string `json:"platform"`
+	// MemoryBytes is the memory the server process holds from the system,
+	// HeapBytes the part in live Go objects.
+	MemoryBytes int64 `json:"memory_bytes"`
+	HeapBytes   int64 `json:"heap_bytes"`
+	// DiskFreeBytes is the free space of the data folder's file system,
+	// -1 where the server cannot read it.
+	DiskFreeBytes int64 `json:"disk_free_bytes"`
 }
+
+// ExecutionModeHost and ExecutionModeBrowser name the two execution modes.
+const (
+	ExecutionModeHost    = "host"
+	ExecutionModeBrowser = "browser"
+)
 
 // Backend is one model backend of the backends file. The key is never in
 // it, only whether one was read.

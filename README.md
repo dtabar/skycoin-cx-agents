@@ -27,13 +27,18 @@ compare every model request and every output.
 The agents never hold an API key. They send Anthropic format requests to
 backendstore, which holds the key and talks to the provider.
 
+[agent-execution-modes-guide.txt](agent-execution-modes-guide.txt) says
+where the agents run: host (Go and cx on a computer, or in a skywire visor)
+or browser (wasm in a page), why the web GUI is wasm, and how to pick.
+
 [microagents-guide.txt](microagents-guide.txt) says how to install, set up
 and run them. [microagents-cx.tools/README.md](microagents-cx.tools/README.md)
 is the full reference.
 
 ## Quick start
 
-Needs Go 1.27.4 or newer, make, a C compiler and libcjson.
+Needs Go 1.27.4 or newer, make, a C compiler and libcjson. `make test-wasm`
+also needs Node, and `make server` and `make webgui` need TinyGo.
 
 ```
 git clone https://github.com/skycoin/skycoin-cx-agents

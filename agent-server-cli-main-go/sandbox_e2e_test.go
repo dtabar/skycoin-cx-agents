@@ -52,7 +52,7 @@ func TestIntegrationSandboxRoundTrip(t *testing.T) {
 	}
 	var list []api.Sandbox
 	e.json(&list, "sandbox", "list")
-	if len(list) != 1 || list[0].SandboxName != "work" {
+	if len(list) != 2 || list[0].SandboxName != api.SandboxNameDefault || list[1].SandboxName != "work" {
 		t.Fatalf("list %+v", list)
 	}
 	e.run("file", "rm", "work", "in.txt")

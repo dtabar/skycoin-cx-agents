@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strconv"
 	"strings"
 	"sync/atomic"
@@ -359,6 +360,12 @@ func TestIntegrationTurnRunnerEmbeddedWithoutCX(t *testing.T) {
 	}
 	if shown.CX != "" || !strings.HasPrefix(shown.CXVersion, "built in: ") || shown.AgentsDir != filepath.Join(s.stateFolder, "agents") {
 		t.Fatalf("server cx %q, version %q, agents %q", shown.CX, shown.CXVersion, shown.AgentsDir)
+	}
+	if shown.ExecutionMode != api.ExecutionModeHost || shown.TurnRunner != turnRunnerKindEmbedded || shown.RunsMost < 1 || shown.MemoryBytes <= 0 || shown.HeapBytes <= 0 || shown.Platform == "" {
+		t.Fatalf("server engine fields %+v", shown)
+	}
+	if runtime.GOOS == "linux" && shown.DiskFreeBytes <= 0 {
+		t.Fatalf("disk free %d on linux", shown.DiskFreeBytes)
 	}
 	if _, err := client.SandboxCreate(api.SandboxCreate{SandboxName: "built-in"}); err != nil {
 		t.Fatal(err)

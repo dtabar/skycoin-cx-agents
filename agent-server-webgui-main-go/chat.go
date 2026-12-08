@@ -28,11 +28,14 @@ func chatPage(p *page, runIdentifier string) {
 	agent := elementCreate("select", attrs{"data-test": "chat-agent", "aria-label": "Agent"})
 	backend := elementCreate("select", attrs{"data-test": "chat-backend", "aria-label": "Backend"})
 	codeTools := elementCreate("input", attrs{"type": "checkbox", "data-test": "chat-code-tools", "aria-label": "Code tools"})
-	cache := elementCreate("select", attrs{"aria-label": "Cache"}, elementCreate("option", nil, "use"), elementCreate("option", nil, "refresh"), elementCreate("option", nil, "off"))
+	cache := elementCreate("select", attrs{"aria-label": "Saved model answers", "data-test": "chat-cache", "title": "A saved model answer is reused when the agent sends exactly the same request again, so it costs nothing."},
+		elementCreate("option", attrs{"value": "use"}, "reuse a saved answer"),
+		elementCreate("option", attrs{"value": "refresh"}, "ask the model again, save the new answer"),
+		elementCreate("option", attrs{"value": "off"}, "ask the model, save nothing"))
 	setup := elementCreate("div", attrs{"class": "fields"},
 		elementCreate("label", nil, "sandbox"), sandbox, elementCreate("label", nil, ""), newSandbox,
 		elementCreate("label", nil, "agent"), agent, elementCreate("label", nil, "backend"), backend,
-		elementCreate("label", nil, "run_cx tool"), elementCreate("span", nil, codeTools), elementCreate("label", nil, "cache"), cache)
+		elementCreate("label", nil, "run_cx tool"), elementCreate("span", nil, codeTools), elementCreate("label", nil, "model answers"), cache)
 
 	var run api.Run
 	following := false
@@ -160,14 +163,25 @@ func chatPage(p *page, runIdentifier string) {
 		elementCreate("div", attrs{"class": "card"}, elementCreate("h3", nil, "Run"), setup, controls, elementCreate("h3", nil, "Activity"), activity)))
 
 	go func() {
-		sandboxes, _ := client.SandboxList()
+		var loadErrors []string
+		sandboxes, err := client.SandboxList()
+		if err != nil {
+			loadErrors = append(loadErrors, "sandboxes: "+err.Error())
+		}
 		for _, s := range sandboxes {
-			childrenAdd(sandbox, elementCreate("option", nil, s.SandboxName))
+			option := elementCreate("option", nil, s.SandboxName)
+			if s.SandboxName == api.SandboxNameDefault {
+				option.Set("selected", true)
+			}
+			childrenAdd(sandbox, option)
 		}
-		if len(sandboxes) == 0 {
-			newSandbox.Set("value", "chat")
+		if err == nil && len(sandboxes) == 0 {
+			newSandbox.Set("value", api.SandboxNameDefault)
 		}
-		agents, _ := client.AgentList()
+		agents, err := client.AgentList()
+		if err != nil {
+			loadErrors = append(loadErrors, "agents: "+err.Error())
+		}
 		for _, a := range agents {
 			option := elementCreate("option", nil, a.AgentName)
 			if a.AgentName == api.AgentNameDefault {
@@ -175,9 +189,15 @@ func chatPage(p *page, runIdentifier string) {
 			}
 			childrenAdd(agent, option)
 		}
-		backends, _ := client.BackendList()
+		backends, err := client.BackendList()
+		if err != nil {
+			loadErrors = append(loadErrors, "backends: "+err.Error())
+		}
 		for _, b := range backends {
 			childrenAdd(backend, elementCreate("option", attrs{"value": b.BackendName}, fmt.Sprintf("%s (%s)", b.BackendName, b.Model)))
+		}
+		if len(loadErrors) > 0 {
+			errorLine.Set("textContent", "The agent server at "+client.Base+" did not answer, so the lists are empty. Check that agent-server is running. "+strings.Join(loadErrors, "; "))
 		}
 		if strings.HasPrefix(runIdentifier, "r-") {
 			run.Identifier = runIdentifier
