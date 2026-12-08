@@ -284,6 +284,12 @@ must be checked before interpreting repeated nonwins as a model's quality limit.
 Preserve earlier states when changing this configuration; do not relabel their
 results as successful runs of the revised method.
 
+In that revision, the table retained the repaired build after three resolved
+nonwins. The locker run instead stopped `UNRESOLVED`: repeated readings disagreed
+about its helmet while its digits still failed. That reading did not advance the
+plateau counter. The recovery therefore demonstrated a constrained improvement
+loop, not reliable visual judging across all tested props.
+
 For application-specific physical predicates, validate the measurements on known
 good and bad fixtures, freeze tolerances before the generation run, and retain raw
 visual readings separately from the effective verdict. Give the mentor a concise
