@@ -1,6 +1,0 @@
-Done. Renamed `calc` to `invoiceTotal` in:
-- `/spiffs/lib/money.cx` (function definition)
-- `/spiffs/main.cx` (1 usage)
-- `/spiffs/tests.cx` (3 usages)
-
-The app outputs `invoice 1500` and all 3 tests pass.

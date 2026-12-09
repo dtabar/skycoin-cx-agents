@@ -1,4 +1,0 @@
-Stub 0b9af41bf683: the tools returned 1 result(s):
-/spiffs/lib/math.cx
-/spiffs/lib/text.cx
-

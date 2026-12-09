@@ -1,8 +1,0 @@
-I created `/spiffs/sort.cx` and ran it. The output is:
-
-```
-1 3 3 5 7 9
-min 1 max 9
-```
-
-`sortInts` copies the input into the named output `sorted` and sorts that copy with an insertion sort, so no library sort is used. `main` builds the first line with single spaces, takes the min and max from the ends of the sorted slice, and prints the second line.

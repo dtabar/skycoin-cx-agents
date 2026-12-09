@@ -1,7 +1,0 @@
-I wrote the two files, `data.cx` and `main.cx`, in `/spiffs/report/`, but I could not verify that they run.
-
-- **`data.cx`** defines `priceList()` returning `[]i32{120, 45, 300}` and prints nothing.
-- **`main.cx`** loops over `priceList()`, prints `item N: PRICE` counting from 1, then `total: SUM` and `END`. It contains none of the literals 120, 45, 300 or 465.
-- **`SPEC.txt`** is unchanged, and no other files were added to the folder.
-
-The spec doesn't describe the `cx` language, and web search isn't available on this device, so I wrote the code in a Go-like syntax based on the function signature. The `println`, `str`, `len` and `for` forms are guesses. If `cx` uses different syntax, both files will need fixing, and I can't run `cx report/main.cx report/data.cx` from here to check.

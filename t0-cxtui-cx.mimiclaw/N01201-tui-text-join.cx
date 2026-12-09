@@ -1,9 +1,0 @@
-package main
-
-import "texts"
-
-// textJoin is the join the shared TUI code calls. The agent keeps it in its
-// t0-text module, so the TUI build names it here.
-func textJoin(parts []str) (joined str) {
-	joined = texts.Join(parts)
-}

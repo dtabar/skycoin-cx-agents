@@ -1,5 +1,0 @@
-All done! 
-
-✅ `/spiffs/app.cx` - created with "app ready" message  
-✅ `/spiffs/template.cx` - unchanged (still "TEMPLATE")  
-✅ Both checks pass

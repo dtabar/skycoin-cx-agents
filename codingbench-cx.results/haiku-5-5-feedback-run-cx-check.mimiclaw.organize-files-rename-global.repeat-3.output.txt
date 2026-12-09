@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=276
-I renamed `gCount` to `gTotal` in both files. `/spiffs/state.cx` now declares `var gTotal i32 = 0`, and `/spiffs/main.cx` uses `gTotal` in its `global` line and in all three statements in `main`. Running `cx main.cx state.cx` prints `20`, the same output as before the rename.

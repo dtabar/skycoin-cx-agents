@@ -1,9 +1,0 @@
-package main
-
-// AgentLlmConversationEntryOrder names the conversation entries of a turn
-// in the order the request body sends them. A manager reuses slots, so its
-// slot order is not this order.
-type AgentLlmConversationEntryOrder struct {
-	entryGids [64]AgentLlmConversationEntryGid
-	entryCount i32
-}

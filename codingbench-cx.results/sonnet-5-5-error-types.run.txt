@@ -1,6 +1,6 @@
 scripted	false
 repeats	2
 passes	2
-agents	femtoclaw,mimiclaw,pi
+agents	femtoclaw,pi
 code-tools	run_cx,check
 tasks	write-script-overwrote-input-data,write-script-empty-and-malformed-lines,write-program-no-file-written,write-program-string-ops,report-false-tests-line,write-script-integer-conversion,multi-file-struct-in-another-file,fix-bug-shared-slice-row,run-and-debug-skipped-run-after-edit,run-and-debug-several-rounds,report-missing-tests-line

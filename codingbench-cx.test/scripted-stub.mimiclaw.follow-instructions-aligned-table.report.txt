@@ -1,2 +1,0 @@
-Stub 2fe06d81a310: the tools returned 1 result(s):
-OK: wrote 360 bytes to /spiffs/table.cx

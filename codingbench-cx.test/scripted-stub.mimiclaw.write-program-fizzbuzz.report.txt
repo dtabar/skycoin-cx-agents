@@ -1,2 +1,0 @@
-Stub 7ef70df9174d: the tools returned 1 result(s):
-OK: wrote 286 bytes to /spiffs/fizzbuzz.cx

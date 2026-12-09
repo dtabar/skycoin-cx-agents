@@ -1,5 +1,0 @@
-I found the broken file and fixed it, but I couldn't run the program, so I haven't confirmed that it prints 6.
-
-The files in `/spiffs/src/` are `a.cx`, `b.cx` and `c.cx`. `c.cx` was the problem: its function ended with a dangling operator, `r = 3 +`, which doesn't compile. I changed that line to `r = 3`. `a.cx` calls `one()`, `two()` and `three()` and prints their sum, which is 1 + 2 + 3 = 6. Those functions are now all valid.
-
-I have no tool to execute `cx`, so please run `cx src/a.cx src/b.cx src/c.cx` on the device to confirm the output.

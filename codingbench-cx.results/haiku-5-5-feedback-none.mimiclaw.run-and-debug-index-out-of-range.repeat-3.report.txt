@@ -1,5 +1,0 @@
-I fixed `/spiffs/names.cx` by changing the loop condition from `i <= len(names)` to `i < len(names)`.
-
-The log showed a `CX_RUNTIME_SLICE_INDEX_OUT_OF_RANGE` error at line 8. The loop ran with `i` up to 3, but the slice only has indices 0 to 2, so `names[3]` failed. With `<`, the loop prints "Ana", "Bo", "Cy", then the final "done" line runs and the program exits normally.
-
-I haven't re-run the program, since I can only edit files here and can't execute `cx`.

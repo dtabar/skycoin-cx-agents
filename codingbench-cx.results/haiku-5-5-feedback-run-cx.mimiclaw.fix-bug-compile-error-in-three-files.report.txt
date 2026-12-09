@@ -1,3 +1,0 @@
-The broken file was `/spiffs/src/c.cx`. Its `three()` function ended in a dangling operator, `r = 3 +`, which is a syntax error. I changed it to `r = 3`.
-
-`cx src/a.cx src/b.cx src/c.cx` now prints `6` (exit code 0). The files are `a.cx` (main, prints `one() + two() + three()`), `b.cx` (`one` returns 1, `two` returns 2), and `c.cx` (`three` returns 3).

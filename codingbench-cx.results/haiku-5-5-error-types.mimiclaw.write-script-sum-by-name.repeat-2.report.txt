@@ -1,5 +1,0 @@
-I wrote `/spiffs/sum.cx` and both checks pass.
-
-The script reads `scores.csv` from the folder it runs in and skips the header line. For each name, in order of first appearance, it prints `NAME TOTAL` with the summed points. It finishes with `total T`, the sum of all points. It trims surrounding whitespace, so CRLF line endings also work.
-
-I didn't run it on a sample file myself, so it's worth a quick `run_cx` on a test `scores.csv` if you want to see the output.

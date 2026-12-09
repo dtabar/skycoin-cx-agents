@@ -1,0 +1,6 @@
+The files of t2-tetris-pieces in import order. Layer 2: it imports no other
+module.
+
+N00101-piece-shape-cells.cx  This file holds the seven pieces, their cells in the spawn rotation and the size of the box each rotates in.
+N00201-piece-cell-rotate.cx  This file holds the function PieceCellRotate, a cell of a piece after quarter turns.
+N00202-piece-kind-next.cx  This file holds the function PieceKindNext, the generator that picks the next piece.

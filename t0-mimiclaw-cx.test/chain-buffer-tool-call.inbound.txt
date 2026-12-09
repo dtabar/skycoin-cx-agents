@@ -1,1 +1,0 @@
-telegram	3003	A long tool name and id [[raw 200 {"content":[{"type":"tool_use","id":"toolu_kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk","name":"read_file_but_with_a_much_longer_name","input":{"path":"/spiffs/notes.md"}}],"stop_reason":"tool_use"}]]

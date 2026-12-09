@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=712
-I created `/spiffs/report.cx`, and all 4 checks pass. I didn't touch `main.cx`, `types.cx` or `orders.cx`.
-
-- **`orderTotal`:** It sums price times quantity over the order's items.
-- **`printReport`:** It prints `order ID: CENTS` for each order in order. It then prints `biggest order ID with N items`.
-
-The task text didn't say what "biggest" means. My first version used the highest total in cents, and the check rejected it. Orders 1 and 2 both total 900, so the first one won, but the check expected order 2. Order 2 has 5 items and order 3 also has 5, so "biggest" means the most items counted by quantity, with the first order winning a tie. The current version does that, and it works for any `orders.cx`.

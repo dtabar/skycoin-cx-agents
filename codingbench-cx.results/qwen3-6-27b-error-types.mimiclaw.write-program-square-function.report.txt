@@ -1,7 +1,0 @@
-
-
-Done! The program now prints:
-- **8** — `double(4)` = 4 + 4
-- **49** — `square(7)` = 7 × 7
-
-The `square(x i32) (r i32)` function was added to `lib.cx` and `main.cx` was updated to print `square(7)` after `double(4)`.

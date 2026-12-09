@@ -1,3 +1,0 @@
-json read_file input: the member path is not a string
-json read_file input: no member path
-json read_file input: no member path

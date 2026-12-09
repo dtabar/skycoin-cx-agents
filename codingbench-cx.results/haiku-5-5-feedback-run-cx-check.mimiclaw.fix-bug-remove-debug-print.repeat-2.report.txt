@@ -1,1 +1,0 @@
-I removed the `string.PrintLine("DEBUG name set")` line from `/spiffs/main.cx`. The rest of the file is unchanged, including the `name` variable and the `Hi ` greeting print.

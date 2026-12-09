@@ -1,9 +1,0 @@
-
-
-Updated `/spiffs/greet.cx` to the current CX library:
-
-- Added `import "sys/string"`
-- `str.concat` → `string.Concatenation` in `greet()`
-- `str.print` → `string.PrintLine` in `main()`
-
-It now prints `hello, ana` followed by `hello, bo`, and both checks pass.

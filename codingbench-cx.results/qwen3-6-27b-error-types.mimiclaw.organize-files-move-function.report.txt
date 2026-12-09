@@ -1,7 +1,0 @@
-
-
-Done. I moved the `greeting` function to `/spiffs/util.cx` and removed it from `/spiffs/main.cx`. Running `cx main.cx util.cx` prints the same output:
-
-```
-Welcome, Ana
-```

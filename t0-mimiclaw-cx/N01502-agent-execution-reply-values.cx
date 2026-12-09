@@ -1,8 +1,0 @@
-package main
-
-// agentExecutionErrorReply is the reply of a turn that failed and
-// agentExecutionWorkingReply the status agent_loop.c sends when a turn
-// starts, which begins with U+1F431 written as octal bytes. They are
-// variables, as a CX constant cannot hold a struct.
-var agentExecutionErrorReply AgentChatReplyText = AgentChatReplyText{AgentChatReplyTextStr: "Sorry, I encountered an error."}
-var agentExecutionWorkingReply AgentChatReplyText = AgentChatReplyText{AgentChatReplyTextStr: "\360\237\220\261mimi is working..."}

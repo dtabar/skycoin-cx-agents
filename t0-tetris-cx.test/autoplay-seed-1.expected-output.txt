@@ -1,0 +1,10521 @@
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+############
+rows 0  blocks 0  turns 0
+
+############
+#          #
+#     XX   #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+############
+rows 0  blocks 0  turns 1
+
+############
+#          #
+#          #
+#      XX  #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+############
+rows 0  blocks 0  turns 2
+
+############
+#          #
+#          #
+#          #
+#       XX #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+############
+rows 0  blocks 0  turns 3
+
+############
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+############
+rows 0  blocks 0  turns 4
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+############
+rows 0  blocks 1  turns 5
+
+############
+#          #
+#  X       #
+#  XXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+############
+rows 0  blocks 1  turns 6
+
+############
+#          #
+#          #
+# X        #
+# XXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+############
+rows 0  blocks 1  turns 7
+
+############
+#          #
+#          #
+#          #
+#X         #
+#XXX       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+############
+rows 0  blocks 1  turns 8
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       XX#
+#XXX    XX #
+############
+rows 0  blocks 2  turns 9
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       XX#
+#XXX    XX #
+############
+rows 0  blocks 2  turns 10
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       XX#
+#XXX    XX #
+############
+rows 0  blocks 2  turns 11
+
+############
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       XX#
+#XXX    XX #
+############
+rows 0  blocks 2  turns 12
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+# XXX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       XX#
+#XXX    XX #
+############
+rows 0  blocks 2  turns 13
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX    XX#
+#XXXX   XX #
+############
+rows 0  blocks 3  turns 14
+
+############
+#          #
+#     X    #
+#    XXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX    XX#
+#XXXX   XX #
+############
+rows 0  blocks 3  turns 15
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 4  turns 16
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 4  turns 17
+
+############
+#          #
+#          #
+#          #
+# XXXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 4  turns 18
+
+############
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 4  turns 19
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 5  turns 20
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 5  turns 21
+
+############
+#          #
+#          #
+#          #
+# XXXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 5  turns 22
+
+############
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 5  turns 23
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 6  turns 24
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX      #
+#XXXX X  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 6  turns 25
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 7  turns 26
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 7  turns 27
+
+############
+#          #
+#          #
+#          #
+# XXXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 7  turns 28
+
+############
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 7  turns 29
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 8  turns 30
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 8  turns 31
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXX    #
+#XXXXXX  XX#
+#XXXXXXXXX #
+############
+rows 0  blocks 8  turns 32
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 33
+
+############
+#          #
+#    X     #
+#    X     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 34
+
+############
+#          #
+#          #
+#     X    #
+#     X    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 35
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      X   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 36
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       X  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 37
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        X #
+#       XX #
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 38
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#         X#
+#         X#
+#        XX#
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXXX     #
+#XXXXXXXX  #
+#XXXXXXXXX #
+############
+rows 1  blocks 9  turns 39
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 40
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 41
+
+############
+#          #
+#          #
+#     XX   #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 42
+
+############
+#          #
+#          #
+#          #
+#      XX  #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 43
+
+############
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 44
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXX     X#
+#XXXXX    X#
+#XXXXXXXXX #
+############
+rows 2  blocks 10  turns 45
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XXXX    XX#
+#XXXXX   XX#
+#XXXXXXXXX #
+############
+rows 2  blocks 11  turns 46
+
+############
+#          #
+#      X   #
+#    XXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XXXX    XX#
+#XXXXX   XX#
+#XXXXXXXXX #
+############
+rows 2  blocks 11  turns 47
+
+############
+#          #
+#          #
+#       X  #
+#     XXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XXXX    XX#
+#XXXXX   XX#
+#XXXXXXXXX #
+############
+rows 2  blocks 11  turns 48
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XXXX   XXX#
+#XXXXXXXXX #
+############
+rows 3  blocks 12  turns 49
+
+############
+#          #
+#    X     #
+#    XXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XXXX   XXX#
+#XXXXXXXXX #
+############
+rows 3  blocks 12  turns 50
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    X   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 13  turns 51
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    X   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 13  turns 52
+
+############
+#          #
+#          #
+#          #
+# XXXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    X   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 13  turns 53
+
+############
+#          #
+#          #
+#          #
+#          #
+#XXXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    X   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 13  turns 54
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 14  turns 55
+
+############
+#          #
+#    XX    #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXX   XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 14  turns 56
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 57
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 58
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 59
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 60
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 61
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XXX #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+#XXXXXXX XX#
+#XXXXXXXXX #
+############
+rows 4  blocks 15  turns 62
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 16  turns 63
+
+############
+#          #
+#   X      #
+#  XXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 16  turns 64
+
+############
+#          #
+#          #
+#  X       #
+# XXX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 16  turns 65
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 66
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 67
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 68
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 69
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 70
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#X         #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X       #
+# XXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 17  turns 71
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 18  turns 72
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 18  turns 73
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 18  turns 74
+
+############
+#          #
+#          #
+#          #
+# XX       #
+# XX       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 18  turns 75
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 76
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 77
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 78
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      XX  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 79
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       XX #
+#        X #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 80
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        XX#
+#         X#
+#          #
+#          #
+#          #
+# XX       #
+#XXX       #
+#XXX       #
+#XXXXXXXXX #
+#XXXXXXXXX #
+############
+rows 5  blocks 19  turns 81
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 82
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 83
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 84
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      XX  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 85
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       XX #
+#        X #
+#          #
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 86
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        XX#
+#         X#
+#          #
+#          #
+#          #
+#          #
+# XX       #
+#XXX     X #
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 20  turns 87
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 88
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 89
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 90
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 91
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 92
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#X         #
+#          #
+#          #
+#          #
+#        X #
+# XX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 21  turns 93
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 22  turns 94
+
+############
+#          #
+#      X   #
+#    XXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 22  turns 95
+
+############
+#          #
+#          #
+#       X  #
+#     XXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX     XX#
+#XXX     XX#
+#XXXXXXXXX #
+############
+rows 6  blocks 22  turns 96
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX    XXX#
+#XXX  XXXXX#
+#XXXXXXXXX #
+############
+rows 6  blocks 23  turns 97
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX  XXXXX#
+#XXXXXXXXX #
+############
+rows 7  blocks 24  turns 98
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX  XXXXX#
+#XXXXXXXXX #
+############
+rows 7  blocks 24  turns 99
+
+############
+#          #
+#          #
+#   X      #
+#   X      #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      X #
+#XXX     XX#
+#XXX  XXXXX#
+#XXXXXXXXX #
+############
+rows 7  blocks 24  turns 100
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX X    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 25  turns 101
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX X    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 25  turns 102
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX X    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 25  turns 103
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX X    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 25  turns 104
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX X    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 25  turns 105
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 26  turns 106
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXX    XX#
+#XXXXXXXXX #
+############
+rows 8  blocks 26  turns 107
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 108
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 109
+
+############
+#          #
+#          #
+#      X   #
+#      X   #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 110
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#       X  #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 111
+
+############
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        X #
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 112
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#         X#
+#         X#
+#         X#
+#         X#
+#          #
+#          #
+#          #
+# X        #
+#XXX       #
+#XXXX    X #
+#XXXXXXXXX #
+############
+rows 9  blocks 27  turns 113
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 114
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 115
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 116
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 117
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 118
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#X         #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 28  turns 119
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 120
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 121
+
+############
+#          #
+#          #
+#     XX   #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 122
+
+############
+#          #
+#          #
+#          #
+#      XX  #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 123
+
+############
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 124
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX       X#
+#XXX      X#
+#XXXX    XX#
+############
+rows 10  blocks 29  turns 125
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX      XX#
+#XXX     XX#
+#XXXX    XX#
+############
+rows 10  blocks 30  turns 126
+
+############
+#          #
+#    X     #
+#    X     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX      XX#
+#XXX     XX#
+#XXXX    XX#
+############
+rows 10  blocks 30  turns 127
+
+############
+#          #
+#          #
+#     X    #
+#     X    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX      XX#
+#XXX     XX#
+#XXXX    XX#
+############
+rows 10  blocks 30  turns 128
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      X   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX      XX#
+#XXX     XX#
+#XXXX    XX#
+############
+rows 10  blocks 30  turns 129
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       X  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX      XX#
+#XXX     XX#
+#XXXX    XX#
+############
+rows 10  blocks 30  turns 130
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX     XXX#
+#XXX    XXX#
+#XXXX  XXXX#
+############
+rows 10  blocks 31  turns 131
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX     XXX#
+#XXX    XXX#
+#XXXX  XXXX#
+############
+rows 10  blocks 31  turns 132
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX     XXX#
+#XXX    XXX#
+#XXXX  XXXX#
+############
+rows 10  blocks 31  turns 133
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX   X XXX#
+#XXX  XXXXX#
+#XXXX XXXXX#
+############
+rows 10  blocks 32  turns 134
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX   X XXX#
+#XXX  XXXXX#
+#XXXX XXXXX#
+############
+rows 10  blocks 32  turns 135
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX   X XXX#
+#XXX  XXXXX#
+#XXXX XXXXX#
+############
+rows 10  blocks 32  turns 136
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 137
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 138
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 139
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 140
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 141
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 33  turns 142
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 34  turns 143
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 34  turns 144
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 34  turns 145
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX X X XXX#
+############
+rows 12  blocks 34  turns 146
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX    XX#
+#XXXX X XXX#
+############
+rows 12  blocks 35  turns 147
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX    XX#
+#XXXX X XXX#
+############
+rows 12  blocks 35  turns 148
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX X XXX#
+############
+rows 13  blocks 36  turns 149
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX X XXX#
+############
+rows 13  blocks 36  turns 150
+
+############
+#          #
+#          #
+#          #
+#     XXXX #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX X XXX#
+############
+rows 13  blocks 36  turns 151
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XXXX#
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX       #
+#XXXX X XXX#
+############
+rows 13  blocks 36  turns 152
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXX   XXXX#
+#XXXX X XXX#
+############
+rows 13  blocks 37  turns 153
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX   X    #
+#XXXX X XXX#
+############
+rows 14  blocks 38  turns 154
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX   X    #
+#XXXX X XXX#
+############
+rows 14  blocks 38  turns 155
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX   X    #
+#XXXX X XXX#
+############
+rows 14  blocks 38  turns 156
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 157
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 158
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 159
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 160
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 161
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XXX #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXX    #
+#XXXXXX XXX#
+############
+rows 14  blocks 39  turns 162
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXXXXX #
+############
+rows 15  blocks 40  turns 163
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  X      #
+#XX XXXXXX #
+############
+rows 15  blocks 40  turns 164
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  XXXXX  #
+#XX XXXXXX #
+############
+rows 15  blocks 41  turns 165
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  XXXXX  #
+#XX XXXXXX #
+############
+rows 15  blocks 41  turns 166
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  XXXXX  #
+#XX XXXXXX #
+############
+rows 15  blocks 41  turns 167
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X  XXXXX  #
+#XX XXXXXX #
+############
+rows 15  blocks 41  turns 168
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XX      #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 42  turns 169
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 170
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 171
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 172
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 173
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 174
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 175
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#         X#
+#         X#
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX    #
+#X XXXXXX  #
+#XXXXXXXXX #
+############
+rows 15  blocks 43  turns 176
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX  XX#
+#X XXXXXX X#
+############
+rows 16  blocks 44  turns 177
+
+############
+#          #
+#    X     #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX  XX#
+#X XXXXXX X#
+############
+rows 16  blocks 44  turns 178
+
+############
+#          #
+#          #
+#   X      #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX  XX#
+#X XXXXXX X#
+############
+rows 16  blocks 44  turns 179
+
+############
+#          #
+#          #
+#          #
+#  X       #
+# XX       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX  XX#
+#X XXXXXX X#
+############
+rows 16  blocks 44  turns 180
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XX        #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#   XX     #
+#  XXXX  XX#
+#X XXXXXX X#
+############
+rows 16  blocks 44  turns 181
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XX     #
+#XXXXXX  XX#
+#XXXXXXXX X#
+############
+rows 16  blocks 45  turns 182
+
+############
+#          #
+#    XX    #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XX     #
+#XXXXXX  XX#
+#XXXXXXXX X#
+############
+rows 16  blocks 45  turns 183
+
+############
+#          #
+#          #
+#     XX   #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XX     #
+#XXXXXX  XX#
+#XXXXXXXX X#
+############
+rows 16  blocks 45  turns 184
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 185
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 186
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 187
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 188
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 189
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XXX #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 190
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XXX#
+#        X #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXX   #
+#XXXXXXXX X#
+############
+rows 17  blocks 46  turns 191
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXXXXX#
+############
+rows 18  blocks 47  turns 192
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXXXXX#
+############
+rows 18  blocks 47  turns 193
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXXXXX#
+############
+rows 18  blocks 47  turns 194
+
+############
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X XXXXXXX#
+############
+rows 18  blocks 47  turns 195
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+# XXXXXXXXX#
+############
+rows 18  blocks 48  turns 196
+
+############
+#          #
+#      X   #
+#    XXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+# XXXXXXXXX#
+############
+rows 18  blocks 48  turns 197
+
+############
+#          #
+#          #
+#       X  #
+#     XXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+# XXXXXXXXX#
+############
+rows 18  blocks 48  turns 198
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 199
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 200
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 201
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 202
+
+############
+#          #
+#          #
+#          #
+#          #
+# XX       #
+# X        #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 203
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#X         #
+#X         #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+# XXXXXXXXX#
+############
+rows 18  blocks 49  turns 204
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX     X  #
+#X XXXXXX  #
+############
+rows 19  blocks 50  turns 205
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX     X  #
+#X XXXXXX  #
+############
+rows 19  blocks 50  turns 206
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXXX X  #
+#X XXXXXX  #
+############
+rows 19  blocks 51  turns 207
+
+############
+#          #
+#     X    #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXXX X  #
+#X XXXXXX  #
+############
+rows 19  blocks 51  turns 208
+
+############
+#          #
+#          #
+#      X   #
+#     XX   #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXXX X  #
+#X XXXXXX  #
+############
+rows 19  blocks 51  turns 209
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXXXXX X  #
+#X XXXXXX  #
+############
+rows 19  blocks 51  turns 210
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 52  turns 211
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 52  turns 212
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 213
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 214
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 215
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      XX  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 216
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       XX #
+#        X #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 217
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        XX#
+#         X#
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXX  #
+#XXXXXXXX  #
+#X XXXXXX  #
+############
+rows 19  blocks 53  turns 218
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 54  turns 219
+
+############
+#          #
+#     X    #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 54  turns 220
+
+############
+#          #
+#          #
+#      X   #
+#     XX   #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 54  turns 221
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 54  turns 222
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      XX  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 55  turns 223
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      XX  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 55  turns 224
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      XX  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 55  turns 225
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      XX  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 55  turns 226
+
+############
+#          #
+#          #
+#          #
+#          #
+# XX       #
+# X        #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      XX  #
+#  XXXXXXX #
+#X XXXXXX X#
+############
+rows 20  blocks 55  turns 227
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 228
+
+############
+#          #
+#    X     #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 229
+
+############
+#          #
+#          #
+#     X    #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 230
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#     XX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 231
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 232
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#       XX #
+#        X #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 233
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#         X#
+#        XX#
+#         X#
+#          #
+#          #
+#       X  #
+#      XX  #
+# XX   XX  #
+# XXXXXXXX #
+#XXXXXXXX X#
+############
+rows 20  blocks 56  turns 234
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX X#
+# XX   XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 57  turns 235
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 236
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 237
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 238
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 239
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 240
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#       X  #
+#    XXXX X#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 58  turns 241
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 242
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 243
+
+############
+#          #
+#          #
+#    X     #
+#    X     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 244
+
+############
+#          #
+#          #
+#          #
+#   X      #
+#   X      #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 245
+
+############
+#          #
+#          #
+#          #
+#          #
+#  X       #
+#  X       #
+#  X       #
+#  X       #
+#          #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 246
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+# X        #
+# X        #
+# X        #
+#          #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 247
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#X         #
+#X         #
+#X         #
+#       XX #
+#       XX #
+#    XXXXXX#
+# XXXX XXXX#
+# XXXXXXXXX#
+#XXXXXXXX X#
+############
+rows 20  blocks 59  turns 248
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X      XX #
+#X   XXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 60  turns 249
+
+############
+#          #
+#   XX     #
+#  XX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X      XX #
+#X   XXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 60  turns 250
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X  XX  XX #
+#X XXXXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 61  turns 251
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X  XX  XX #
+#X XXXXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 61  turns 252
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X  XX  XX #
+#X XXXXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 61  turns 253
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X  XX  XX #
+#X XXXXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 61  turns 254
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#X  XX  XX #
+#X XXXXXXXX#
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 21  blocks 61  turns 255
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X     XX #
+#XXXXX  XX #
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 22  blocks 62  turns 256
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X     XX #
+#XXXXX  XX #
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 22  blocks 62  turns 257
+
+############
+#          #
+#          #
+#     XX   #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X     XX #
+#XXXXX  XX #
+#XXXXX XXXX#
+#XXXXXXXX X#
+############
+rows 22  blocks 62  turns 258
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+# X   XXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 63  turns 259
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 64  turns 260
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 64  turns 261
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#    XX    #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 64  turns 262
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 263
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 264
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 265
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 266
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#       X  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 267
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#        X #
+#        X #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 268
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#         X#
+#         X#
+#          #
+#          #
+#      XX  #
+#    XXXX  #
+# X XXXXXX #
+#XXXXXX XX #
+#XXXXXXXX X#
+############
+rows 23  blocks 65  turns 269
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXXXX#
+# X XXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 66  turns 270
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXXXX#
+# X XXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 66  turns 271
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXXXX#
+# X XXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 66  turns 272
+
+############
+#          #
+#          #
+#          #
+#          #
+#  XXX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXXXX#
+# X XXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 66  turns 273
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+# XXX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#    XXXXXX#
+# X XXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 66  turns 274
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 67  turns 275
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 67  turns 276
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 67  turns 277
+
+############
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 67  turns 278
+
+############
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#        XX#
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 67  turns 279
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 280
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 281
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 282
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 283
+
+############
+#          #
+#          #
+#          #
+#          #
+# XX       #
+# X        #
+# X        #
+#          #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 284
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#X         #
+#X         #
+#          #
+#          #
+#        XX#
+#      XXXX#
+# XXXXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 23  blocks 68  turns 285
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XX    XXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 69  turns 286
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XX    XXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 69  turns 287
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XX    XXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 69  turns 288
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XX    XXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 69  turns 289
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#XX    XXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 69  turns 290
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXXXX#
+#XX   XXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 70  turns 291
+
+############
+#          #
+#  X       #
+#  XXX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXXXX#
+#XX   XXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 25  blocks 70  turns 292
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X  XXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 71  turns 293
+
+############
+#          #
+#  XX      #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  X  XXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 71  turns 294
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XX      #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 72  turns 295
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XX      #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 72  turns 296
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 73  turns 297
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 73  turns 298
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 74  turns 299
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 74  turns 300
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 75  turns 301
+
+############
+#          #
+#    X     #
+#    X     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 75  turns 302
+
+############
+#          #
+#          #
+#   X      #
+#   X      #
+#  XX      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 75  turns 303
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  X       #
+# XX       #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 75  turns 304
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# X        #
+#XX        #
+#          #
+#          #
+#          #
+#  XXXX    #
+#  XXXX    #
+#  XXXXXX  #
+#  XXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 26  blocks 75  turns 305
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 306
+
+############
+#          #
+#    X     #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 307
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 308
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 309
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+# X        #
+#          #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 310
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#X         #
+#          #
+#          #
+#          #
+#  XXXX    #
+# XXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 76  turns 311
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 312
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 313
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 314
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 315
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#       X  #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 316
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XXX #
+#        X #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXX    #
+# XXXXXXX  #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 77  turns 317
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 318
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 319
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#      X   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 320
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#      XX  #
+#       X  #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 321
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#       XX #
+#        X #
+#          #
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 322
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        XX#
+#         X#
+#          #
+#          #
+#X         #
+#XXXXXX    #
+#XXXXXXXXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 27  blocks 78  turns 323
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 324
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 325
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 326
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 327
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 328
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+# X        #
+#          #
+#          #
+#          #
+#X       X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 79  turns 329
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 330
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 331
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 332
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 333
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 334
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+# X        #
+#          #
+#X         #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 80  turns 335
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 81  turns 336
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 81  turns 337
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX      X #
+#XXXXXX  XX#
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 28  blocks 81  turns 338
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 339
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 340
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 341
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#      X   #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 342
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#       X  #
+#       X  #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 343
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#        X #
+#        X #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 344
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#         X#
+#X        X#
+#XX        #
+#XX        #
+#XX        #
+#XX    XXX #
+# XXXXXXXX #
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 82  turns 345
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX    XXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 83  turns 346
+
+############
+#          #
+#     X    #
+#    XX    #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX    XXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 83  turns 347
+
+############
+#          #
+#          #
+#      X   #
+#     XX   #
+#     X    #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX      XX#
+#XX    XXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 83  turns 348
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 349
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 350
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 351
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 352
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 353
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+# X        #
+#X         #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 84  turns 354
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 85  turns 355
+
+############
+#          #
+#  X       #
+#  XXX     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    X   #
+#XX   XX XX#
+#XX   XXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 29  blocks 85  turns 356
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    X   #
+#XXX  XX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 86  turns 357
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX    X   #
+#XXX  XX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 86  turns 358
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX XX X   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 87  turns 359
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX XX X   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 87  turns 360
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#     X    #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX XX X   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 87  turns 361
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX    #
+#XX XXXX   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 88  turns 362
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX    #
+#XX XXXX   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 88  turns 363
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX    #
+#XX XXXX   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 88  turns 364
+
+############
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX    #
+#XX XXXX   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 88  turns 365
+
+############
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#        XX#
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX    #
+#XX XXXX   #
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 88  turns 366
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX  XX#
+#XX XXXX XX#
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 89  turns 367
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX  XX#
+#XX XXXX XX#
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 89  turns 368
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX  XX#
+#XX XXXX XX#
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 89  turns 369
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#      X   #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXX  XX#
+#XX XXXX XX#
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 89  turns 370
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#       X  #
+#       X  #
+#X         #
+#XX        #
+#XX        #
+#XX XXX  XX#
+#XX XXXX XX#
+#XXXXXXX XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 30  blocks 89  turns 371
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXXXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 31  blocks 90  turns 372
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXXXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 31  blocks 90  turns 373
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXXXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 31  blocks 90  turns 374
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX XXXXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 31  blocks 90  turns 375
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 376
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 377
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 378
+
+############
+#          #
+#          #
+#          #
+#  X       #
+#  XX      #
+#   X      #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 379
+
+############
+#          #
+#          #
+#          #
+#          #
+# X        #
+# XX       #
+#  X       #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 380
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+# X        #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 91  turns 381
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 92  turns 382
+
+############
+#          #
+#          #
+#    XXXX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXX      #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 92  turns 383
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 93  turns 384
+
+############
+#          #
+#          #
+#  XXXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 93  turns 385
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX    #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 94  turns 386
+
+############
+#          #
+#     XX   #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX    #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 94  turns 387
+
+############
+#          #
+#          #
+#      XX  #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX    #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 94  turns 388
+
+############
+#          #
+#          #
+#          #
+#       XX #
+#       XX #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX    #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 94  turns 389
+
+############
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#        XX#
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX    #
+#XXXXXXXX  #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 33  blocks 94  turns 390
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX  XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 34  blocks 95  turns 391
+
+############
+#          #
+#    XX    #
+#     XX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX  XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 34  blocks 95  turns 392
+
+############
+#          #
+#          #
+#     XX   #
+#      XX  #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XXXXXX  XX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 34  blocks 95  turns 393
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 394
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 395
+
+############
+#          #
+#          #
+#    X     #
+#    X     #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 396
+
+############
+#          #
+#          #
+#          #
+#   X      #
+#   X      #
+#   X      #
+#   X      #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 397
+
+############
+#          #
+#          #
+#          #
+#          #
+#  X       #
+#  X       #
+#  X       #
+#  X       #
+#          #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 398
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+# X        #
+# X        #
+# X        #
+#          #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 399
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#X         #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 96  turns 400
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#X         #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 401
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#X         #
+#X         #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 402
+
+############
+#          #
+#          #
+#    X     #
+#    X     #
+#    X     #
+#    X     #
+#X         #
+#X         #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 403
+
+############
+#          #
+#          #
+#          #
+#   X      #
+#   X      #
+#   X      #
+#X  X      #
+#X         #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 404
+
+############
+#          #
+#          #
+#          #
+#          #
+#  X       #
+#  X       #
+#X X       #
+#X X       #
+#X         #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 405
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+# X        #
+#XX        #
+#XX        #
+#XX        #
+#X         #
+#X         #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 97  turns 406
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX   XX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 98  turns 407
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX    #
+#XX XXXX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 99  turns 408
+
+############
+#          #
+#      X   #
+#    XXX   #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX    #
+#XX XXXX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 99  turns 409
+
+############
+#          #
+#          #
+#       X  #
+#     XXX  #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX    #
+#XX XXXX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 99  turns 410
+
+############
+#          #
+#          #
+#          #
+#        X #
+#      XXX #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX    #
+#XX XXXX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 99  turns 411
+
+############
+#          #
+#          #
+#          #
+#          #
+#         X#
+#       XXX#
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX    #
+#XX XXXX   #
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 99  turns 412
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 100  turns 413
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 100  turns 414
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XX  XX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 100  turns 415
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 101  turns 416
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 101  turns 417
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#          #
+#X         #
+#XX        #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 101  turns 418
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 102  turns 419
+
+############
+#          #
+#     XX   #
+#    XX    #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 102  turns 420
+
+############
+#          #
+#          #
+#      XX  #
+#     XX   #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 102  turns 421
+
+############
+#          #
+#          #
+#          #
+#       XX #
+#      XX  #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 102  turns 422
+
+############
+#          #
+#          #
+#          #
+#          #
+#        XX#
+#       XX #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX      #
+#XXXXXX   X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 102  turns 423
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX    XX#
+#XXXXXX XXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 103  turns 424
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX    XX#
+#XXXXXX XXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 103  turns 425
+
+############
+#          #
+#          #
+#     X    #
+#     XX   #
+#      X   #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXXX    XX#
+#XXXXXX XXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 35  blocks 103  turns 426
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 427
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 428
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#   X      #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 429
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#    X     #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 430
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#     XXX  #
+#     X    #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 431
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#      XXX #
+#X     X   #
+#XX        #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 432
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X      XXX#
+#XX     X  #
+#XXXX      #
+#XXXX X    #
+#XXXX XX XX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 104  turns 433
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 105  turns 434
+
+############
+#          #
+#  XX      #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 105  turns 435
+
+############
+#          #
+#          #
+# XX       #
+#  XX      #
+#          #
+#          #
+#          #
+#X         #
+#XX        #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 105  turns 436
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 106  turns 437
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 106  turns 438
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#          #
+#          #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 106  turns 439
+
+############
+#          #
+#          #
+#          #
+# XX       #
+# XX       #
+#          #
+#          #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 106  turns 440
+
+############
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#          #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 106  turns 441
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 107  turns 442
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 107  turns 443
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 107  turns 444
+
+############
+#          #
+#          #
+#          #
+# XX       #
+# XX       #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 107  turns 445
+
+############
+#    XX    #
+#    XX    #
+#          #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 108  turns 446
+
+############
+#          #
+#   XX     #
+#   XX     #
+#XX        #
+#XX        #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 108  turns 447
+
+############
+#          #
+#          #
+#  XX      #
+#XXXX      #
+#XX        #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 108  turns 448
+
+############
+#          #
+#          #
+#          #
+#XXXX      #
+#XXXX      #
+#XX        #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 108  turns 449
+
+############
+#          #
+#          #
+#          #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XX        #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 108  turns 450
+
+############
+#     X    #
+#   XXX    #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 451
+
+############
+#          #
+#    X     #
+#    X     #
+#XX  XX    #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 452
+
+############
+#          #
+#          #
+#          #
+#XX XXX    #
+#XX X      #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 453
+
+############
+#          #
+#          #
+#          #
+#XX        #
+#XX  XXX   #
+#XXXXX     #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 454
+
+############
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX XXX  #
+#XXXX X    #
+#XXX       #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 455
+
+############
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX  XXX #
+#XXX   X   #
+#XXXX      #
+#XXXX      #
+#XXXX X XXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 109  turns 456
+
+############
+#          #
+#   XXXX   #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 110  turns 457
+
+############
+#          #
+#     X    #
+#     X    #
+#XX   X    #
+#XX   X    #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 110  turns 458
+
+############
+#          #
+#          #
+#    X     #
+#XX  X     #
+#XX  X     #
+#XXXXX     #
+#XXXX      #
+#XXX       #
+#XXXX      #
+#XXXX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 36  blocks 110  turns 459
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXX     #
+#XXXXX XXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 111  turns 460
+
+############
+#          #
+#    X     #
+#    X     #
+#    XX    #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXX     #
+#XXXXX XXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 111  turns 461
+
+############
+#          #
+#          #
+#          #
+#   XXX    #
+#   X      #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXX     #
+#XXXXX XXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 111  turns 462
+
+############
+#          #
+#          #
+#          #
+#          #
+#    XXX   #
+#XX  X     #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXX     #
+#XXXXX XXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 111  turns 463
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX   XXX  #
+#XX   X    #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXX     #
+#XXXXX XXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 111  turns 464
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 465
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 466
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 467
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#XX    X   #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 468
+
+############
+#          #
+#          #
+#          #
+#          #
+#      XX  #
+#XX     X  #
+#XX     X  #
+#XXXX      #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 469
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX     XX #
+#XX      X #
+#XXXX    X #
+#XXXX      #
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 470
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX      XX#
+#XXXX     X#
+#XXXX     X#
+#XXX       #
+#XXXXXXXX  #
+#XXXXXXXXX #
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 38  blocks 112  turns 471
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX     XX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 113  turns 472
+
+############
+#          #
+#     X    #
+#    XX    #
+#    X     #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX     XX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 113  turns 473
+
+############
+#          #
+#          #
+#      X   #
+#     XX   #
+#     X    #
+#          #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX     XX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 113  turns 474
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#      X   #
+#XX        #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX     XX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 113  turns 475
+
+############
+#          #
+#          #
+#          #
+#          #
+#        X #
+#       XX #
+#XX     X  #
+#XX        #
+#XXXX      #
+#XXXX      #
+#XXX     XX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 113  turns 476
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX    X #
+#XXXX   XX #
+#XXX    XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 114  turns 477
+
+############
+#          #
+#     XX   #
+#    XX    #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX    X #
+#XXXX   XX #
+#XXX    XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 114  turns 478
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX    X #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 115  turns 479
+
+############
+#          #
+#    X     #
+#    XXX   #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX    X #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 115  turns 480
+
+############
+#          #
+#          #
+#     X    #
+#     XXX  #
+#          #
+#          #
+#XX        #
+#XX        #
+#XXXX    X #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 115  turns 481
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX   X    #
+#XXXX XXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 116  turns 482
+
+############
+#          #
+#    X     #
+#    XX    #
+#     X    #
+#          #
+#          #
+#XX        #
+#XX   X    #
+#XXXX XXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 116  turns 483
+
+############
+#          #
+#          #
+#   X      #
+#   XX     #
+#    X     #
+#          #
+#XX        #
+#XX   X    #
+#XXXX XXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 116  turns 484
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#XX X      #
+#XX XXX    #
+#XXXXXXXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 485
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#XX X      #
+#XX XXX    #
+#XXXXXXXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 486
+
+############
+#          #
+#          #
+#      X   #
+#      X   #
+#      X   #
+#      X   #
+#XX X      #
+#XX XXX    #
+#XXXXXXXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 487
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#       X  #
+#       X  #
+#XX X   X  #
+#XX XXX    #
+#XXXXXXXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 488
+
+############
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        X #
+#XX X    X #
+#XX XXX  X #
+#XXXXXXXXX #
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 489
+
+############
+#          #
+#          #
+#          #
+#          #
+#          #
+#         X#
+#XX X     X#
+#XX XXX   X#
+#XXXXXXXXXX#
+#XXXX XXXX #
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 39  blocks 117  turns 490
+
+############
+#   X      #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#          #
+#XX X     X#
+#XX XXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 118  turns 491
+
+############
+#          #
+#    XX    #
+#    X     #
+#    X     #
+#          #
+#          #
+#          #
+#XX X     X#
+#XX XXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 118  turns 492
+
+############
+#          #
+#          #
+#   XX     #
+#   X      #
+#   X      #
+#          #
+#          #
+#XX X     X#
+#XX XXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 118  turns 493
+
+############
+#          #
+#          #
+#          #
+#  XX      #
+#  X       #
+#  X       #
+#          #
+#XX X     X#
+#XX XXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 118  turns 494
+
+############
+#   XX     #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#  XX      #
+#XXXX     X#
+#XXXXXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 119  turns 495
+
+############
+#          #
+#    XX    #
+#     XX   #
+#          #
+#          #
+#          #
+#  XX      #
+#XXXX     X#
+#XXXXXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 119  turns 496
+
+############
+#          #
+#          #
+#     XX   #
+#      XX  #
+#          #
+#          #
+#  XX      #
+#XXXX     X#
+#XXXXXX   X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 119  turns 497
+
+############
+#          #
+#   XXXX   #
+#          #
+#          #
+#          #
+#          #
+#  XX      #
+#XXXX XX  X#
+#XXXXXXXX X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 120  turns 498
+
+############
+#          #
+#     X    #
+#     X    #
+#     X    #
+#     X    #
+#          #
+#  XX      #
+#XXXX XX  X#
+#XXXXXXXX X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 120  turns 499
+
+############
+#          #
+#          #
+#      X   #
+#      X   #
+#      X   #
+#      X   #
+#  XX      #
+#XXXX XX  X#
+#XXXXXXXX X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 120  turns 500
+
+############
+#          #
+#          #
+#          #
+#       X  #
+#       X  #
+#       X  #
+#  XX   X  #
+#XXXX XX  X#
+#XXXXXXXX X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 120  turns 501
+
+############
+#          #
+#          #
+#          #
+#          #
+#        X #
+#        X #
+#  XX    X #
+#XXXX XX XX#
+#XXXXXXXX X#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 40  blocks 120  turns 502
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#        X #
+#  XX    X #
+#XXXX XX XX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 121  turns 503
+
+############
+#          #
+#    X     #
+#   XX     #
+#    X     #
+#          #
+#          #
+#        X #
+#  XX    X #
+#XXXX XX XX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 121  turns 504
+
+############
+#          #
+#          #
+#     X    #
+#    XX    #
+#     X    #
+#          #
+#        X #
+#  XX    X #
+#XXXX XX XX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 121  turns 505
+
+############
+#          #
+#          #
+#          #
+#      X   #
+#     XX   #
+#      X   #
+#        X #
+#  XX    X #
+#XXXX XX XX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 121  turns 506
+
+############
+#          #
+#          #
+#          #
+#          #
+#       X  #
+#      XX  #
+#       XX #
+#  XX    X #
+#XXXX XX XX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 121  turns 507
+
+############
+#    XX    #
+#    XX    #
+#          #
+#          #
+#          #
+#          #
+#       XX #
+#  XX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 122  turns 508
+
+############
+#          #
+#   XX     #
+#   XX     #
+#          #
+#          #
+#          #
+#       XX #
+#  XX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 122  turns 509
+
+############
+#          #
+#          #
+#  XX      #
+#  XX      #
+#          #
+#          #
+#       XX #
+#  XX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 122  turns 510
+
+############
+#          #
+#          #
+#          #
+# XX       #
+# XX       #
+#          #
+#       XX #
+#  XX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 122  turns 511
+
+############
+#          #
+#          #
+#          #
+#          #
+#XX        #
+#XX        #
+#       XX #
+#  XX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 122  turns 512
+
+############
+#    XX    #
+#   XX     #
+#          #
+#          #
+#          #
+#          #
+#XX     XX #
+#XXXX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 123  turns 513
+
+############
+#          #
+#     XX   #
+#    XX    #
+#          #
+#          #
+#          #
+#XX     XX #
+#XXXX  XXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 123  turns 514
+
+############
+#    X     #
+#   XXX    #
+#          #
+#          #
+#          #
+#          #
+#XX   XXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 124  turns 515
+
+############
+#          #
+#   X      #
+#  XXX     #
+#          #
+#          #
+#          #
+#XX   XXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 124  turns 516
+
+############
+#     X    #
+#   XXX    #
+#          #
+#          #
+#          #
+#   X      #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 125  turns 517
+
+############
+#          #
+#   XX     #
+#    X     #
+#    X     #
+#          #
+#   X      #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 125  turns 518
+
+############
+#          #
+#          #
+#    XX    #
+#     X    #
+#     X    #
+#   X      #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 125  turns 519
+
+############
+#          #
+#          #
+#          #
+#     XX   #
+#      X   #
+#   X  X   #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 125  turns 520
+
+############
+#          #
+#   XXXX   #
+#          #
+#      XX  #
+#       X  #
+#   X   X  #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 126  turns 521
+
+############
+#          #
+#     X    #
+#     X    #
+#     XXX  #
+#     X X  #
+#   X   X  #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 126  turns 522
+
+############
+#          #
+#          #
+#     X    #
+#     XXX  #
+#     X X  #
+#   X X X  #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 126  turns 523
+
+############
+#   XX     #
+#    XX    #
+#     X    #
+#     XXX  #
+#     X X  #
+#   X X X  #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 127  turns 524
+
+############
+#    XX    #
+#     XX   #
+#     X    #
+#     XXX  #
+#     X X  #
+#   X X X  #
+#XXXXXXXXX #
+#XXXXXXXXX #
+#XXXX XXXXX#
+#XXXX XXXXX#
+#XXX XX XXX#
+#XXXXXXXX X#
+#XX XXXXXXX#
+# XXXXXXXXX#
+#XXXXXX XXX#
+#XXXXXXXX X#
+############
+rows 41  blocks 128  turns 525
+game over
+

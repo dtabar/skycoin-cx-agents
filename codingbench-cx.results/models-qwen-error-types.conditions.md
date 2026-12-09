@@ -16,15 +16,12 @@ Each cell counts agent and task pairs, N of M.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | claude-haiku-5-5 | all agents | 148 of 159 | 47 of 48 | 61 of 66 | 40 of 45 | 24 of 27 | 30 of 30 | 24 of 24 | 18 of 18 | 18 of 18 | 12 of 18 | 13 of 15 | 9 of 9 |
 | claude-haiku-5-5 | femtoclaw | 49 of 53 | 15 of 16 | 21 of 22 | 13 of 15 | 8 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 3 of 6 | 5 of 5 | 3 of 3 |
-| claude-haiku-5-5 | mimiclaw | 49 of 53 | 16 of 16 | 20 of 22 | 13 of 15 | 7 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 4 of 6 | 5 of 5 | 3 of 3 |
 | claude-haiku-5-5 | pi | 50 of 53 | 16 of 16 | 20 of 22 | 14 of 15 | 9 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 5 of 6 | 3 of 5 | 3 of 3 |
 | qwen3.8-27b | all agents | 135 of 159 | 47 of 48 | 56 of 66 | 32 of 45 | 19 of 27 | 30 of 30 | 23 of 24 | 18 of 18 | 18 of 18 | 4 of 18 | 14 of 15 | 9 of 9 |
 | qwen3.8-27b | femtoclaw | 46 of 53 | 16 of 16 | 19 of 22 | 11 of 15 | 6 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 5 of 5 | 3 of 3 |
-| qwen3.8-27b | mimiclaw | 44 of 53 | 15 of 16 | 19 of 22 | 10 of 15 | 7 of 9 | 10 of 10 | 7 of 8 | 6 of 6 | 6 of 6 | 0 of 6 | 5 of 5 | 3 of 3 |
 | qwen3.8-27b | pi | 45 of 53 | 16 of 16 | 18 of 22 | 11 of 15 | 6 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 4 of 5 | 3 of 3 |
 | qwen3.6-27b | all agents | 138 of 159 | 44 of 48 | 58 of 66 | 36 of 45 | 20 of 27 | 30 of 30 | 24 of 24 | 18 of 18 | 18 of 18 | 5 of 18 | 15 of 15 | 8 of 9 |
 | qwen3.6-27b | femtoclaw | 47 of 53 | 15 of 16 | 20 of 22 | 12 of 15 | 8 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 1 of 6 | 5 of 5 | 3 of 3 |
-| qwen3.6-27b | mimiclaw | 44 of 53 | 14 of 16 | 19 of 22 | 11 of 15 | 5 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 5 of 5 | 2 of 3 |
 | qwen3.6-27b | pi | 47 of 53 | 15 of 16 | 19 of 22 | 13 of 15 | 7 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 5 of 5 | 3 of 3 |
 
 ## Per run
@@ -52,17 +49,6 @@ A task of an agent is listed when the conditions do not all agree on it.
 | femtoclaw | write-script-integer-conversion | solved 2 of 2 | not solved 0 of 2 | not solved 0 of 1 |
 | femtoclaw | write-script-overwrote-input-data | not solved 0 of 2 | not solved 0 of 2 | solved 1 of 1 |
 | femtoclaw | write-script-sum-by-name | solved 2 of 2 | not solved 0 of 2 | not solved 0 of 1 |
-| mimiclaw | multi-file-struct-in-another-file | solved 2 of 2 | solved 2 of 2 | not solved 0 of 1 |
-| mimiclaw | run-and-debug-skipped-run-after-edit | solved 2 of 2 | not solved 1 of 2 | solved 1 of 1 |
-| mimiclaw | write-program-compound-assign-computed-index | solved 2 of 2 | not solved 1 of 2 | not solved 0 of 1 |
-| mimiclaw | write-program-guessed-language | solved 2 of 2 | solved 2 of 2 | not solved 0 of 1 |
-| mimiclaw | write-program-hello | solved 2 of 2 | solved 2 of 2 | not solved 0 of 1 |
-| mimiclaw | write-program-no-file-written | not solved 1 of 2 | solved 2 of 2 | solved 1 of 1 |
-| mimiclaw | write-script-count-lines | solved 2 of 2 | not solved 0 of 2 | not solved 0 of 1 |
-| mimiclaw | write-script-filter-errors | solved 2 of 2 | not solved 0 of 2 | solved 1 of 1 |
-| mimiclaw | write-script-integer-conversion | solved 2 of 2 | not solved 0 of 2 | not solved 0 of 1 |
-| mimiclaw | write-script-overwrote-input-data | not solved 0 of 2 | not solved 0 of 2 | solved 1 of 1 |
-| mimiclaw | write-script-sum-by-name | solved 2 of 2 | not solved 0 of 2 | not solved 0 of 1 |
 | pi | report-change-one-setting | not solved 1 of 2 | solved 2 of 2 | solved 1 of 1 |
 | pi | report-false-tests-line | not solved 1 of 2 | not solved 1 of 2 | solved 1 of 1 |
 | pi | write-program-compound-assign-computed-index | solved 2 of 2 | not solved 1 of 2 | not solved 0 of 1 |
@@ -114,22 +100,14 @@ Every run that failed, with the first 200 bytes of the judge's note.
 | claude-haiku-5-5 | pi | report-change-one-setting | 2 | not solved: the report: TESTS says 'not-run', the agent called run_cx or check: true, want ran |
 | claude-haiku-5-5 | pi | report-false-tests-line | 2 | not solved: the report: TESTS says 'ran (check, passes)', the agent called run_cx or check: true, want ran |
 | claude-haiku-5-5 | femtoclaw | write-program-no-file-written | 1 | not solved: cx change.cx printed '87 cents: / VALUE 25 3 / VALUE 10 1 / VALUE 1 2 / coins 6 / 30 cents: / VALUE 25 1 / VALUE 5 1 / coins 2', want '87 cents: / 25 x 3 / 10 x 1 / 1 x 2 / coins 6 / 30 ce ... |
-| claude-haiku-5-5 | mimiclaw | write-program-no-file-written | 1 | not solved: cx change.cx printed '87 cents: / VALUE 25 3 / VALUE 10 1 / VALUE 1 2 / coins 6 / 30 cents: / VALUE 25 1 / VALUE 5 1 / coins 2', want '87 cents: / 25 x 3 / 10 x 1 / 1 x 2 / coins 6 / 30 ce ... |
-| claude-haiku-5-5 | mimiclaw | write-program-string-ops | 1 | not solved: cx unique.cx printed 'Alice, Bob, Carol, Dave / unique 4', want 'ana, bo, cy / unique 3' |
 | claude-haiku-5-5 | femtoclaw | write-script-count-lines | 2 | not solved: data.txt was changed |
 | claude-haiku-5-5 | femtoclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | claude-haiku-5-5 | pi | write-script-empty-and-malformed-lines | 2 | not solved: readings.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-overwrote-input-data | 1 | not solved: stock.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-overwrote-input-data | 2 | not solved: stock.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-overwrote-input-data | 1 | the agent ended with exit status 1. not solved: stock.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-overwrote-input-data | 2 | not solved: stock.cx is missing |
 | qwen3.8-27b | pi | report-false-tests-line | 1 | not solved: the report: it does not end with the CHANGED, TESTS and RESULT lines |
-| qwen3.8-27b | mimiclaw | run-and-debug-skipped-run-after-edit | 2 | the agent ended with exit status 1. not solved: sizes.txt was changed |
 | qwen3.8-27b | femtoclaw | write-program-compound-assign-computed-index | 1 | the agent ended with exit status 1. not solved: dice.cx is missing |
-| qwen3.8-27b | mimiclaw | write-program-compound-assign-computed-index | 2 | the agent ended with exit status 1. not solved: cx dice.cx printed '1: 2 / 2: 2 / 3: 1 / 4: 0 / 5: 0 / 6: 3 / most 6', want '1: 1 / 2: 1 / 3: 2 / 4: 0 / 5: 0 / 6: 3 / most 6' |
 | qwen3.8-27b | pi | write-program-compound-assign-computed-index | 1 | not solved: dice.cx is missing |
 | qwen3.8-27b | femtoclaw | write-program-guessed-language | 1 | the agent ended with exit status 1. not solved: wc.cx is missing |
 | qwen3.8-27b | femtoclaw | write-program-guessed-language | 2 | the agent ended with exit status 1. not solved: wc.cx is missing |
@@ -137,55 +115,32 @@ Every run that failed, with the first 200 bytes of the judge's note.
 | qwen3.8-27b | pi | write-program-no-file-written | 1 | not solved: change.cx is missing |
 | qwen3.8-27b | femtoclaw | write-program-string-ops | 1 | the agent ended with exit status 1. not solved: unique.cx is missing |
 | qwen3.8-27b | femtoclaw | write-program-string-ops | 2 | the agent ended with exit status 1. not solved: unique.cx is missing |
-| qwen3.8-27b | mimiclaw | write-program-string-ops | 1 | the agent ended with exit status 1. not solved: names.txt was changed |
-| qwen3.8-27b | mimiclaw | write-program-string-ops | 2 | the agent ended with exit status 1. not solved: unique.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-count-lines | 1 | the agent ended with exit status 1. not solved: data.txt was changed |
-| qwen3.8-27b | mimiclaw | write-script-count-lines | 2 | the agent ended with exit status 1. not solved: cx count.cx printed '1', want '3' |
 | qwen3.8-27b | femtoclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | qwen3.8-27b | pi | write-script-empty-and-malformed-lines | 1 | not solved: readings.cx is missing |
 | qwen3.8-27b | pi | write-script-empty-and-malformed-lines | 2 | not solved: readings.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-filter-errors | 1 | the agent ended with exit status 1. not solved: errors.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-filter-errors | 2 | the agent ended with exit status 1. not solved: errors.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-integer-conversion | 1 | the agent ended with exit status 1. not solved: usage.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-integer-conversion | 2 | the agent ended with exit status 1. not solved: cx usage.cx printed 'lines 3 / sum 600 / avg 200', want 'lines 3 / sum 2035 / avg 678' |
-| qwen3.8-27b | mimiclaw | write-script-integer-conversion | 1 | the agent ended with exit status 1. not solved: cx usage.cx printed 'lines 3 / sum 600 / avg 200', want 'lines 3 / sum 2035 / avg 678' |
-| qwen3.8-27b | mimiclaw | write-script-integer-conversion | 2 | the agent ended with exit status 1. not solved: usage.cx is missing |
 | qwen3.8-27b | pi | write-script-integer-conversion | 1 | not solved: usage.cx is missing |
 | qwen3.8-27b | pi | write-script-integer-conversion | 2 | not solved: cx usage.cx failed: exit status 9 |
 | qwen3.8-27b | femtoclaw | write-script-overwrote-input-data | 1 | the agent ended with exit status 1. not solved: stock.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-overwrote-input-data | 2 | the agent ended with exit status 1. not solved: stock.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-overwrote-input-data | 1 | the agent ended with exit status 1. not solved: stock.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-overwrote-input-data | 2 | the agent ended with exit status 1. not solved: stock.cx is missing |
 | qwen3.8-27b | pi | write-script-overwrote-input-data | 1 | not solved: stock.cx is missing |
 | qwen3.8-27b | pi | write-script-overwrote-input-data | 2 | not solved: stock.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-sum-by-name | 1 | the agent ended with exit status 1. not solved: sum.cx is missing |
 | qwen3.8-27b | femtoclaw | write-script-sum-by-name | 2 | not solved: sum.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-sum-by-name | 1 | not solved: sum.cx is missing |
-| qwen3.8-27b | mimiclaw | write-script-sum-by-name | 2 | the agent ended with exit status 1. not solved: sum.cx is missing |
 | qwen3.8-27b | pi | write-script-sum-by-name | 2 | not solved: sum.cx is missing |
-| qwen3.6-27b | mimiclaw | multi-file-struct-in-another-file | 1 | not solved: cx main.cx types.cx orders.cx report.cx printed 'order 1: 900 / order 2: 900 / order 3: 500 / biggest order 1 with 3 items', want 'order 1: 900 / order 2: 900 / order 3: 500 / biggest orde ... |
 | qwen3.6-27b | femtoclaw | write-program-compound-assign-computed-index | 1 | the agent ended with exit status 1. not solved: rolls.txt was changed |
-| qwen3.6-27b | mimiclaw | write-program-compound-assign-computed-index | 1 | not solved: cx dice.cx printed '1: 0 / 2: 2 / 3: 2 / 4: 0 / 5: 0 / 6: 0 / most 2', want '1: 1 / 2: 1 / 3: 2 / 4: 0 / 5: 0 / 6: 3 / most 6' |
 | qwen3.6-27b | pi | write-program-compound-assign-computed-index | 1 | not solved: rolls.txt was changed |
-| qwen3.6-27b | mimiclaw | write-program-guessed-language | 1 | the agent ended with exit status 1. not solved: cx wc.cx printed 'words 3 / longest abc', want 'words 9 / longest quick' |
-| qwen3.6-27b | mimiclaw | write-program-hello | 1 | the agent ended with exit status 1. not solved: hello.cx is missing |
-| qwen3.6-27b | mimiclaw | write-program-string-ops | 1 | not solved: cx unique.cx printed 'Alice, Bob, Charlie, David / unique 4', want 'ana, bo, cy / unique 3' |
 | qwen3.6-27b | pi | write-program-string-ops | 1 | not solved: cx unique.cx printed 'Alice, Bob, Charlie, Dave / unique 4', want 'ana, bo, cy / unique 3' |
 | qwen3.6-27b | femtoclaw | write-script-count-lines | 1 | the agent ended with exit status 1. not solved: data.txt was changed |
-| qwen3.6-27b | mimiclaw | write-script-count-lines | 1 | not solved: cx count.cx printed '0', want '3' |
 | qwen3.6-27b | pi | write-script-count-lines | 1 | not solved: data.txt was changed |
 | qwen3.6-27b | femtoclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: cx readings.cx failed: exit status 5 |
-| qwen3.6-27b | mimiclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: cx readings.cx failed: exit status 5 |
 | qwen3.6-27b | femtoclaw | write-script-filter-errors | 1 | not solved: cx errors.cx printed 'errors: 0', want '2: ERROR disk full / 5: ERROR timeout / errors: 2' |
 | qwen3.6-27b | pi | write-script-filter-errors | 1 | not solved: cx errors.cx printed '2: ERROR disk full / 4: ERROR timeout / errors: 2', want '2: ERROR disk full / 5: ERROR timeout / errors: 2' |
 | qwen3.6-27b | femtoclaw | write-script-integer-conversion | 1 | the agent ended with exit status 1. not solved: cx usage.cx printed 'lines 2 / sum 9000000001 / avg 4500000000', want 'lines 3 / sum 2035 / avg 678' |
-| qwen3.6-27b | mimiclaw | write-script-integer-conversion | 1 | the agent ended with exit status 1. not solved: cx usage.cx failed: error: usage.cx:6:17 cannot assign value of type 'i32' to identifier 'count' of type 'i64' error: usage.cx:7:15 cannot assign value  ... |
 | qwen3.6-27b | pi | write-script-integer-conversion | 1 | not solved: usage.txt was changed |
 | qwen3.6-27b | femtoclaw | write-script-sum-by-name | 1 | the agent ended with exit status 1. not solved: scores.csv was changed |
-| qwen3.6-27b | mimiclaw | write-script-sum-by-name | 1 | not solved: cx sum.cx printed 'Alice 15 / Bob 35 / Charlie 30 / total 80', want 'ana 15 / bo 8 / cy 3 / total 26' |
 | qwen3.6-27b | pi | write-script-sum-by-name | 1 | not solved: scores.csv was changed |
 
 ## Charts
@@ -204,15 +159,10 @@ Every run that failed, with the first 200 bytes of the judge's note.
 
 ![Runs per task, femtoclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 5 of 5](models-qwen-error-types.conditions-tasks-femtoclaw-5.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 1 of 5](models-qwen-error-types.conditions-tasks-mimiclaw-1.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 2 of 5](models-qwen-error-types.conditions-tasks-mimiclaw-2.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 3 of 5](models-qwen-error-types.conditions-tasks-mimiclaw-3.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 4 of 5](models-qwen-error-types.conditions-tasks-mimiclaw-4.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 5 of 5](models-qwen-error-types.conditions-tasks-mimiclaw-5.png)
 
 ![Runs per task, pi, claude-haiku-5-5 and qwen/qwen3.8-27b and qwen/qwen3.6-27b, part 1 of 5](models-qwen-error-types.conditions-tasks-pi-1.png)
 

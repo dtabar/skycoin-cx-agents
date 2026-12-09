@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=422
-I changed `/spiffs/config.cx` so `Limit` is now `5`. I also moved `global Limit` onto its own line in `count.cx`, because the CX reference says a function that uses a global should start with that line.
-
-I can't run `cx count.cx config.cx` from here. I only have file, GPIO, time, search, and scheduling tools, with no way to execute programs. You'll need to run it on your side. It should print 1 through 5, one per line.

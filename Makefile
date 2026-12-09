@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: generate cx cx-opcount cx-wasm tools workflow webgui webgui-check deskrunner server vet test-go test test-wasm test-tui replay replay-results check-names check help
+.PHONY: generate cx cx-opcount cx-wasm tools workflow webgui webgui-check deskrunner server vet test-go test test-wasm test-tui test-tetris cx-tetris tetris replay replay-results check-names check-file-names check help
 
 export GOWORK := off
 BUILD := build/microagents
@@ -59,6 +59,16 @@ test-wasm: cx-wasm ## Run every agent test on cx.wasm under Node, and the desk c
 test-tui: ## Replay each agent through cx-tui and compare the output
 	sh t0-cxtui-cx.tools/run-tests.sh
 
+cx-tetris: ## Build cx-tetris, cx with the tcell library of github.com/0magnet/cx-tcell, into build/microagents/cx-tetris
+	go build -o $(BUILD)/cx-tetris ./t0-cx-tools-cxtetris
+
+tetris: cx-tetris ## Play the CX Tetris on the terminal, ++seed=N in ARGS picks the game
+	cd t0-tetris-cx && ../$(BUILD)/cx-tetris --enable=file,cipher,tcell . ++screen=terminal $(ARGS)
+
+test-tetris: ## Replay the CX Tetris against the Go reference, play one game live and replay it twice, play two on a simulated tcell screen, and run the reload equivalence test
+	sh t0-tetris-cx.tools/run-tests.sh
+	sh t0-tetris-cx.tools/reload-tests.sh
+
 replay: ## Replay the scripted stub runs of the coding benchmark only
 	TESTS=codingbench/ sh microagents-cx.tools/run-tests.sh
 
@@ -69,10 +79,13 @@ replay-results: ## Replay every live model run of codingbench-cx.results without
 		$(BUILD)/codingbench -mode replay -run $$run -cx $(CURDIR)/$(BUILD)/cx -backendstore $(CURDIR)/$(BUILD)/backendstore -status $(BUILD)/replay-$$run.txt; \
 	done
 
-check-names: ## Check the Go names against the Naming section of AGENTS.md, see names-allowlist.txt
-	go run github.com/skycoin/skycoin-cx/t0-cx-tools-names -check names-allowlist.txt .
+check-names: ## Check the Go names against the Naming section of AGENTS.md, see naming-rule-exceptions.txt
+	go run github.com/skycoin/skycoin-cx/t0-cx-tools-names -check naming-rule-exceptions.txt .
 
-check: webgui-check vet check-names test-go test test-wasm test-tui ## Everything CI runs on linux
+check-file-names: ## Check that every Go file is named in hyphen-joined words after what it declares, see go-file-name-allowlist.txt
+	sh go-file-name-check.sh
+
+check: webgui-check vet check-names check-file-names test-go test test-wasm test-tui test-tetris ## Everything CI runs on linux
 
 help: ## Show this help
 	@awk -F':.*## ' '/^[a-z-]+:.*## / { printf "%-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)

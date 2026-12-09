@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=326
-I renamed `gCount` to `gTotal` in both files. `/spiffs/state.cx` declares `var gTotal i32 = 0`, and `/spiffs/main.cx` uses `gTotal` in its `global` line and both assignments.
-
-I ran it with `main.cx` and `state.cx` as the two files. It exits with code 0 and prints `20`, the same result the original code gives: (0 + 2) × 10.

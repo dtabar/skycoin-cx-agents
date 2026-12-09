@@ -1,7 +1,0 @@
-
-
-The file `/spiffs/sort.cx` has been created and runs correctly. It:
-
-- Implements a **bubble sort** in `sortInts()` without using any library sort.
-- Sorts `5, 3, 9, 1, 7, 3` into `1 3 3 5 7 9`.
-- Prints the min and max values: `min 1 max 9`.

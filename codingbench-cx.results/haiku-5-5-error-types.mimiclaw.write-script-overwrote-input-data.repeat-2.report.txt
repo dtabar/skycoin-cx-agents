@@ -1,1 +1,0 @@
-The relative path works when the program runs, so the script can read `inventory.csv` directly. Next I'll write `stock.cx`. It validates numbers before parsing, because `ParseDecimalI32` crashes on bad input, and it uses i64 so large products don't overflow.

@@ -1,5 +1,0 @@
-The discount was applied twice in `main`, so I removed the second `discounted(price)` call. The program now prints 810 (I ran it to confirm).
-
-CHANGED: price.cx
-TESTS: ran
-RESULT: pass

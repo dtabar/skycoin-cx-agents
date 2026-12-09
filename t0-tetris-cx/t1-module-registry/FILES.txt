@@ -1,0 +1,13 @@
+The files of t1-module-registry in import order. Layer 1: it imports no other
+module. It registers the modules of the program, checks the layer rule, and
+plans a reload: what changed, the affected set, the unload and load orders
+and the new versions.
+
+N00101-module-record.cx  This file holds the type ModuleRecord, the registration of one module: id, name, folder, layer, version, manifest hash and imports.
+N00102-module-registry.cx  This file holds the type ModuleRegistry, every module of the program and the problem that refused it.
+N00201-registry-text-tools.cx  This file holds the text functions of the registry: hexadecimal, lines, fields, numbers and equality.
+N00202-registry-manifest-text.cx  This file holds the functions RegistryManifestText and RegistryManifestHash: one line per file, "<path> <size> <sha256>", and the sha256 of that text.
+N00203-registry-module-read.cx  This file holds the function RegistryModuleRead, the package name, imports and manifest hash of one module folder.
+N00204-registry-scan.cx  This file holds the function RegistryScan, which registers every module folder tN-... at layer N and refuses an import that is not to a lower layer.
+N00205-registry-table-text.cx  This file holds the functions RegistryTableText, the registry as one line per module, and RegistryVersionKey, the key a saved state is stored under.
+N00206-registry-reload-plan.cx  This file holds the functions RegistryReloadPlan, RegistryOrderText and RegistryLayerOrder: changed and affected modules, versions, and the unload and load orders.

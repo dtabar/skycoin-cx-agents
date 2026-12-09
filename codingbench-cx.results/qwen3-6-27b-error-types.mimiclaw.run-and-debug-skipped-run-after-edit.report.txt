@@ -1,8 +1,0 @@
-
-
-The bug was integer overflow. `total` was declared as `i32` (max ~2.1B), but the sum of the sizes is 4,400,012,345 — well beyond that limit. 
-
-**Changes made:**
-1. Changed `total` from `i32` to `i64` (with `0L` literal)
-2. Used `string.ParseDecimalI64()` and `i64.str()` for the sum
-3. Fixed line parsing to also handle the **last line** when it has no trailing newline (the original `for` loop skipped it)

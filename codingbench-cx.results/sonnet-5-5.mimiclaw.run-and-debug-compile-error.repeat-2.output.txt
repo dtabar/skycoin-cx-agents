@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=410
-I fixed `/spiffs/main.cx`. I haven't re-run it, so the fix is untested.
-
-The log showed an error at line 8: `identifier 'nmae' does not exist`. Line 8 had a typo, `nmae` instead of `name`. The second error in the log, about `string.Concatenation` getting an `ident` instead of a `str`, came from the same typo.
-
-I changed `nmae` to `name`. The program should now print "sensor ready" and then "sensor stopped".

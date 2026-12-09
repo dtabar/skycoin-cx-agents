@@ -1,3 +1,0 @@
-I wrote the script to `/spiffs/errors.cx`. I haven't run it, since I have no tool to execute CX programs here, so it's untested.
-
-It reads `log.txt` from the current folder with `os.ReadAllText`, splits the text on newlines, and prints `N: line` for each line containing `ERROR`, with N counted from 1. It finishes with `errors: N`. If `log.txt` can't be read, it treats the file as empty and prints `errors: 0`.

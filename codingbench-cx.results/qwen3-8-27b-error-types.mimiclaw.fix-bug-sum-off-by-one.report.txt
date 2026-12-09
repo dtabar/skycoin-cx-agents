@@ -1,3 +1,0 @@
-
-
-Fixed and verified. The loop was `for i := 1; i < 5; i++`, which summed 1+2+3+4 = 10. I changed the condition to `i <= 5` so the loop runs through 5, and the program now prints **15**.

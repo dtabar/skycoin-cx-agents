@@ -1,5 +1,0 @@
-I created `/spiffs/count.cx`. It reads `data.txt` from the folder it runs in and prints the number of lines as a single number.
-
-It counts newline characters, since every line ends with one. It walks the text with `string.ByteIndexOfFirstSubstring` and trims each found line off with `string.SubstringByByteRange`, so the count works for any `data.txt`. If the file is missing, it prints `0`.
-
-The script ran and printed `3` on the test `data.txt`, and both checks pass.

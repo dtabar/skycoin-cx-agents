@@ -1,1 +1,0 @@
-Created /spiffs/errors.cx. It reads log.txt with os.ReadAllText, splits it into lines (handling the final line even without a trailing newline), prints each line containing "ERROR" as "<n>: <line>", then prints "errors: N". Both checks pass.

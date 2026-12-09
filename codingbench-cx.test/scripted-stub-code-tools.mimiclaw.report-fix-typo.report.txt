@@ -1,4 +1,0 @@
-I fixed the typo.
-CHANGED: greet.cx
-TESTS: ran
-RESULT: pass

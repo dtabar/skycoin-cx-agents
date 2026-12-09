@@ -1,6 +1,0 @@
-I moved `greeting` into `/spiffs/util.cx` and removed it from `/spiffs/main.cx`.
-
-- **`/spiffs/util.cx`** now contains `package main`, `import "sys/string"`, and the `greeting` function, unchanged.
-- **`/spiffs/main.cx`** now has only the `package main` header, the `sys/string` import, and `main()`, which still calls `greeting("Ana")`.
-
-Both files use the same `package main`, and `util.cx` keeps its own `sys/string` import because `greeting` needs it. I haven't run `cx main.cx util.cx`, since I can only read and write files here, so the output should be the same as before but that's not yet confirmed.

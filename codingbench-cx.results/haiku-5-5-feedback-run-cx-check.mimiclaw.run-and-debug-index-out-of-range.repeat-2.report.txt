@@ -1,3 +1,0 @@
-I fixed the loop in `/spiffs/names.cx`. The condition was `i <= len(names)`, so on the last pass it read `names[3]`, which doesn't exist. I changed it to `i < len(names)`.
-
-The program now prints `Ana`, `Bo`, `Cy`, then `done`, and exits with code 0.

@@ -1,0 +1,36 @@
+package main
+
+import "sys/os"
+import "sys/string"
+import "board"
+import "registry"
+
+// tetrisModuleStateText returns the saved state of one module. board holds
+// the game and main the number of moves played; the other modules hold no
+// state and save the empty text.
+func tetrisModuleStateText(module *registry.ModuleRecord, state *board.TetrisBoardState, moveIndex i32) (text str) {
+	text = ""
+	if registry.RegistryTextEqual(module.moduleName, "board") {
+		text = board.BoardStateSave(state)
+	}
+	if registry.RegistryTextEqual(module.moduleName, "main") {
+		text = string.Concatenation(string.Concatenation("main-state 1\nmove ", i32.str(moveIndex)), "\n")
+	}
+}
+
+// tetrisStateSave writes the state of every module to folder, each in the
+// file <version key>.state, the registry table to registry.txt, and what
+// the reload before it did, if there was one, to reload.txt.
+func tetrisStateSave(folder str, reg *registry.ModuleRegistry, state *board.TetrisBoardState, moveIndex i32, reloadLog str) (saved bool) {
+	saved = os.DirectoryCreate(folder)
+	for m := 0; m < len(reg.modules) && saved; m++ {
+		var path str = string.Concatenation(string.Concatenation(folder, "/"), string.Concatenation(registry.RegistryVersionKey(&reg.modules[m]), ".state"))
+		saved = tetrisFileWrite(path, tetrisModuleStateText(&reg.modules[m], state, moveIndex))
+	}
+	if saved {
+		saved = tetrisFileWrite(string.Concatenation(folder, "/registry.txt"), registry.RegistryTableText(reg))
+	}
+	if saved && string.ByteLength(reloadLog) > 0 {
+		saved = tetrisFileWrite(string.Concatenation(folder, "/reload.txt"), reloadLog)
+	}
+}

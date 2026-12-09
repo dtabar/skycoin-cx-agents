@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=293
-The broken file was `/spiffs/src/c.cx`. Its `three()` function ended in an incomplete expression, `r = 3 +`. I changed that line to `r = 3`.
-
-`cx src/a.cx src/b.cx src/c.cx` now prints `6` and exits with code 0. I ran it with `run_cx` on the three files, and I did not modify `a.cx` or `b.cx`.

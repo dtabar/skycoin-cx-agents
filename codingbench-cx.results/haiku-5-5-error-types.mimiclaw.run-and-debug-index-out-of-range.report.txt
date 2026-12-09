@@ -1,3 +1,0 @@
-I fixed the crash in `/spiffs/names.cx`. The loop condition was `i <= len(names)`, so on the last pass it read `names[3]`, which is past the end of the three-element slice. I changed it to `i < len(names)`.
-
-The program now prints `Ana`, `Bo`, `Cy`, then `done`, and exits with code 0.

@@ -1,7 +1,0 @@
-Done. Added the `clamp` function to /spiffs/lib.cx (keeping `double`), and the program prints:
-
-```
-0
-5
-10
-```

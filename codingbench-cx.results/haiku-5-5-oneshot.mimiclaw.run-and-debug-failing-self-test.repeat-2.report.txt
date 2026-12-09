@@ -1,8 +1,0 @@
-I changed the formula in `/spiffs/convert.cx` from `celsius * 5 / 9 + 32` to `celsius * 9 / 5 + 32`.
-
-I checked the arithmetic by hand, since I have no tool to run `cx`:
-- `fahrenheit(0)` = 0 × 9 / 5 + 32 = 32 (PASS)
-- `fahrenheit(100)` = 900 / 5 + 32 = 212 (PASS)
-- `fahrenheit(-40)` = -360 / 5 + 32 = -40 (PASS)
-
-The division is exact for all three inputs, so integer truncation doesn't affect the results. `main` and the `check` function are unchanged. `/spiffs/run.log` still holds the old output, so run `cx convert.cx` to confirm and regenerate it.

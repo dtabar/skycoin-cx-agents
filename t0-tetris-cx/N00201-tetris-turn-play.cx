@@ -1,0 +1,12 @@
+package main
+
+import "sys/string"
+import "board"
+import "render"
+
+// tetrisTurnPlay plays one move and prints the frame after it, followed by
+// an empty line, as termanim tetris.ReplayFramesText does.
+func tetrisTurnPlay(state *board.TetrisBoardState, move i32) {
+	board.BoardTurn(state, move)
+	string.PrintLine(render.RenderFrameText(state))
+}

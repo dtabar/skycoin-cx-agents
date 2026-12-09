@@ -113,16 +113,12 @@ is told every model has a 200000 token window.
 | model | harness | mean | largest |
 |---|---|---|---|
 | haiku-5-5 | femtoclaw | 5535 | 7007 |
-| haiku-5-5 | mimiclaw | 5002 | 6827 |
 | haiku-5-5 | pi | 5188 | 18558 |
 | qwen3-6-27b | femtoclaw | 4254 | 8229 |
-| qwen3-6-27b | mimiclaw | 3827 | 7448 |
 | qwen3-6-27b | pi | 3397 | 9227 |
 | qwen3-8-27b | femtoclaw | 4036 | 6030 |
-| qwen3-8-27b | mimiclaw | 3672 | 5242 |
 | qwen3-8-27b | pi | 3017 | 5582 |
 | sonnet-5-5 | femtoclaw | 6180 | 9364 |
-| sonnet-5-5 | mimiclaw | 5635 | 9079 |
 | sonnet-5-5 | pi | 4992 | 12069 |
 
 No request was rejected for its length and no run came near a window:

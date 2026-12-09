@@ -1,3 +1,0 @@
-I fixed `/spiffs/grid.cx`. It now prints the four lines you wanted, ending with `sum 60`, and both checks pass.
-
-The bug was that one `row` slice was created outside the loop and appended to `grid` on every pass. Each pass overwrote the same row, so the rows didn't hold their own values. I moved the `row` declaration inside the outer loop and build it with `append`, so each row is a fresh slice. The grid is still the `[][]i32` variable `grid`, and the printing still reads from it.

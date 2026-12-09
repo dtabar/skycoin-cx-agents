@@ -1,7 +1,0 @@
-package main
-
-// AgentSkillDescriptionText is the description of a skill file, the lines
-// after its title.
-type AgentSkillDescriptionText struct {
-	AgentSkillDescriptionTextStr str
-}

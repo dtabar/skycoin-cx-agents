@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=120
-Fixed. The bug was `rest = minutes % 100` instead of `% 60`.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

@@ -1,6 +1,0 @@
-package texts
-
-// ByteTextFormat returns the one byte string of byteValue, 0 to 255.
-func ByteTextFormat(state *State, byteValue i32) (byteText str) {
-	byteText = state.byteTable[byteValue]
-}

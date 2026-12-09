@@ -1,6 +1,0 @@
-package main
-
-// AgentSkillTitleText is the title of a skill file, its first line.
-type AgentSkillTitleText struct {
-	AgentSkillTitleTextStr str
-}

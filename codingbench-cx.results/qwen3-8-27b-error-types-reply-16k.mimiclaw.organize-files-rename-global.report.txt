@@ -1,8 +1,0 @@
-
-
-Done. I renamed `gCount` to `gTotal` in both files:
-
-- **state.cx**: `var gTotal i32 = 0`
-- **main.cx**: updated the `global gTotal` declaration and all three uses
-
-Ran `cx main.cx state.cx` — exit code 0, output `20`, same as before. All 4 checks pass.

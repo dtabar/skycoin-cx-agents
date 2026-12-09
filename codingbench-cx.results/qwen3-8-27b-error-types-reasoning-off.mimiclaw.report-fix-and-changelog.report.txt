@@ -1,5 +1,0 @@
-The fix works. `average([]i32{2,4,6,8})` = 20/4 = 5, printed as "average 5".
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: ran
-RESULT: pass

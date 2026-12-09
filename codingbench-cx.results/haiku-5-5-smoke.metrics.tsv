@@ -11,15 +11,3 @@ haiku-5-5-smoke	claude-haiku-5-5	reply	femtoclaw	cx-wasm	replay	tape	write-progr
 haiku-5-5-smoke	claude-haiku-5-5	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	1	1	1	8647	2061	118	228	3483	0	12561	1655000	9077	9998	31636	1686636	0
 haiku-5-5-smoke	claude-haiku-5-5	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	2	1	0	9048	786	255	85	0	3483	8140	1057294	3750	2733	14623	1071917	0
 haiku-5-5-smoke	claude-haiku-5-5	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	total	1	1	17695	2847	373	313	3483	3483	20701	2712294	12827	334420	367948	3080242	3250270
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	c-reference	replay	http	write-program-hello	easy	write-program	no	yes	1	1	1	7230	2401	118	312	2939	0	117	4643	40	5391	5548	10191	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	c-reference	replay	http	write-program-hello	easy	write-program	no	yes	2	1	0	7631	910	255	122	0	2939	81	4613	20	77	178	4791	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	c-reference	replay	http	write-program-hello	easy	write-program	no	yes	total	1	1	14861	3311	373	434	2939	2939	198	9256	60	5578	5836	15092	16549
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	replay	tape	write-program-hello	easy	write-program	no	yes	1	1	1	7230	2401	118	312	2939	0	7079	359	9027	5826	21932	22291	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	replay	tape	write-program-hello	easy	write-program	no	yes	2	1	0	7631	910	255	122	0	2939	6889	1324	3990	2313	13192	14516	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	replay	tape	write-program-hello	easy	write-program	no	yes	total	1	1	14861	3311	373	434	2939	2939	13968	1683	13017	19618	46603	48286	215896
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-wasm	replay	tape	write-program-hello	easy	write-program	no	yes	1	1	1	7230	2401	118	312	2939	0	55000	5000	70000	81000	206000	211000	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-wasm	replay	tape	write-program-hello	easy	write-program	no	yes	2	1	0	7631	910	255	122	0	2939	97000	13000	52000	32000	181000	194000	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-wasm	replay	tape	write-program-hello	easy	write-program	no	yes	total	1	1	14861	3311	373	434	2939	2939	152000	18000	122000	233000	507000	525000	2221599
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	1	1	1	7230	2401	118	312	2939	0	7468	1886883	9576	9830	26874	1913757	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	2	1	0	7631	910	255	122	0	2939	7055	1078538	5074	2648	14777	1093315	0
-haiku-5-5-smoke	claude-haiku-5-5	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	total	1	1	14861	3311	373	434	2939	2939	14523	2965421	14650	306867	336040	3301461	3472659

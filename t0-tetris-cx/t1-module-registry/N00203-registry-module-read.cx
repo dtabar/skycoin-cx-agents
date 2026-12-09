@@ -1,0 +1,55 @@
+package registry
+
+import "sys/os"
+import "sys/string"
+
+// RegistryModuleRead reads the module in folder at layer: its package name
+// and imports from the package and import lines of its .cx files, and the
+// hash of its manifest. Imports of the system libraries, sys/..., are not
+// modules and are left out.
+func RegistryModuleRead(folder str, layer i32) (module ModuleRecord) {
+	module.moduleFolder = folder
+	module.moduleLayer = layer
+	module.moduleName = ""
+	module.codeRevision = 1
+	module.rebindRevision = 0
+	var manifest str
+	var listed bool
+	manifest, listed = RegistryManifestText(folder)
+	module.manifestHash = RegistryManifestHash(manifest)
+	var files []str = RegistryLinesSplit(manifest)
+	for f := 0; f < len(files); f++ {
+		var name str = RegistryFieldsSplit(files[f])[0]
+		var nameLength i32 = string.ByteLength(name)
+		if nameLength > 3 && RegistryTextEqual(string.SubstringByByteRange(name, nameLength - 3, nameLength), ".cx") {
+			var path str = name
+			if !RegistryTextEqual(folder, ".") {
+				path = string.Concatenation(string.Concatenation(folder, "/"), name)
+			}
+			var text str
+			var found bool
+			text, found = os.ReadAllText(path)
+			var lines []str = RegistryLinesSplit(text)
+			for l := 0; l < len(lines); l++ {
+				var line str = lines[l]
+				if string.ByteIndexOfFirstSubstring(line, "package ") == 0 {
+					module.moduleName = string.SubstringByByteRange(line, 8, string.ByteLength(line))
+				}
+				if string.ByteIndexOfFirstSubstring(line, "import \"") == 0 {
+					var imported str = string.SubstringByByteRange(line, 8, string.ByteLength(line) - 1)
+					if string.ByteIndexOfFirstSubstring(imported, "sys/") != 0 {
+						var known bool = false
+						for i := 0; i < len(module.importNames); i++ {
+							if RegistryTextEqual(module.importNames[i], imported) {
+								known = true
+							}
+						}
+						if !known {
+							module.importNames = append(module.importNames, imported)
+						}
+					}
+				}
+			}
+		}
+	}
+}

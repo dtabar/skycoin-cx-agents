@@ -1,8 +1,0 @@
-I changed the formula in `/spiffs/convert.cx` from `celsius * 5 / 9 + 32` to `celsius * 9 / 5 + 32`.
-
-I checked the three cases by hand:
-- `fahrenheit(0)` gives 32, as expected.
-- `fahrenheit(100)` gives 900/5 + 32 = 212, as expected. The old formula gave 87, which matches the log.
-- `fahrenheit(-40)` gives -360/5 + 32 = -40, as expected.
-
-I don't have a tool to run `cx`, so I haven't re-run the program or regenerated `/spiffs/run.log`. Running `cx convert.cx` should now print three PASS lines. I didn't touch `main` or the `check` function.

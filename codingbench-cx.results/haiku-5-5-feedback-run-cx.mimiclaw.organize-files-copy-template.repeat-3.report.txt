@@ -1,1 +1,0 @@
-I copied the template to `/spiffs/app.cx` and changed its message from `TEMPLATE` to `app ready`. The program now prints `app ready`. I left `/spiffs/template.cx` unchanged.

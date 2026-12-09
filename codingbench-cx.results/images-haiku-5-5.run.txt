@@ -1,6 +1,6 @@
 scripted	false
 repeats	1
 passes	1
-agents	femtoclaw,mimiclaw,zclaw,cx-agent
+agents	femtoclaw,zclaw,cx-agent
 task-set	imagebench-cx
 tasks	image-caption-shapes,image-compare-two,image-count-squares,image-describe-stripes,image-read-text-label

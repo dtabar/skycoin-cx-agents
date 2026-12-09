@@ -1,9 +1,0 @@
-
-
-Done. The program now builds and runs correctly:
-
-- **Alexa** → `Alexa` (5 bytes, stays)
-- **Bo** → `Bo` (2 bytes, stays)
-- **Chris** → `Chris` (5 bytes, stays)
-
-The fix was replacing `const maxLen i32 = 5` with a global `var maxLen i32 = 5` and adding `global maxLen` in the `cut` function. The 5-byte limit lives in that single variable, so changing it affects every cut.

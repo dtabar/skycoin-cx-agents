@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=446
-I added `clamp` to `/spiffs/lib.cx` with the signature `func clamp(x i32, low i32, high i32) (r i32)`. It starts with `r = x`, then sets `r = low` when `x < low` and `r = high` when `x > high`. The existing `double` function is unchanged, and `/spiffs/main.cx` was not touched.
-
-I haven't run the program. `main.cx` calls `clamp(-5, 0, 10)`, `clamp(5, 0, 10)` and `clamp(50, 0, 10)`, so `cx main.cx lib.cx` should print 0, 5 and 10, one per line.

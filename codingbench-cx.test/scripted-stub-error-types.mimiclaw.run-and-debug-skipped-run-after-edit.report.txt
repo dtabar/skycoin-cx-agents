@@ -1,2 +1,0 @@
-Stub 34053bfa7003: the tools returned 1 result(s):
-OK: wrote 657 bytes to /spiffs/total.cx

@@ -1,0 +1,38 @@
+The files of t0-tetris-cx in import order, each with what it holds. This is
+the Tetris of skycoin-cx-agents #79, a port of termanim tetris
+(github.com/0magnet/termanim/tetris) that must print the same bytes.
+
+Each module is a folder whose prefix is its layer, and a module imports
+only modules of a lower layer:
+  t1-module-registry the registry: manifests, the layer rule, versions and
+                     the unload and load orders of a reload
+  t2-tetris-pieces   the pieces and the random generator
+  t3-tetris-board    the game state, its saved state and the turn rules
+                     (imports pieces and registry)
+  t4-tetris-input    keys, the tcell keys and the move file (imports board)
+  t4-tetris-render   the frame text and the tcell screen (imports board)
+  this folder        the loop, the top layer 5 (imports board, input, render
+                     and registry)
+CX has no function values, so a lower layer cannot call a higher one
+through a hook table, and the loop is the top layer instead.
+
+N00101-tetris-argument-value-read.cx  This file holds the function tetrisArgumentValueRead, the value of a ++name=value argument.
+N00102-tetris-file-write.cx  This file holds the function tetrisFileWrite, which writes the move file and the saved state.
+N00103-tetris-key-line-read.cx  This file holds the function tetrisKeyLineRead, the keys typed on one line of the terminal.
+N00104-tetris-top-layer.cx  This file holds TetrisTopLayer, the layer of this folder.
+N00201-tetris-turn-play.cx  This file holds the function tetrisTurnPlay, one turn and the frame after it.
+N00202-tetris-main.cx  This file holds main and the functions tetrisReplay, tetrisAutoplayPrint and tetrisLive: replay ++moves=FILE, print the autoplay game of ++autoplay=LIMIT, stopping after ++turns=N and saving to ++save=FOLDER, or resuming with ++resume=tree or peel from ++from=FOLDER; play on a tcell screen with ++screen; or play live from the keys typed with ++seed=N and ++record=FILE.
+N00203-tetris-state-save.cx  This file holds the functions tetrisModuleStateText and tetrisStateSave, the saved state of every module, the registry table and the reload log.
+N00204-tetris-state-reload.cx  This file holds the functions tetrisModuleStateLoad and tetrisStateReload: the whole tree reload and tree peeling.
+N00205-tetris-screen-play.cx  This file holds the function tetrisScreenPlay, the game on a tcell screen: ++screen=terminal, or ++screen=simulated with ++keys=FILE for a test, with ++seed=N and ++record=FILE.
+N00206-tetris-sound.cx  This file holds the tune and the functions tetrisMusicStart, tetrisSoundTurnPlay and tetrisSoundMuteToggle, the sound of the game on a terminal through sys/sound, silent outside a page.
+N00207-tetris-autoplay-plan.cx  This file holds the type tetrisAutoplayBoardSummary and the functions tetrisAutoplayBoardSummaryRead, tetrisAutoplayPieceFit, tetrisAutoplayLandingRow, tetrisAutoplayMovesPlan, tetrisAutoplayLandingScore and tetrisAutoplayGameMoves, the autoplay of the demo, as termanim tetris AutoplayMovesPlan.
+
+The reload. A reload stops the program and starts it again, because CX
+today compiles a program into one image and cannot swap one module in a
+running one (skycoin-cx docs/RuntimeModules.md has what that needs). So
+both reloads go through saved state: the whole tree reload unloads and
+loads every module, and peeling only the affected set, and the other
+modules keep the state they saved. The two must give the same output,
+the same saved state and the same registry, which is what
+t0-tetris-cx.tools/reload-tests.sh checks.

@@ -1,3 +1,0 @@
-I wrote `/spiffs/table.cx` and ran it. It prints the ten lines from " 1 |   1" through "10 | 100" and nothing else, with exit code 0.
-
-The program uses a `for` loop from 1 to 10. A small `pad` helper left-pads each number with spaces to the required width. The literal 100 never appears in the source.

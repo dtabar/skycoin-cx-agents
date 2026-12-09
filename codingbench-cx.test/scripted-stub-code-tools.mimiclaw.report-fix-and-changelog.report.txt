@@ -1,4 +1,0 @@
-Fixed the loop start and logged it.
-CHANGED: lib/math.cx, CHANGELOG.txt
-TESTS: ran
-RESULT: pass

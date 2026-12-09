@@ -1,3 +1,0 @@
-I created `/spiffs/count.cx`. It reads `data.txt` from the current folder, counts the newline characters, and prints the count as a number on one line. Both checks pass.
-
-The first version used a bare `for {` loop, which this CX build rejects, so I changed it to `for true {`. The script returns `0` if `data.txt` can't be read.

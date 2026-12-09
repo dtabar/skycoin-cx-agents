@@ -1,3 +1,0 @@
-
-
-Done. `/spiffs/squares.cx` prints `1,4,9,16,25` by computing each square in a `for` loop and building the output with `string.Concatenation`.

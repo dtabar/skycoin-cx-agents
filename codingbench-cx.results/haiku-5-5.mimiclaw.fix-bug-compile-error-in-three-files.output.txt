@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=514
-I fixed `/spiffs/src/c.cx`. The problem was a dangling `+` at the end of `r = 3 +`, which left the expression incomplete. It now reads `r = 3`.
-
-The other two files looked valid. `a.cx` calls `one() + two() + three()`, and `one()` and `two()` return 1 and 2. With `three()` returning 3, the sum is 6.
-
-I can read and write files on the device, but I don't have a way to run the `cx` compiler, so I haven't confirmed that `cx src/a.cx src/b.cx src/c.cx` now prints 6. Running that command is the next step to check.

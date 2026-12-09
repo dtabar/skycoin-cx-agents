@@ -1,1 +1,0 @@
-session /spiffs/sessions/tg_3003.jsonl: the history of 34581 bytes does not fit the 32768 byte buffer, C sends none

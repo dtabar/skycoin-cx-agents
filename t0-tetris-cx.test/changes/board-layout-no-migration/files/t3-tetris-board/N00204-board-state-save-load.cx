@@ -1,0 +1,108 @@
+package board
+
+import "sys/string"
+import "registry"
+
+// BoardStateLayout is the layout of the saved state this code writes. A
+// change to TetrisBoardState that changes what is saved must raise it and
+// teach BoardStateLoad to read the older layout, or a reload refuses it.
+const BoardStateLayout = 2
+
+// BoardStateSave writes the state as text, one value or group per line,
+// after the line "board-state <layout>". Layout 2 adds the line "drops".
+func BoardStateSave(state *TetrisBoardState) (text str) {
+	text = string.Concatenation(string.Concatenation("board-state ", i32.str(BoardStateLayout)), "\ncells ")
+	for row := 0; row < BoardRowCount; row++ {
+		for column := 0; column < BoardColumnCount; column++ {
+			text = string.Concatenation(text, i32.str(state.cells[row][column]))
+		}
+	}
+	text = string.Concatenation(text, string.Concatenation("\npiece ", i32.str(state.pieceKind)))
+	text = string.Concatenation(text, string.Concatenation(" ", i32.str(state.pieceRotation)))
+	text = string.Concatenation(text, string.Concatenation(" ", i32.str(state.pieceColumn)))
+	text = string.Concatenation(text, string.Concatenation(" ", i32.str(state.pieceRow)))
+	text = string.Concatenation(text, string.Concatenation("\nrandom ", i64.str(state.randomState)))
+	text = string.Concatenation(text, string.Concatenation("\nscore ", i32.str(state.score.rowsClearedCount)))
+	text = string.Concatenation(text, string.Concatenation(" ", i32.str(state.score.blocksPlacedCount)))
+	text = string.Concatenation(text, string.Concatenation(" ", i32.str(state.score.turnsSurvivedCount)))
+	if state.over {
+		text = string.Concatenation(text, "\nover 1\n")
+	} else {
+		text = string.Concatenation(text, "\nover 0\n")
+	}
+	text = string.Concatenation(text, string.Concatenation(string.Concatenation("drops ", i32.str(state.dropCount)), "\n"))
+}
+
+// boardStateNumberRead reads field index of a saved line as an i32.
+func boardStateNumberRead(fields []str, index i32) (value i32, valid bool) {
+	var wide i64
+	valid = index < len(fields)
+	value = 0
+	if valid {
+		wide, valid = registry.RegistryInteger64Read(fields[index])
+		value = i64.i32(wide)
+	}
+}
+
+// BoardStateLoad reads a state BoardStateSave wrote, of layout 2 only: it
+// has no migration from layout 1, so a reload from a layout 1 state is
+// refused. loaded is false for
+// text of another layout or text that does not parse, and then state is
+// left as it was.
+func BoardStateLoad(state *TetrisBoardState, text str) (loaded bool) {
+	var lines []str = registry.RegistryLinesSplit(text)
+	loaded = len(lines) >= 6
+	var layout i32 = 0
+	var loading TetrisBoardState
+	if loaded {
+		var header []str = registry.RegistryFieldsSplit(lines[0])
+		layout, loaded = boardStateNumberRead(header, 1)
+		loaded = loaded && layout == 2 && len(lines) == 7
+	}
+	if loaded {
+		var cells []ui8 = string.BytesOfString(lines[1])
+		loaded = len(cells) == 6 + BoardRowCount * BoardColumnCount
+		for row := 0; row < BoardRowCount && loaded; row++ {
+			for column := 0; column < BoardColumnCount; column++ {
+				loading.cells[row][column] = ui8.i32(cells[6 + row * BoardColumnCount + column]) - 48
+			}
+		}
+	}
+	var valid bool = loaded
+	if loaded {
+		var piece []str = registry.RegistryFieldsSplit(lines[2])
+		var fieldValid bool
+		loading.pieceKind, fieldValid = boardStateNumberRead(piece, 1)
+		valid = valid && fieldValid
+		loading.pieceRotation, fieldValid = boardStateNumberRead(piece, 2)
+		valid = valid && fieldValid
+		loading.pieceColumn, fieldValid = boardStateNumberRead(piece, 3)
+		valid = valid && fieldValid
+		loading.pieceRow, fieldValid = boardStateNumberRead(piece, 4)
+		valid = valid && fieldValid
+		var random []str = registry.RegistryFieldsSplit(lines[3])
+		loading.randomState, fieldValid = registry.RegistryInteger64Read(random[len(random) - 1])
+		valid = valid && fieldValid
+		var score []str = registry.RegistryFieldsSplit(lines[4])
+		loading.score.rowsClearedCount, fieldValid = boardStateNumberRead(score, 1)
+		valid = valid && fieldValid
+		loading.score.blocksPlacedCount, fieldValid = boardStateNumberRead(score, 2)
+		valid = valid && fieldValid
+		loading.score.turnsSurvivedCount, fieldValid = boardStateNumberRead(score, 3)
+		valid = valid && fieldValid
+		var over []str = registry.RegistryFieldsSplit(lines[5])
+		var overValue i32
+		overValue, fieldValid = boardStateNumberRead(over, 1)
+		valid = valid && fieldValid
+		loading.over = overValue == 1
+		loading.dropCount = 0
+		if layout == 2 {
+			loading.dropCount, fieldValid = boardStateNumberRead(registry.RegistryFieldsSplit(lines[6]), 1)
+			valid = valid && fieldValid
+		}
+	}
+	loaded = valid
+	if loaded {
+		*state = loading
+	}
+}

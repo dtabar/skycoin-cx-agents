@@ -1,7 +1,0 @@
-
-
-The bug was in the loop inside `average()` — it started at `i := 1`, skipping the first element of the slice. Changed it to `i := 0`.
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: ran
-RESULT: pass

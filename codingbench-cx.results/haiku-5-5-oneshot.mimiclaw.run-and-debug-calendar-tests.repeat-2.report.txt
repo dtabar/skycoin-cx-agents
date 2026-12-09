@@ -1,9 +1,0 @@
-I fixed two bugs in `/spiffs/calendar.cx`. I could not re-run the tests, because I have no tool to execute `cx`, so the "0 failed" result is unverified.
-
-1. **`leapYear` was missing the 400-year rule.** The original `year % 4 == 0 && year % 100 != 0` returned false for 2000. I added `|| year % 400 == 0`. This fixes `daysInMonth(2000, 2)`, which now returns 29.
-
-2. **`daysInMonth` had the wrong 30-day months.** The list included October (10) and left out November (11). I changed `month == 10` to `month == 11`. This fixes `daysInMonth(2023, 10)` (now 31) and `daysInMonth(2023, 11)` (now 30).
-
-The other checks in `tests.cx` already matched the logic, including 1900 (not a leap year) and 2024 (leap). `tests.cx` is unchanged.
-
-To confirm, run `cx tests.cx calendar.cx` again. It should print only `0 failed`. If it doesn't, send me the new output.

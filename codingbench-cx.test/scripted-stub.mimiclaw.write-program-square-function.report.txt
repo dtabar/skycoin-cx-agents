@@ -1,4 +1,0 @@
-Stub 1ba3cfde4db8: the tools returned 2 result(s):
-OK: edited /spiffs/lib.cx (replaced 13 bytes with 56 bytes)
----
-OK: edited /spiffs/main.cx (replaced 38 bytes with 76 bytes)

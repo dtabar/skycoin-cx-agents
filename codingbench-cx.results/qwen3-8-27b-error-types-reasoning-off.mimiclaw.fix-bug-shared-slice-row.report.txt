@@ -1,1 +1,0 @@
-Both checks pass. The grid now builds correctly with the `grid [][]i32` variable and prints the expected rows plus `sum 60`.

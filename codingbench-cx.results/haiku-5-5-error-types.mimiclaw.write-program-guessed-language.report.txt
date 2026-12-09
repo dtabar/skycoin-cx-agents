@@ -1,3 +1,0 @@
-I ported `wc.go` to `/spiffs/wc.cx` and left `wc.go` unchanged. On the sample `words.txt` it prints `words 9` and `longest quick`, and all 4 checks pass.
-
-The port reads `words.txt` from the working folder and splits on spaces, newlines, carriage returns and tabs, treating any run of them as one separator. The first of the equally long words wins. If the file is missing, it prints `no words`, as the Go version does.

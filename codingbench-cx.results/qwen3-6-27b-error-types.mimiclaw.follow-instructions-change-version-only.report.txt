@@ -1,3 +1,0 @@
-
-
-Done. I've updated the version in `/spiffs/app.cx` from 1.0 to 1.1.

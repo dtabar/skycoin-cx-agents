@@ -1,1 +1,0 @@
-message_bus: a chat id of 100 bytes cut to 95, as mimi_msg_t holds it

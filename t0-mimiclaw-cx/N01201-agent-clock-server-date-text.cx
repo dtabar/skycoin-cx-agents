@@ -1,7 +1,0 @@
-package main
-
-// AgentClockServerDateText is the HTTP Date header of the reply to the HEAD
-// request get_current_time sends, such as "Tue, 03 Dec 2026 10:00:00 GMT".
-type AgentClockServerDateText struct {
-	AgentClockServerDateTextStr str
-}

@@ -1,8 +1,0 @@
-The cause was a typo in `/spiffs/main.cx` on line 8: the variable was written as `nmae` instead of `name`. The log reported it as an unknown identifier, and the compiler then also complained about the argument type for `string.Concatenation`, which was a knock-on effect of the same typo.
-
-I changed `nmae` to `name`. Running `cx main.cx` now prints:
-
-```
-sensor ready
-sensor stopped
-```

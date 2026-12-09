@@ -1,2 +1,0 @@
-Stub fe7029ad1820: the tools returned 1 result(s):
-OK: edited /spiffs/src/c.cx (replaced 8 bytes with 6 bytes)

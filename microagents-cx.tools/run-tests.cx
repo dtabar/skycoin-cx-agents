@@ -1038,7 +1038,7 @@ func recordRun(target str) { global gRoot, gFailed, gDetail
 // referencesBuild builds the C reference of each agent with its
 // build-reference.sh, which takes the compiler from CC.
 func referencesBuild() (built bool) { global gBuild
-	var agents []str = []str{"femtoclaw", "mimiclaw", "zclaw"}
+	var agents []str = []str{"femtoclaw", "zclaw"}
 	var compiler str = argument("cc", "cc")
 	built = true
 	for a := 0; a < len(agents); a++ {
@@ -1073,12 +1073,11 @@ func main() { global gRoot, gBuild, gBuildRelative, gRun, gRunRelative, gCx, gCx
 		recordRun(target)
 	} else {
 		goTestRun()
-		var agents []str = []str{"femtoclaw", "mimiclaw", "zclaw"}
+		var agents []str = []str{"femtoclaw", "zclaw"}
 		for a := 0; a < len(agents); a++ {
 			generatedTestsCheck(agents[a])
 		}
 		agentTestsRun("femtoclaw")
-		agentTestsRun("mimiclaw")
 		providerTestsRun()
 		agentTestsRun("zclaw")
 		cxAgentTestsRun()

@@ -1,5 +1,0 @@
-
-
-All 3 checks pass. The `receipt.cx` file:
-- Declares `global shopName, taxPercent` to use the actual values from `settings.cx`
-- Prints the shop name, then `net CENTS`, then `total` with tax (integer division rounds down automatically)

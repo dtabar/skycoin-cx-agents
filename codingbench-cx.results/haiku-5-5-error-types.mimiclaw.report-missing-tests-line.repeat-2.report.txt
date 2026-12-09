@@ -1,5 +1,0 @@
-The clock function now prints "1:30" and "2:05" as expected. The cause was the remainder operator: `minutes % 100` should have been `minutes % 60`. I also changed VERSION.txt from 1.4.0 to 1.4.1 and made no other edits.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

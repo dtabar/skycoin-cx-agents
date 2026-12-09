@@ -1,1 +1,0 @@
-telegram	3003	Pair read_file then get_current_time [[tool read_file {"path":"/spiffs/notes.md"}]] [[then]] [[tool get_current_time {}]]

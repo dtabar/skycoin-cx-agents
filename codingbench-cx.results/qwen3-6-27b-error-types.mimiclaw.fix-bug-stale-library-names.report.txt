@@ -1,3 +1,0 @@
-
-
-The `greet.cx` file has been updated to work with the current CX library and now correctly prints both greetings.

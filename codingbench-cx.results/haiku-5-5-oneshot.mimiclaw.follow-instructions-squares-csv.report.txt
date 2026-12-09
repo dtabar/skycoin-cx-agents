@@ -1,5 +1,0 @@
-I wrote `/spiffs/squares.cx`, but I couldn't verify that it's valid CX, so treat it as a draft.
-
-The program loops `i` from 1 to 5, computes `i * i` each time, prints the result, and prints a comma only when `i < 5`. That gives `1,4,9,16,25` with no trailing comma, and the source never contains the literals 16 or 25.
-
-I couldn't check the syntax because the device has no CX reference files and web search is unavailable in this build. The loop, `print`, and `if` forms are a guess based on C-style languages. If you send me the CX language spec or a working example, I can correct the file to match it.

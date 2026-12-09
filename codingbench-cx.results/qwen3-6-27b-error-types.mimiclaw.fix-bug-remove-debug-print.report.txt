@@ -1,3 +1,0 @@
-
-
-Done. I removed the `string.PrintLine("DEBUG name set")` line. The program now just prints `Hi Ana`.

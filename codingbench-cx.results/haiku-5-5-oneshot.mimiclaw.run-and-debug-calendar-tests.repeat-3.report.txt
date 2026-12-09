@@ -1,8 +1,0 @@
-I fixed `/spiffs/calendar.cx` based on the log, but I couldn't run `cx tests.cx calendar.cx` myself since I have no way to execute code here. Please rerun it to confirm the output is `0 failed`.
-
-The log showed three failures, and I found two bugs that explain them:
-
-1. **Leap years:** `leapYear` didn't handle the divisible-by-400 rule, so 2000 was treated as a non-leap year. Fixed to `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`.
-2. **30-day months:** the list checked for months 10 and 11 instead of 9 and 11. That's why October returned 30 and November returned 31. Fixed to check 4, 6, 9, and 11.
-
-I left `tests.cx` unchanged. The other test cases in it (like 1900, which should be a non-leap year) should pass with the corrected rules, but that's only confirmed once the test run is repeated.

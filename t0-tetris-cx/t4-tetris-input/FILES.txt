@@ -1,0 +1,6 @@
+The files of t4-tetris-input in import order. Layer 4: it imports
+t3-tetris-board.
+
+N00101-input-move-character.cx  This file holds the functions InputMoveOfByte and InputMoveCharacter, between a key or move file character and a move.
+N00102-input-move-file-parse-format.cx  This file holds the functions InputMoveFileParse and InputMoveFileFormat, the move file.
+N00201-input-move-of-key.cx  This file holds the functions InputMoveOfKey, InputKeyOfMove and InputKeyQuit, between a key of the tcell library and a move.

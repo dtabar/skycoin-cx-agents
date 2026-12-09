@@ -1,0 +1,89 @@
+package registry
+
+import "sys/string"
+
+// RegistryHexText returns bytes as lower case hexadecimal.
+func RegistryHexText(bytes []ui8) (hex str) {
+	var digits str = "0123456789abcdef"
+	hex = ""
+	for i := 0; i < len(bytes); i++ {
+		var value i32 = ui8.i32(bytes[i])
+		hex = string.Concatenation(hex, string.SubstringByByteRange(digits, value / 16, value / 16 + 1))
+		hex = string.Concatenation(hex, string.SubstringByByteRange(digits, value % 16, value % 16 + 1))
+	}
+}
+
+// RegistryLinesSplit splits text at new lines and drops empty lines.
+func RegistryLinesSplit(text str) (lines []str) {
+	var rest str = text
+	var newline i32 = string.ByteIndexOfFirstSubstring(rest, "\n")
+	for newline >= 0 {
+		if newline > 0 {
+			lines = append(lines, string.SubstringByByteRange(rest, 0, newline))
+		}
+		rest = string.SubstringByByteRange(rest, newline + 1, string.ByteLength(rest))
+		newline = string.ByteIndexOfFirstSubstring(rest, "\n")
+	}
+	if string.ByteLength(rest) > 0 {
+		lines = append(lines, rest)
+	}
+}
+
+// RegistryFieldsSplit splits a line at single spaces.
+func RegistryFieldsSplit(line str) (fields []str) {
+	var rest str = line
+	var space i32 = string.ByteIndexOfFirstSubstring(rest, " ")
+	for space >= 0 {
+		fields = append(fields, string.SubstringByByteRange(rest, 0, space))
+		rest = string.SubstringByByteRange(rest, space + 1, string.ByteLength(rest))
+		space = string.ByteIndexOfFirstSubstring(rest, " ")
+	}
+	fields = append(fields, rest)
+}
+
+// RegistryNumberRead reads a decimal number that is not negative, -1 for
+// text that is not one.
+func RegistryNumberRead(text str) (number i32) {
+	var bytes []ui8 = string.BytesOfString(text)
+	number = 0
+	if len(bytes) == 0 {
+		number = -1
+	}
+	for i := 0; i < len(bytes) && number >= 0; i++ {
+		var value i32 = ui8.i32(bytes[i])
+		if value >= 48 && value <= 57 {
+			number = number * 10 + value - 48
+		} else {
+			number = -1
+		}
+	}
+}
+
+// RegistryTextEqual reports whether two texts hold the same bytes.
+func RegistryTextEqual(first str, second str) (equal bool) {
+	equal = string.EqualityByByteValue(first, second)
+}
+
+// RegistryInteger64Read reads a decimal number with an optional leading
+// minus sign. valid is false for text that is not one.
+func RegistryInteger64Read(text str) (value i64, valid bool) {
+	var bytes []ui8 = string.BytesOfString(text)
+	value = 0L
+	valid = len(bytes) > 0
+	var start i32 = 0
+	if valid && ui8.i32(bytes[0]) == 45 {
+		start = 1
+		valid = len(bytes) > 1
+	}
+	for i := start; i < len(bytes) && valid; i++ {
+		var digit i32 = ui8.i32(bytes[i])
+		if digit >= 48 && digit <= 57 {
+			value = value * 10L + i32.i64(digit - 48)
+		} else {
+			valid = false
+		}
+	}
+	if start == 1 {
+		value = 0L - value
+	}
+}

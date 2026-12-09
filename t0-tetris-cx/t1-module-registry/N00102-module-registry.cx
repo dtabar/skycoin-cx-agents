@@ -1,0 +1,8 @@
+package registry
+
+// ModuleRegistry holds every module of the program, in the order of its
+// id, with the problem that refused it, if any.
+type ModuleRegistry struct {
+	modules []ModuleRecord
+	problem str
+}

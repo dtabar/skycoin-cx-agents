@@ -1,0 +1,5 @@
+package main
+
+// TetrisTopLayer is the layer of this folder, the loop: above every module
+// it imports.
+const TetrisTopLayer = 5

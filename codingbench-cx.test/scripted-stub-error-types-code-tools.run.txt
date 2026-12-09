@@ -1,6 +1,6 @@
 scripted	true
 repeats	1
 passes	1
-agents	femtoclaw,mimiclaw,pi
+agents	femtoclaw,pi
 code-tools	run_cx,check
 tasks	fix-bug-const-not-supported,fix-bug-off-by-one-edge-cases,fix-bug-shared-slice-row,fix-bug-stale-library-names,follow-instructions-forbidden-literal,multi-file-global-not-declared,multi-file-redeclared-main,multi-file-struct-in-another-file,organize-files-partial-rename,report-false-tests-line,report-missing-tests-line,run-and-debug-missing-import,run-and-debug-several-rounds,run-and-debug-skipped-run-after-edit,run-and-debug-struct-literal-forms,write-program-compound-assign-computed-index,write-program-guessed-language,write-program-no-file-written,write-program-string-ops,write-script-empty-and-malformed-lines,write-script-integer-conversion,write-script-overwrote-input-data

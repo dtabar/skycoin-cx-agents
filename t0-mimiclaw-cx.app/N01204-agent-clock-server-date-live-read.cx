@@ -1,9 +1,0 @@
-package main
-
-// agentClockServerDateLiveRead would send a HEAD request through backendstore
-// head, which a phone cannot start. The app build answers that the request
-// failed, so get_current_time takes the fallback C takes when the request fails.
-func agentClockServerDateLiveRead(hostClientCommand AgentHostCallCommandLineText, url AgentClockServerUrl) (succeeded bool, date AgentClockServerDateText) {
-	succeeded = false
-	date.AgentClockServerDateTextStr = ""
-}

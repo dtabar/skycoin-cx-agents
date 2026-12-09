@@ -1,6 +1,0 @@
-I wrote the two files in `/spiffs/report/`, `data.cx` and `main.cx`, and nothing else. Running `cx report/main.cx report/data.cx` prints the expected output, and all 9 checks pass.
-
-- **data.cx** defines `priceList() (prices []i32)`, which returns 120, 45 and 300. It prints nothing.
-- **main.cx** gets the prices from `priceList()`, computes the total, and prints one line per price, then `total: 465` and `END`. It contains none of the literal numbers 120, 45, 300 or 465.
-
-My first draft of data.cx also had an empty `main()`. That would clash with main.cx's `main()` when both files run together, so I removed it.

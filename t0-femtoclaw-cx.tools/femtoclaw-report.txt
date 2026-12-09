@@ -2,7 +2,6 @@ FEMTOCLAW (CX port) : JSON ON THE LLM PATH ONLY, NO STRINGS ON THE HOT PATH
 Report for Synth's two principles of 2026-12-02. Plain text.
 Port: femtoclaw-cx/ (106 files). cx: skycoin-cx main 7ce9107b.
 The sites below carry comments in the source. No code was changed.
-mimiclaw is the same code base, see mimiclaw-report.txt for its numbers.
 
 1. JSON INVENTORY
 

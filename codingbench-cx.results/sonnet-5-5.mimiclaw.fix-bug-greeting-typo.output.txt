@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=176
-I fixed the typo in `/spiffs/greet.cx`. The line now reads `string.PrintLine("Hello, world")`, so it should print "Hello, world". I haven't run the program to check the output.

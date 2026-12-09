@@ -1,0 +1,62 @@
+package main
+
+import "sys/sound"
+import "sys/string"
+import "board"
+
+// The tune of the game: Hava Nagila, a traditional song in the public
+// domain, in D freygish, read from the free 8notes.com score
+// (https://www.8notes.com/scores/519.asp), as termanim tetris plays it. A
+// step is a sixteenth note at 150 beats a minute, the lead is a square wave
+// an octave up and the bass pulses in eighth notes with its octave.
+const TetrisMusicStepMilliseconds = 100
+const TetrisMusicLoopSteps = 424
+
+// tetrisMusicNotes is the tune in the note text of sound.LoopStart.
+func tetrisMusicNotes() (notes str) {
+	notes = "square,74,0,360,30 square,74,4,540,30 square,78,10,180,30 square,75,12,180,30 square,74,14,180,30 square,78,16,360,30 square,78,20,540,30 square,81,26,180,30 square,79,28,180,30 square,78,30,180,30 square,79,32,360,30 square,79,36,540,30 square,82,42,180,30 square,81,44,180,30 square,79,46,180,30 square,78,48,360,30 square,75,52,360,30 square,74,56,720,30 square,74,64,360,30 square,74,68,540,30 square,78,74,180,30 square,75,76,180,30 square,74,78,180,30 square,78,80,360,30 square,78,84,540,30 square,81,90,180,30 square,79,92,180,30 square,78,94,180,30 square,79,96,360,30 square,79,100,540,30 square,82,106,180,30 square,81,108,180,30 square,79,110,180,30 square,78,112,360,30 square,75,116,360,30 square,74,120,720,30 square,78,128,180,30 square,78,130,360,30 square,75,134,180,30 square,74,136,180,30 square,74,138,180,30 square,74,140,360,30 square,75,144,180,30 square,75,146,360,30 square,74,150,180,30 square,72,152,180,30 square,72,154,180,30 square,72,156,360,30 square,72,160,360,30 square,75,164,180,30 square,74,166,180,30 square,72,168,360,30 square,79,172,360,30 square,78,176,360,30 square,75,180,360,30 square,74,184,720,30 square,78,192,180,30 square,78,194,360,30 square,75,198,180,30 square,74,200,180,30 square,74,202,180,30 square,74,204,360,30 square,75,208,180,30 square,75,210,360,30 square,74,214,180,30 square,72,216,180,30 square,72,218,180,30 square,72,220,360,30 square,72,224,360,30 square,75,228,180,30 square,74,230,180,30 square,72,232,360,30 square,79,236,360,30 square,78,240,360,30 square,75,244,360,30 square,74,248,720,30 square,79,256,720,30 square,79,264,720,30 square,79,272,360,30 square,79,276,360,30 square,79,280,360,30 square,79,284,360,30 square,79,288,180,30 square,79,290,180,30 square,82,292,180,30 square,81,294,180,30 square,79,296,180,30 square,82,298,180,30 square,81,300,180,30 square,79,302,180,30 square,79,304,180,30 square,79,306,180,30 square,82,308,180,30 square,81,310,180,30 square,79,312,180,30 square,82,314,180,30 square,81,316,180,30 square,79,318,180,30 square,81,320,180,30 square,81,322,180,30 square,84,324,180,30 square,82,326,180,30 square,81,328,180,30 square,84,330,180,30 square,82,332,180,30 square,81,334,180,30 square,81,336,180,30 square,81,338,180,30 square,84,340,180,30 square,82,342,180,30 square,81,344,180,30 square,84,346,180,30 square,82,348,180,30 square,81,350,180,30 square,81,352,180,30 square,81,354,180,30 square,86,356,1080,30 square,81,368,180,30 square,81,370,180,30 square,86,372,1080,30 square,74,384,360,30 square,74,388,360,30 square,82,392,180,30 square,81,394,180,30 square,79,396,180,30 square,78,398,180,30 square,79,400,2160,30"
+	notes = string.Concatenation(notes, " triangle,50,0,160,55 triangle,62,2,160,55 triangle,50,4,160,55 triangle,62,6,160,55 triangle,50,8,160,55 triangle,62,10,160,55 triangle,50,12,160,55 triangle,62,14,160,55 triangle,50,16,160,55 triangle,62,18,160,55 triangle,50,20,160,55 triangle,62,22,160,55 triangle,50,24,160,55 triangle,62,26,160,55 triangle,50,28,160,55 triangle,62,30,160,55 triangle,50,32,160,55 triangle,62,34,160,55 triangle,50,36,160,55 triangle,62,38,160,55 triangle,50,40,160,55 triangle,62,42,160,55 triangle,50,44,160,55 triangle,62,46,160,55 triangle,50,48,160,55 triangle,62,50,160,55 triangle,50,52,160,55 triangle,62,54,160,55 triangle,50,56,160,55 triangle,62,58,160,55 triangle,50,60,160,55 triangle,62,62,160,55 triangle,50,64,160,55 triangle,62,66,160,55 triangle,45,68,160,55 triangle,57,70,160,55 triangle,50,72,160,55 triangle,62,74,160,55 triangle,45,76,160,55 triangle,57,78,160,55 triangle,50,80,160,55 triangle,62,82,160,55 triangle,45,84,160,55 triangle,57,86,160,55 triangle,50,88,160,55 triangle,62,90,160,55 triangle,45,92,160,55 triangle,57,94,160,55 triangle,51,96,160,55 triangle,63,98,160,55 triangle,46,100,160,55 triangle,58,102,160,55 triangle,51,104,160,55 triangle,63,106,160,55 triangle,46,108,160,55 triangle,58,110,160,55 triangle,50,112,160,55 triangle,62,114,160,55 triangle,45,116,160,55 triangle,57,118,160,55 triangle,50,120,160,55 triangle,62,122,160,55 triangle,45,124,160,55 triangle,57,126,160,55 triangle,50,128,160,55 triangle,62,130,160,55 triangle,50,132,160,55 triangle,62,134,160,55 triangle,50,136,160,55 triangle,62,138,160,55 triangle,50,140,160,55 triangle,62,142,160,55 triangle,48,144,160,55 triangle,60,146,160,55 triangle,48,148,160,55 triangle,60,150,160,55 triangle,48,152,160,55 triangle,60,154,160,55 triangle,48,156,160,55 triangle,60,158,160,55 triangle,48,160,160,55 triangle,60,162,160,55 triangle,48,164,160,55 triangle,60,166,160,55 triangle,48,168,160,55 triangle,60,170,160,55 triangle,48,172,160,55 triangle,60,174,160,55 triangle,50,176,160,55 triangle,62,178,160,55 triangle,45,180,160,55 triangle,57,182,160,55 triangle,50,184,160,55 triangle,62,186,160,55 triangle,45,188,160,55 triangle,57,190,160,55 triangle,50,192,160,55 triangle,62,194,160,55 triangle,50,196,160,55 triangle,62,198,160,55 triangle,50,200,160,55 triangle,62,202,160,55 triangle,50,204,160,55 triangle,62,206,160,55 triangle,48,208,160,55 triangle,60,210,160,55 triangle,48,212,160,55 triangle,60,214,160,55 triangle,48,216,160,55 triangle,60,218,160,55 triangle,48,220,160,55 triangle,60,222,160,55 triangle,48,224,160,55 triangle,60,226,160,55 triangle,43,228,160,55 triangle,55,230,160,55 triangle,48,232,160,55 triangle,60,234,160,55 triangle,43,236,160,55 triangle,55,238,160,55 triangle,50,240,160,55 triangle,62,242,160,55 triangle,45,244,160,55 triangle,57,246,160,55 triangle,50,248,160,55 triangle,62,250,160,55 triangle,50,252,160,55 triangle,62,254,160,55 triangle,55,256,160,55 triangle,67,258,160,55 triangle,55,260,160,55 triangle,67,262,160,55 triangle,55,264,160,55 triangle,67,266,160,55 triangle,55,268,160,55 triangle,67,270,160,55 triangle,55,272,160,55 triangle,67,274,160,55 triangle,55,276,160,55 triangle,67,278,160,55 triangle,55,280,160,55 triangle,67,282,160,55 triangle,55,284,160,55 triangle,67,286,160,55 triangle,55,288,160,55 triangle,67,290,160,55 triangle,50,292,160,55 triangle,62,294,160,55 triangle,55,296,160,55 triangle,67,298,160,55 triangle,50,300,160,55 triangle,62,302,160,55 triangle,55,304,160,55 triangle,67,306,160,55 triangle,50,308,160,55 triangle,62,310,160,55 triangle,55,312,160,55 triangle,67,314,160,55 triangle,50,316,160,55 triangle,62,318,160,55 triangle,57,320,160,55 triangle,69,322,160,55 triangle,50,324,160,55 triangle,62,326,160,55 triangle,57,328,160,55 triangle,69,330,160,55 triangle,50,332,160,55 triangle,62,334,160,55 triangle,57,336,160,55 triangle,69,338,160,55 triangle,50,340,160,55 triangle,62,342,160,55 triangle,57,344,160,55 triangle,69,346,160,55 triangle,50,348,160,55 triangle,62,350,160,55 triangle,50,352,160,55 triangle,62,354,160,55 triangle,50,356,160,55 triangle,62,358,160,55 triangle,50,360,160,55 triangle,62,362,160,55 triangle,50,364,160,55 triangle,62,366,160,55 triangle,50,368,160,55 triangle,62,370,160,55 triangle,50,372,160,55 triangle,62,374,160,55 triangle,50,376,160,55 triangle,62,378,160,55 triangle,50,380,160,55 triangle,62,382,160,55 triangle,50,384,160,55 triangle,62,386,160,55 triangle,50,388,160,55 triangle,62,390,160,55 triangle,50,392,160,55 triangle,62,394,160,55 triangle,50,396,160,55 triangle,62,398,160,55 triangle,55,400,160,55 triangle,67,402,160,55 triangle,55,404,160,55 triangle,67,406,160,55 triangle,55,408,160,55 triangle,67,410,160,55 triangle,55,412,160,55 triangle,67,414,160,55 triangle,55,416,160,55 triangle,67,418,160,55 triangle,55,420,160,55 triangle,67,422,160,55")
+}
+
+// tetrisMusicStart starts the tune from the top unless the sound is muted.
+func tetrisMusicStart(muted bool) {
+	if !muted {
+		var problem str
+		problem = sound.LoopStart(tetrisMusicNotes(), TetrisMusicStepMilliseconds, TetrisMusicLoopSteps)
+	}
+}
+
+// tetrisSoundTurnPlay plays the sound of the turn that changed the score
+// before into the score of state, as termanim tetris does: the game over
+// stops the tune, else cleared rows and then a locked block each have an
+// effect.
+func tetrisSoundTurnPlay(before board.TetrisScore, state *board.TetrisBoardState, muted bool) {
+	if muted {
+		return
+	}
+	if state.over {
+		sound.LoopStop()
+		var pitches []i32 = []i32{64, 62, 60, 59, 57}
+		for i := 0; i < len(pitches); i++ {
+			sound.TonePlay(1, pitches[i], i * 160, 200, 60)
+		}
+	} else if state.score.rowsClearedCount != before.rowsClearedCount {
+		var pitches []i32 = []i32{81, 84, 88, 93}
+		for i := 0; i < len(pitches); i++ {
+			sound.TonePlay(0, pitches[i], i * 50, 80, 30)
+		}
+	} else if state.score.blocksPlacedCount != before.blocksPlacedCount {
+		sound.TonePlay(0, 40, 0, 70, 40)
+	}
+}
+
+// tetrisSoundMuteToggle turns the sound off, or on again with the tune when
+// the game still runs, and returns whether it is now muted.
+func tetrisSoundMuteToggle(muted bool, over bool) (mutedNow bool) {
+	mutedNow = !muted
+	if mutedNow {
+		sound.LoopStop()
+	} else if !over {
+		tetrisMusicStart(mutedNow)
+	}
+}

@@ -1,7 +1,0 @@
-The split is done and the program prints the same three lines as before: `square: 16`, `area: 15`, `perimeter: 16`.
-
-- **`/spiffs/main.cx`** now contains only `main`, which calls `shapeLabel` (renamed from `label`).
-- **`/spiffs/lib/math.cx`** holds `square`, `area` and `perimeter`.
-- **`/spiffs/lib/text.cx`** holds `shapeLabel`, with its `sys/string` import.
-
-I ran it with `cx main.cx lib/math.cx lib/text.cx` (as `run_cx` with the three `/spiffs` paths) and it exited with code 0. `/spiffs/lib/` contains only `math.cx` and `text.cx`.

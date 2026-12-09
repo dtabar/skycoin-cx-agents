@@ -1,2 +1,0 @@
-Stub d6970819908a: the tools returned 1 result(s):
-OK: wrote 561 bytes to /spiffs/grid.cx

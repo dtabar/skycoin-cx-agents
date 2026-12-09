@@ -7,7 +7,6 @@ Model: claude-haiku-5-5. Every agent ran each of the 53 tasks 2 times, one-shot,
 | Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions | write-script | report | multi-file |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 49 of 53 | 15 of 16 | 21 of 22 | 13 of 15 | 8 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 3 of 6 | 5 of 5 | 3 of 3 |
-| mimiclaw | 49 of 53 | 16 of 16 | 20 of 22 | 13 of 15 | 7 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 4 of 6 | 5 of 5 | 3 of 3 |
 | pi | 50 of 53 | 16 of 16 | 20 of 22 | 14 of 15 | 9 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 5 of 6 | 3 of 5 | 3 of 3 |
 
 ## Per run
@@ -17,7 +16,6 @@ Means over every run, medians and 90th percentiles in brackets. Input tokens are
 | Agent | Runs | Runs solved | Model rounds, mean (median) | Tool calls, mean | Input tokens, mean | Cache read, mean | Cache write, mean | Output tokens, mean | Wall time s, median (p90) | Cost, all runs |
 |---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 106 | 100 | 3.34 (3) | 4.36 | 4543 | 12685 | 36 | 1395 | 7.6 (16.0) | $0.1360 |
-| mimiclaw | 106 | 100 | 3.29 (3) | 4.34 | 4492 | 10719 | 31 | 1374 | 7.0 (18.4) | $0.1322 |
 | pi | 106 | 103 | 5.91 (5) | 7.49 | 14 | 25904 | 2454 | 1653 | 8.3 (22.2) | $0.1477 |
 
 ## Charts

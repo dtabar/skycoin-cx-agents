@@ -1,7 +1,0 @@
-package main
-
-// AgentFileSystemFileContentText is the text of a file on SPIFFS, or the
-// part a host call appends to it.
-type AgentFileSystemFileContentText struct {
-	AgentFileSystemFileContentTextStr str
-}

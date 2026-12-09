@@ -1,0 +1,21 @@
+package main
+
+import "sys/os"
+import "sys/string"
+
+// tetrisFileWrite writes text to path as raw bytes. os.WriteStr would add a
+// length prefix, so the bytes go through os.WriteUI8Slice, and an empty
+// text is a created file with nothing written.
+func tetrisFileWrite(path str, text str) (written bool) {
+	written = false
+	var handle i32 = os.Create(path)
+	if handle >= 0 {
+		written = true
+		var bytes []ui8 = string.BytesOfString(text)
+		if len(bytes) > 0 {
+			written = os.WriteUI8Slice(handle, bytes)
+		}
+		var closed bool = os.Close(handle)
+		written = written && closed
+	}
+}

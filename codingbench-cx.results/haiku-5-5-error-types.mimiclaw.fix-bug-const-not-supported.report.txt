@@ -1,9 +1,0 @@
-I fixed `/spiffs/names.cx` so it builds and runs. It prints:
-
-```
-Alexa
-Bo
-Chris
-```
-
-The original file used a `const`, which CX doesn't support. I changed it to a global `var maxLen i32 = 5`, and `cut` declares `global maxLen` to read it. Changing that one line changes every cut.

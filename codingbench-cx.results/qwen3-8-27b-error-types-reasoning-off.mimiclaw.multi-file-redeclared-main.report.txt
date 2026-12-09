@@ -1,1 +1,0 @@
-Created `/spiffs/stats.cx` with the `mean` function. It sums the slice and divides by the length using integer division (which truncates toward zero — equivalent to rounding down for positive values). Verified: `cx main.cx stats.cx` prints `mean 4` and `mean 10`.

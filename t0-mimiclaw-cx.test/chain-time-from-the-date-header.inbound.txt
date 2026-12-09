@@ -1,4 +1,0 @@
-telegram	3003	Summer time [[head ok Mon, 01 Jun 2026 12:00:00 GMT]] [[tool get_current_time {}]]
-telegram	3003	The HEAD request fails [[head error]] [[tool get_current_time {}]]
-telegram	3003	No Date header [[head ok ]] [[tool get_current_time {}]]
-telegram	3003	A Date that is not one [[head ok garbage]] [[tool get_current_time {}]]

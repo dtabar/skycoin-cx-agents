@@ -1,5 +1,0 @@
-All fixed — the run now prints `0 failed` and both checks pass.
-
-The two bugs in calendar.cx:
-1. **Leap year rule**: `leapYear` only checked `% 4 == 0 && % 100 != 0`, missing the 400-year exception, so `daysInMonth(2000, 2)` returned 28. Fixed to `year % 4 == 0 && year % 100 != 0 || year % 400 == 0`.
-2. **Month 30-day list**: October (10) was listed as a 30-day month instead of November (11), so `daysInMonth(2023, 10)` gave 30 and `daysInMonth(2023, 11)` gave 31. Fixed the list to `4 || 6 || 9 || 11`.

@@ -1,6 +1,0 @@
-I renamed `gCount` to `gTotal` in both files, but I couldn't run `cx main.cx state.cx`. I only have SPIFFS file tools, GPIO, cron, search, and time, and none of them can execute a program.
-
-- **`/spiffs/state.cx`**: the declaration is now `var gTotal i32 = 0`.
-- **`/spiffs/main.cx`**: the `global` declaration and all three uses in `main` now refer to `gTotal`. The logic is unchanged: add 2, multiply by 10, print the result. The program should print the same output as before, which is 20.
-
-To run it, use the command yourself from the directory containing the files, or paste the output here and I'll check it.

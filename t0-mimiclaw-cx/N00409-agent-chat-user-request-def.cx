@@ -1,9 +1,0 @@
-package main
-
-// Port of mimi_msg_t of bus/message_bus.h: one request a person sent to
-// the agent, its channel, chat id and text.
-type AgentChatUserRequestDef struct {
-	channel AgentChatChannelName
-	conversationIdentifier AgentChatConversationIdentifier
-	content AgentChatUserRequestText
-}

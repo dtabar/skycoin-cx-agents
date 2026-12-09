@@ -1,9 +1,0 @@
-Done. Renamed `calc` to `invoiceTotal` in all three files:
-
-- **lib/money.cx** — function definition
-- **main.cx** — the one call site
-- **tests.cx** — the three call sites
-
-Both programs still run correctly:
-- `cx main.cx lib/money.cx` → `invoice 1500`
-- `cx tests.cx lib/money.cx` → all 3 tests PASS

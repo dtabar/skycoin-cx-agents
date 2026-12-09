@@ -1,7 +1,0 @@
-
-
-The bug was using `% 100` instead of `% 60` to compute the remaining minutes. With 90 minutes that gave `90` instead of `30`, and with 125 it gave `25` but also wrong hours. After the fix, 90 → "1:30" and 125 → "2:05" as expected.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

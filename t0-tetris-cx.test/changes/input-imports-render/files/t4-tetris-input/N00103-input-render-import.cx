@@ -1,0 +1,8 @@
+package input
+
+import "render"
+
+// InputRenderUnused imports render, a module of the same layer, which the
+// registry refuses.
+func InputRenderUnused() {
+}

@@ -1,3 +1,0 @@
-
-
-The fix works. The issue was that `row` was declared outside the loop, so every iteration modified the **same** slice and appended the same reference to `grid`. By moving `var row []i32 = []i32{0, 0, 0, 0}` inside the loop, each row gets its own fresh slice.

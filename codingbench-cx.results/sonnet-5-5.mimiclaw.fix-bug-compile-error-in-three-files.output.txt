@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=337
-The file that didn't compile was `/spiffs/src/c.cx`. In `three()`, the line `r = 3 +` ended with a `+` and nothing after it. I changed it to `r = 3`.
-
-I can't run the `cx` compiler on this device, so I haven't confirmed the output. `a.cx` and `b.cx` look correct. With the fix, `cx src/a.cx src/b.cx src/c.cx` should print 1 + 2 + 3 = 6.

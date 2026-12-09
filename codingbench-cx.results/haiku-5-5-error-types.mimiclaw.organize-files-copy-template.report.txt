@@ -1,3 +1,0 @@
-I copied `/spiffs/template.cx` to `/spiffs/app.cx` and changed the message from `TEMPLATE` to `app ready`. `template.cx` is unchanged.
-
-I didn't run the program or the `check` tool, so the output is unverified.

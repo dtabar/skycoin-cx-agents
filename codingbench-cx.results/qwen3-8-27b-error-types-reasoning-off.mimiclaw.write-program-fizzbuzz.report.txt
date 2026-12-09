@@ -1,6 +1,0 @@
-I've created `/spiffs/fizzbuzz.cx` and verified it works. It prints numbers 1–15, one per line, substituting:
-- **Fizz** for multiples of 3
-- **Buzz** for multiples of 5
-- **FizzBuzz** for multiples of both
-
-The output confirmed: 1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz.

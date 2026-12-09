@@ -1,0 +1,51 @@
+package registry
+
+import "sys/os"
+import "sys/string"
+
+// RegistryScan registers every module of the program: each folder tN-... of
+// the program folder is a module at layer N, and the program folder itself
+// is the module at topLayer. Ids follow the folder names, which sort by
+// layer, and the program folder is last. An import of a module that is not
+// there, or of one that is not at a lower layer, refuses the whole program.
+func RegistryScan(topLayer i32) (registry ModuleRegistry) {
+	registry.problem = ""
+	var names str
+	var listed bool
+	names, listed = os.DirectoryList(".")
+	var entries []str = RegistryLinesSplit(names)
+	for e := 0; e < len(entries); e++ {
+		var name str = entries[e]
+		var nameLength i32 = string.ByteLength(name)
+		if nameLength > 4 && string.ByteIndexOfFirstSubstring(name, "t") == 0 && RegistryTextEqual(string.SubstringByByteRange(name, 2, 3), "-") && RegistryTextEqual(string.SubstringByByteRange(name, nameLength - 1, nameLength), "/") {
+			var layer i32 = RegistryNumberRead(string.SubstringByByteRange(name, 1, 2))
+			if layer >= 0 {
+				var module ModuleRecord = RegistryModuleRead(string.SubstringByByteRange(name, 0, nameLength - 1), layer)
+				module.moduleId = len(registry.modules)
+				registry.modules = append(registry.modules, module)
+			}
+		}
+	}
+	var top ModuleRecord = RegistryModuleRead(".", topLayer)
+	top.moduleId = len(registry.modules)
+	registry.modules = append(registry.modules, top)
+	for m := 0; m < len(registry.modules); m++ {
+		for i := 0; i < len(registry.modules[m].importNames); i++ {
+			var imported str = registry.modules[m].importNames[i]
+			var importId i32 = -1
+			for n := 0; n < len(registry.modules); n++ {
+				if RegistryTextEqual(registry.modules[n].moduleName, imported) {
+					importId = n
+				}
+			}
+			if importId < 0 {
+				registry.problem = string.Concatenation(string.Concatenation(registry.modules[m].moduleName, " imports a module that is not there: "), imported)
+			} else {
+				if registry.modules[importId].moduleLayer >= registry.modules[m].moduleLayer {
+					registry.problem = string.Concatenation(string.Concatenation(registry.modules[m].moduleName, " imports a module of the same or a higher layer: "), imported)
+				}
+				registry.modules[m].importIds = append(registry.modules[m].importIds, importId)
+			}
+		}
+	}
+}

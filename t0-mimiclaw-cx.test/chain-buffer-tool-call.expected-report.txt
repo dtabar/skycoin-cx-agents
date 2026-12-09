@@ -1,2 +1,0 @@
-llm_proxy: a tool call id of 76 bytes cut to 63, as llm_tool_call_t holds it
-llm_proxy: a tool call name of 37 bytes cut to 31, as llm_tool_call_t holds it

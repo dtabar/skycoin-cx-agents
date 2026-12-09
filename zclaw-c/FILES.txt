@@ -1,6 +1,6 @@
 The files of zclaw-c in include order, each with what it holds. Every file is the upstream source of the pinned commit, with the date patch where it says so.
 
-LICENSE  This file is the MIT license of zclaw, which covers the upstream files and the port.
+README.txt  This file links to the original repository and commit.
 n0001-test-host-mock_esp.h  This file is the upstream test/host/mock_esp.h, the mock ESP-IDF types of the host tests.
 n0002-test-host-esp_err.h  This file is the upstream test/host/esp_err.h, the ESP-IDF error codes of the host tests.
 n0003-test-host-freertos-FreeRTOS.h  This file is the upstream test/host/freertos/FreeRTOS.h, the FreeRTOS types of the host tests.

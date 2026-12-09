@@ -1,2 +1,0 @@
-Stub 8b97136071af: the tools returned 1 result(s):
-OK: edited /spiffs/greet.cx (replaced 4 bytes with 5 bytes)

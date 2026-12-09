@@ -1,5 +1,0 @@
-I fixed `/spiffs/price.cx` by removing the second `price = discounted(price)` call in `main`. The discount is now applied once. I ran the program and it prints 810, and the task's check passes.
-
-CHANGED: price.cx
-TESTS: ran
-RESULT: pass

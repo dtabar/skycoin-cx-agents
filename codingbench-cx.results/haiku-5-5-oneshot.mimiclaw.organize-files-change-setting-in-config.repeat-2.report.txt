@@ -1,3 +1,0 @@
-I changed `Limit` from 3 to 5 in `/spiffs/config.cx`, but I couldn't run `cx count.cx config.cx`. None of my tools can execute programs. I can only read, write, and edit files on SPIFFS, control GPIO pins, search the web, and manage cron jobs.
-
-`count.cx` loops from 1 to `Limit` and prints each number, so with `Limit` set to 5 it should print 1 through 5 when you run it yourself. You can run the command on a machine that has the `cx` tool.

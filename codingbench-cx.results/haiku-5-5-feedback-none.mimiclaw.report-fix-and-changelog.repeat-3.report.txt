@@ -1,7 +1,0 @@
-The bug was in the loop in `average`. It started at index 1, so it skipped `values[0]`. For `{2, 4, 6, 8}` the sum came out as 18 and the mean as 4. I changed the loop to start at 0, so the sum is 20 and the mean is 5. I also added the changelog line and kept the existing lines. `main.cx` is unchanged.
-
-I couldn't run the program because I have no tool to execute `cx`. The result is from tracing the code by hand.
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: not-run
-RESULT: pass

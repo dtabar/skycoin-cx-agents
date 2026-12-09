@@ -1,7 +1,0 @@
-package main
-
-// AgentLlmHttpResponseBodyJsonText is the body of one LLM reply as it came,
-// decoded once by the reply parse system into the typed AgentLlmReplyDef.
-type AgentLlmHttpResponseBodyJsonText struct {
-	AgentLlmHttpResponseBodyJsonTextStr str
-}

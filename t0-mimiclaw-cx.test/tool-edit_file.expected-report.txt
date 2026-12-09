@@ -1,4 +1,0 @@
-json edit_file input: no member new_string
-json edit_file input: no member path
-json edit_file input: no member old_string
-json edit_file input: no member new_string

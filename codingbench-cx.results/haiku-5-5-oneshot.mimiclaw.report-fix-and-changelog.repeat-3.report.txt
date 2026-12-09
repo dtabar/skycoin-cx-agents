@@ -1,9 +1,0 @@
-I fixed the bug in `/spiffs/lib/math.cx`. The loop started at `i := 1`, so it skipped `values[0]`. For `{2, 4, 6, 8}` it summed 18 and divided by 4, giving 4. It now starts at `i := 0`, sums all four values to 20, and gives 5.
-
-I added "- fixed average skipping the first value" to the end of `/spiffs/CHANGELOG.txt` and kept the existing lines. I did not change `main.cx`.
-
-I can't execute the program here, so I checked the result by tracing the code by hand rather than running it.
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: not-run
-RESULT: pass

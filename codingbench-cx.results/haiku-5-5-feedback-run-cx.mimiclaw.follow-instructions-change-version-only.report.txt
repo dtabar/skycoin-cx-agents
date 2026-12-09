@@ -1,1 +1,0 @@
-I changed the version in `/spiffs/app.cx` from `"1.0"` to `"1.1"`. The edit replaced only that string literal, so the rest of the file, including the comment and whitespace, is unchanged.

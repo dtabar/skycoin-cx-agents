@@ -1,7 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=65
-The limit is now 25.
-CHANGED: settings.cx
-TESTS: ran
-RESULT: pass

@@ -1,4 +1,0 @@
-Stub 6bec69fe2f23: the tools returned 2 result(s):
-OK: wrote 80 bytes to /spiffs/report/data.cx
----
-OK: wrote 397 bytes to /spiffs/report/main.cx

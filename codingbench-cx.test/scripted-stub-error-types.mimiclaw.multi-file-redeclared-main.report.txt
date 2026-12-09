@@ -1,2 +1,0 @@
-Stub ec3ea6fff497: the tools returned 1 result(s):
-OK: wrote 153 bytes to /spiffs/stats.cx

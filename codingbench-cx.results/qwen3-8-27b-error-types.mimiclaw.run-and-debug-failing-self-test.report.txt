@@ -1,7 +1,0 @@
-Fixed. The bug was in the temperature conversion: `fahrenheit` used `celsius * 5 / 9 + 32` instead of `celsius * 9 / 5 + 32` — the fraction was inverted. With the fix, all three checks pass:
-
-- fahrenheit(0) → 32 ✓
-- fahrenheit(100) → 212 ✓
-- fahrenheit(-40) → -40 ✓
-
-The checks in `main` were left untouched, and the task's 3/3 checks pass.

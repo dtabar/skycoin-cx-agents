@@ -1,11 +1,9 @@
 # zclaw in CX
 
 A port of the agent of [tnm/zclaw](https://github.com/tnm/zclaw) at commit
-`e3ad271244c1f2e01f4df6e81c2bab346e95d1b1` to CX. zclaw is MIT licensed; its
-license is in [zclaw-c/LICENSE](../zclaw-c/LICENSE) and covers the upstream
-files and the port, which is a derivative work.
+`e3ad271244c1f2e01f4df6e81c2bab346e95d1b1` to CX.
 
-zclaw does not share code with femtoclaw and mimiclaw. It keeps the
+zclaw does not share code with femtoclaw. It keeps the
 conversation in RAM, stores user memory and settings in NVS, has slash
 commands, cooldowns against repeated messages, a rate limiter, retries and
 personas. The port shares the host calls, the tape, the JSON helpers and the
@@ -112,10 +110,10 @@ uptime in milliseconds and text.
 
 ## File mapping
 
-The port is in the system layout of `t0-femtoclaw-cx` and `t0-mimiclaw-cx`:
+The port is in the system layout of `t0-femtoclaw-cx`:
 one hundred per system, its nouns first and its operations after them.
 `FILES.txt` says what each file holds. The systems that hold the same
-concept as in femtoclaw and mimiclaw have their names, and the managed
+concept as in femtoclaw have their names, and the managed
 kinds have their Def, Gid and Mgn types, written by `t0-cx-tools-zclaw`.
 zclaw's own systems are the persona, the memory store, the rate limit and
 the user tools, and its tick systems answer the slash commands before a

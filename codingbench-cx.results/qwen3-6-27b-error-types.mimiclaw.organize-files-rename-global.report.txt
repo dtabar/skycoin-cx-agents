@@ -1,7 +1,0 @@
-
-
-Done. Renamed `gCount` to `gTotal` in both files:
-- `/spiffs/state.cx`: `var gTotal i32 = 0`
-- `/spiffs/main.cx`: `global gTotal` and all references updated
-
-The program still prints `20` as expected.

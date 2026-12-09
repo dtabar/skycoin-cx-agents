@@ -1,8 +1,0 @@
-I created `/spiffs/sort.cx`, and it runs correctly. The output is:
-
-```
-1 3 3 5 7 9
-min 1 max 9
-```
-
-`sortInts` copies the input into the named output `sorted`, then sorts it in place with an insertion sort. It uses no library sort. `main` builds each line with `string.Concatenation` and prints it with `string.PrintLine`.

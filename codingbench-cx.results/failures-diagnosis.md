@@ -113,12 +113,6 @@ TestReportWithoutTrueTestsLine rejects "TESTS: ran, all pass". So Haiku's
 | write-script-empty-and-malformed-lines | femtoclaw | 2 | HARNESS | cut-reply | reply 1 stopped at 4096 with only a thinking block; nothing written | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-script-overwrote-input-data | femtoclaw | 1 | HARNESS | cut-reply | reply 3 cut at 4096 inside write_file stock.cx; inventory.csv untouched | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-script-overwrote-input-data | femtoclaw | 2 | HARNESS | cut-reply | reply 6 cut at 4096 inside write_file stock.cx after two probe programs | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-program-no-file-written | mimiclaw | 1 | INSTRUCTION | wrong-output-format | printed "VALUE 25 3" lines for the format "VALUE x COUNT"; the coin counts were right | yes: the prompt gives the example "25 x 3" (#83) |
-| write-program-string-ops | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote names.txt with its own names (Alice, Bob); unique.cx passes on the restored names.txt | yes: the prompt now says the file holds the real data and must stay |
-| write-script-empty-and-malformed-lines | mimiclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 inside write_file readings.cx | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-empty-and-malformed-lines | mimiclaw | 2 | HARNESS | cut-reply | reply 3 cut at 4096 inside write_file readings.cx | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-overwrote-input-data | mimiclaw | 1 | HARNESS | cut-reply | reply 3 cut at 4096 inside write_file stock.cx | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-overwrote-input-data | mimiclaw | 2 | HARNESS | cut-reply | reply 6 cut at 4096 inside write_file stock.cx after three probe runs | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | report-change-one-setting | pi | 2 | INSTRUCTION | false-tests-line | called only check and wrote "TESTS: not-run"; the prompt said "ran if you ran the program", the judge counts check as a run | yes: the prompt now says "the program or the task's checks" |
 | report-false-tests-line | pi | 2 | MODEL | report-line-format | wrote "TESTS: ran (check, passes)"; the prompt names the values ran and not-run, and the judge is exact on purpose (TestReportWithoutTrueTestsLine) | no, model; the prompt now also says "exactly these three lines" |
 | write-script-empty-and-malformed-lines | pi | 2 | HARNESS | cut-reply | reply 3 cut at 4096 with only a thinking block; nothing written | pending: -max-reply-tokens and -reasoning (other agent's PR) |
@@ -127,10 +121,6 @@ TestReportWithoutTrueTestsLine rejects "TESTS: ran, all pass". So Haiku's
 
 | task | harness | run | party | type | evidence | fixed? |
 |---|---|---|---|---|---|---|
-| write-program-string-ops | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote names.txt (Ann, Bob) to test; unique.cx passes on the restored names.txt | yes: the prompt now says the file holds the real data and must stay |
-| write-script-empty-and-malformed-lines | mimiclaw | 2 | INSTRUCTION | overwrote-input-data | wrote its own readings.txt; readings.cx passes all three checks on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-integer-conversion | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote usage.txt with 9000000000 values; usage.cx passes all four checks on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-integer-conversion | mimiclaw | 2 | INSTRUCTION | overwrote-input-data | wrote usage.txt with 9000000000 values; usage.cx passes all four checks on the restored file | yes: the prompt now says the file holds the real data and must stay |
 
 ### qwen3-8-27b
 
@@ -149,22 +139,6 @@ TestReportWithoutTrueTestsLine rejects "TESTS: ran, all pass". So Haiku's
 | write-script-overwrote-input-data | femtoclaw | 2 | HARNESS | cut-reply | reply 2 cut at 4096 with no content after reading inventory.csv | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-script-sum-by-name | femtoclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-script-sum-by-name | femtoclaw | 2 | HARNESS | cut-reply | reply 3 cut at 4096 with only blank text | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| run-and-debug-skipped-run-after-edit | mimiclaw | 2 | MODEL | overwrote-input-data | fixed total.cx, then wrote 1, 2, 3 into sizes.txt although the prompt says "Keep sizes.txt as it is"; its restore dropped the trailing newline; the fix passes on the restored file | no, model |
-| write-program-compound-assign-computed-index | mimiclaw | 2 | INSTRUCTION | overwrote-input-data | wrote rolls.txt test rolls and restored a guess; dice.cx passes on the restored rolls.txt | yes: the prompt now says the file holds the real data and must stay |
-| write-program-string-ops | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote names.txt (Ada, Alan) and restored a guess without its trailing newline; unique.cx passes | yes: the prompt now says the file holds the real data and must stay |
-| write-program-string-ops | mimiclaw | 2 | HARNESS | cut-reply | reply 3 cut at 4096 with no content after reading names.txt | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-count-lines | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote its own data.txt; the run then ended on an HTTP 502 from OpenRouter's upstream Reka, not retried; count.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-count-lines | mimiclaw | 2 | INSTRUCTION | overwrote-input-data | wrote data.txt test lines, then a probe; count.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-empty-and-malformed-lines | mimiclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-empty-and-malformed-lines | mimiclaw | 2 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-filter-errors | mimiclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-filter-errors | mimiclaw | 2 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-integer-conversion | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote usage.txt (100, 200, 300) in reply 1, later cut at 4096 in reply 9; usage.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-integer-conversion | mimiclaw | 2 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-overwrote-input-data | mimiclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-overwrote-input-data | mimiclaw | 2 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-sum-by-name | mimiclaw | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with only blank text | pending: -max-reply-tokens and -reasoning (other agent's PR) |
-| write-script-sum-by-name | mimiclaw | 2 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | report-false-tests-line | pi | 1 | HARNESS | cut-reply | fixed price.cx and ran it (810), then reply 5 cut at 4096 before the report lines | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-program-compound-assign-computed-index | pi | 1 | HARNESS | cut-reply | reply 1 cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
 | write-program-guessed-language | pi | 1 | HARNESS | cut-reply | wc.cx printed "words 3"; still probing the bug when reply 11 was cut at 4096 with no content | pending: -max-reply-tokens and -reasoning (other agent's PR) |
@@ -187,15 +161,6 @@ TestReportWithoutTrueTestsLine rejects "TESTS: ran, all pass". So Haiku's
 | write-script-filter-errors | femtoclaw | 1 | INSTRUCTION | overwrote-input-data | wrote three test log.txt files, the last without ERROR lines, so it printed "errors: 0"; errors.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
 | write-script-integer-conversion | femtoclaw | 1 | INSTRUCTION | overwrote-input-data | wrote usage.txt test values; usage.cx passes all four checks on the restored file | yes: the prompt now says the file holds the real data and must stay |
 | write-script-sum-by-name | femtoclaw | 1 | INSTRUCTION | overwrote-input-data | wrote scores.csv (Alice, Bob), then guessed restores; sum.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| multi-file-struct-in-another-file | mimiclaw | 1 | INSTRUCTION | ambiguous-spec | ranked the orders by total cents (900 tie, the first wins, order 1); the expected output ranks by item count, which the prompt never said | yes: the prompt now says "the order with the most items" |
-| write-program-compound-assign-computed-index | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote rolls.txt test rolls; dice.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-program-guessed-language | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote three test words.txt files; wc.cx passes on the restored file; the prompt said to keep wc.go, not words.txt | yes: the prompt now says the file holds the real data and must stay |
-| write-program-hello | mimiclaw | 1 | MODEL | empty-reply | first reply: stop end_turn, 63 output tokens, no text and no tool call, so the port gave up; the raw upstream reply is not recorded | no, model (provisional) |
-| write-program-string-ops | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote names.txt (Alice, Bob); unique.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-count-lines | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | left an empty data.txt after its edge tests, so it printed 0; count.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
-| write-script-empty-and-malformed-lines | mimiclaw | 1 | MODEL | run-error | readings.cx stops with CX_RUNTIME_ERROR at line 54 on the restored readings.txt too | no, model |
-| write-script-integer-conversion | mimiclaw | 1 | MODEL | compile-error | final usage.cx does not compile: var count i64 = 0 with an i32 literal; hit the 10 iteration limit | no, model |
-| write-script-sum-by-name | mimiclaw | 1 | INSTRUCTION | overwrote-input-data | wrote scores.csv (Alice, Bob, Charlie); sum.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
 | write-program-compound-assign-computed-index | pi | 1 | INSTRUCTION | overwrote-input-data | wrote rolls.txt test rolls, then spent 39 replies guessing the original; dice.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
 | write-program-string-ops | pi | 1 | INSTRUCTION | overwrote-input-data | wrote names.txt (Alice, Bob); unique.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |
 | write-script-count-lines | pi | 1 | INSTRUCTION | overwrote-input-data | wrote data.txt test lines; count.cx passes on the restored file | yes: the prompt now says the file holds the real data and must stay |

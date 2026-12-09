@@ -1,9 +1,0 @@
-json model reply: the text starts with a byte order mark, cJSON skips it
-json model reply: 8 bytes follow the value at 67, cJSON_Parse ignores them
-json model reply: the string at 34 holds a NUL, cJSON cuts the value there
-json model reply: the \u escape at 36 has a bad hex digit, cJSON reads it as 0
-json model reply: the string at 34 holds a NUL, cJSON cuts the value there
-json model reply: the object at 0 has the member name "Content" twice, ignoring case, cJSON_GetObjectItem finds the first
-json model reply: the number 01 at 94 is not in the form of RFC 8259, cJSON reads it with strtod
-json model reply: the number 1. at 97 is not in the form of RFC 8259, cJSON reads it with strtod
-json model reply: the number 1e400 at 107 is past the double range, cJSON keeps infinity and prints null

@@ -1,5 +1,0 @@
-package main
-
-// The server of tools/tool_get_time.c whose Date header get_current_time
-// reads.
-var MimiClockServerUrl AgentClockServerUrl = AgentClockServerUrl{AgentClockServerUrlStr: "https://api.telegram.org/"}

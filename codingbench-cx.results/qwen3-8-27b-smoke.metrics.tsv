@@ -4,11 +4,6 @@ qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	femtoclaw	cx-old-loop	record	http	write
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	3	1	1	12004	277	3503	29	0	0	16973	791177	2122	23545	42640	833817	0
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	4	1	0	12287	435	3553	73	0	0	9389	1125131	2357	22099	33845	1158976	0
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	femtoclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	total	1	3	47308	1428	13840	305	0	0	46134	4858631	9692	1078555	1134381	5993012	6191438
-qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	1	1	1	9893	413	2932	210	0	0	8314	1985066	3079	30797	42190	2027256	0
-qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	2	1	1	10294	306	3027	63	0	0	8842	1031902	2479	3235	14556	1046458	0
-qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	3	1	1	10591	277	3091	28	0	0	10469	1351491	2350	23174	35993	1387484	0
-qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	4	1	0	10874	431	3141	71	0	0	9307	1291405	2809	21896	34012	1325417	0
-qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	mimiclaw	cx-old-loop	record	http	write-program-hello	easy	write-program	no	yes	total	1	3	41652	1427	12191	372	0	0	36932	5659864	10717	1098196	1145845	6805709	7013453
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	pi	pi-cli	record	http	write-program-hello	easy	write-program	no	yes	1	1	1	7968	418	2192	105	0	0	0	1073545	0	1202196	1202196	2275741	0
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	pi	pi-cli	record	http	write-program-hello	easy	write-program	no	yes	2	1	1	8343	288	2280	45	0	0	0	1855542	0	32568	32568	1888110	0
 qwen3-8-27b-smoke	qwen/qwen3.8-27b	reply	pi	pi-cli	record	http	write-program-hello	easy	write-program	no	yes	3	1	0	8621	289	2344	58	0	0	0	807405	0	45355	45355	852760	0

@@ -1,3 +1,0 @@
-I created `/spiffs/table.cx`. It compiles and runs, and the output matches your spec exactly, from `" 1 |   1"` through `"10 | 100"`.
-
-The program uses a loop from 1 to 10. A small helper, `pad`, left-pads each number with spaces to the required width. The source never contains the literal 100.

@@ -1,8 +1,0 @@
-package texts
-
-// JsonStringQuote quotes s the way cJSON_PrintUnformatted does, and reports
-// bytes that are not UTF-8, which RFC 8259 section 8.1 wants and cJSON copies.
-func JsonStringQuote(state *State, s str) (quoted str) {
-	quoted = jsonStringQuoteWrite(state, s, true)
-	reportLinesWrite(state)
-}

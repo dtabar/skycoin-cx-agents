@@ -1,2 +1,0 @@
-Stub 2a195b013e54: the tools returned 1 result(s):
-OK: edited /spiffs/main.cx (replaced 36 bytes with 0 bytes)

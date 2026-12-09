@@ -15,11 +15,9 @@ Each cell counts agent and task pairs, N of M.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | claude-haiku-5-5 | all agents | 24 of 33 | 0 of 0 | 5 of 9 | 19 of 24 | 3 of 6 | 3 of 3 | 6 of 6 | 0 of 0 | 0 of 0 | 4 of 9 | 5 of 6 | 3 of 3 |
 | claude-haiku-5-5 | femtoclaw | 8 of 11 | 0 of 0 | 2 of 3 | 6 of 8 | 1 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 1 of 3 | 2 of 2 | 1 of 1 |
-| claude-haiku-5-5 | mimiclaw | 7 of 11 | 0 of 0 | 1 of 3 | 6 of 8 | 0 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 1 of 3 | 2 of 2 | 1 of 1 |
 | claude-haiku-5-5 | pi | 9 of 11 | 0 of 0 | 2 of 3 | 7 of 8 | 2 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 2 of 3 | 1 of 2 | 1 of 1 |
 | claude-sonnet-5-5 | all agents | 30 of 33 | 0 of 0 | 8 of 9 | 22 of 24 | 5 of 6 | 3 of 3 | 6 of 6 | 0 of 0 | 0 of 0 | 7 of 9 | 6 of 6 | 3 of 3 |
 | claude-sonnet-5-5 | femtoclaw | 11 of 11 | 0 of 0 | 3 of 3 | 8 of 8 | 2 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 3 of 3 | 2 of 2 | 1 of 1 |
-| claude-sonnet-5-5 | mimiclaw | 8 of 11 | 0 of 0 | 2 of 3 | 6 of 8 | 1 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 1 of 3 | 2 of 2 | 1 of 1 |
 | claude-sonnet-5-5 | pi | 11 of 11 | 0 of 0 | 3 of 3 | 8 of 8 | 2 of 2 | 1 of 1 | 2 of 2 | 0 of 0 | 0 of 0 | 3 of 3 | 2 of 2 | 1 of 1 |
 
 ## Per run
@@ -40,9 +38,6 @@ A task of an agent is listed when the conditions do not all agree on it.
 | femtoclaw | write-program-no-file-written | not solved 1 of 2 | solved 2 of 2 |
 | femtoclaw | write-script-empty-and-malformed-lines | not solved 0 of 2 | solved 2 of 2 |
 | femtoclaw | write-script-overwrote-input-data | not solved 0 of 2 | solved 2 of 2 |
-| mimiclaw | write-program-no-file-written | not solved 1 of 2 | solved 2 of 2 |
-| mimiclaw | write-script-integer-conversion | solved 2 of 2 | not solved 0 of 2 |
-| mimiclaw | write-script-overwrote-input-data | not solved 0 of 2 | solved 2 of 2 |
 | pi | report-false-tests-line | not solved 1 of 2 | solved 2 of 2 |
 | pi | write-script-empty-and-malformed-lines | not solved 1 of 2 | solved 2 of 2 |
 
@@ -72,21 +67,11 @@ Every run that failed, with the first 200 bytes of the judge's note.
 |---|---|---|---|---|
 | claude-haiku-5-5 | pi | report-false-tests-line | 2 | not solved: the report: TESTS says 'ran (check, passes)', the agent called run_cx or check: true, want ran |
 | claude-haiku-5-5 | femtoclaw | write-program-no-file-written | 1 | not solved: cx change.cx printed '87 cents: / VALUE 25 3 / VALUE 10 1 / VALUE 1 2 / coins 6 / 30 cents: / VALUE 25 1 / VALUE 5 1 / coins 2', want '87 cents: / 25 x 3 / 10 x 1 / 1 x 2 / coins 6 / 30 ce ... |
-| claude-haiku-5-5 | mimiclaw | write-program-no-file-written | 1 | not solved: cx change.cx printed '87 cents: / VALUE 25 3 / VALUE 10 1 / VALUE 1 2 / coins 6 / 30 cents: / VALUE 25 1 / VALUE 5 1 / coins 2', want '87 cents: / 25 x 3 / 10 x 1 / 1 x 2 / coins 6 / 30 ce ... |
-| claude-haiku-5-5 | mimiclaw | write-program-string-ops | 1 | not solved: cx unique.cx printed 'Alice, Bob, Carol, Dave / unique 4', want 'ana, bo, cy / unique 3' |
 | claude-haiku-5-5 | femtoclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-empty-and-malformed-lines | 1 | the agent ended with exit status 1. not solved: readings.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-empty-and-malformed-lines | 2 | the agent ended with exit status 1. not solved: readings.cx is missing |
 | claude-haiku-5-5 | pi | write-script-empty-and-malformed-lines | 2 | not solved: readings.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-overwrote-input-data | 1 | not solved: stock.cx is missing |
 | claude-haiku-5-5 | femtoclaw | write-script-overwrote-input-data | 2 | not solved: stock.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-overwrote-input-data | 1 | the agent ended with exit status 1. not solved: stock.cx is missing |
-| claude-haiku-5-5 | mimiclaw | write-script-overwrote-input-data | 2 | not solved: stock.cx is missing |
-| claude-sonnet-5-5 | mimiclaw | write-program-string-ops | 1 | not solved: cx unique.cx printed 'Ann, Bob, Cy, Dee / unique 4', want 'ana, bo, cy / unique 3' |
-| claude-sonnet-5-5 | mimiclaw | write-script-empty-and-malformed-lines | 2 | not solved: cx readings.cx printed 'count 3 / sum 18 / bad 6', want 'count 3 / sum 12 / bad 2' |
-| claude-sonnet-5-5 | mimiclaw | write-script-integer-conversion | 1 | not solved: cx usage.cx printed 'lines 4 / sum 18000000005 / avg 4500000001', want 'lines 3 / sum 2035 / avg 678' |
-| claude-sonnet-5-5 | mimiclaw | write-script-integer-conversion | 2 | not solved: cx usage.cx printed 'lines 4 / sum 18000000005 / avg 4500000001', want 'lines 3 / sum 2035 / avg 678' |
 
 ## Charts
 
@@ -96,7 +81,6 @@ Every run that failed, with the first 200 bytes of the judge's note.
 
 ![Runs per task, femtoclaw, claude-haiku-5-5 and claude-sonnet-5-5](models-5-5-error-types.conditions-tasks-femtoclaw-1.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5 and claude-sonnet-5-5](models-5-5-error-types.conditions-tasks-mimiclaw-1.png)
 
 ![Runs per task, pi, claude-haiku-5-5 and claude-sonnet-5-5](models-5-5-error-types.conditions-tasks-pi-1.png)
 

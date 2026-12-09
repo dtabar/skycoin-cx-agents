@@ -1,1 +1,0 @@
-The problem was in `c.cx` — `r = 3 +` was an incomplete expression. Fixed it to `r = 3`. The program now compiles and prints `6` (1 + 2 + 3).

@@ -1,7 +1,0 @@
-telegram	3003	A byte order mark [[raw 200 ﻿{"content":[{"type":"text","text":"marked"}],"stop_reason":"end_turn"}]]
-telegram	3003	Text after the value [[raw 200 {"content":[{"type":"text","text":"ok"}],"stop_reason":"end_turn"} trailing]]
-telegram	3003	A NUL ends a string [[raw 200 {"content":[{"type":"text","text":"before\\u0000after"}],"stop_reason":"end_turn"}]]
-telegram	3003	A bad hex digit [[raw 200 {"content":[{"type":"text","text":"x\\u12G4y"}],"stop_reason":"end_turn"}]]
-telegram	3003	A member twice [[raw 200 {"content":[{"type":"text","text":"first"}],"Content":[{"type":"text","text":"second"}],"stop_reason":"end_turn"}]]
-telegram	3003	Escapes and a pair [[raw 200 {"content":[{"type":"text","text":"\\u00e9\\ud83d\\ude00\\/"}],"stop_reason":"end_turn"}]]
-telegram	3003	Numbers in a tool input [[raw 200 {"content":[{"type":"tool_use","id":"t1","name":"list_dir","input":{"prefix":"/spiffs/n","n":[01,1.,-0,1E2,1e400,0.1,123456789012345678,2.9999999999999999]}}],"stop_reason":"tool_use"}]]

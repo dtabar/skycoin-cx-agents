@@ -1,6 +1,0 @@
-package main
-
-// AgentModelSystemPromptText is the system prompt of a model request.
-type AgentModelSystemPromptText struct {
-	AgentModelSystemPromptTextStr str
-}

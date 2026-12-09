@@ -1,3 +1,0 @@
-
-
-Fixed. Changed `"Helo, world"` to `"Hello, world"` in `/spiffs/greet.cx`. Verified by running it — it now prints `Hello, world`, and the check passes.

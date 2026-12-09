@@ -1,6 +1,0 @@
-package main
-
-// AgentFileSystemEditSearchText is the old_string of an edit_file call.
-type AgentFileSystemEditSearchText struct {
-	AgentFileSystemEditSearchTextStr str
-}

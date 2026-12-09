@@ -1,1 +1,0 @@
-I removed the `DEBUG` print line from `/spiffs/main.cx`. The rest of the file is unchanged: it still declares `name` as "Ana" and prints "Hi " followed by the name.

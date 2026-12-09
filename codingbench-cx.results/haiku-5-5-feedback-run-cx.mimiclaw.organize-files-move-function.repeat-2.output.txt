@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=251
-I moved `greeting` into `/spiffs/util.cx` and removed it from `/spiffs/main.cx`. `main.cx` still has the `main` function and calls `greeting("Ana")`.
-
-Running `cx main.cx util.cx` exits with code 0 and prints `Welcome, Ana`, the same output as before.

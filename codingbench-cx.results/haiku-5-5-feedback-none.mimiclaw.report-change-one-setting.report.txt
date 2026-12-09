@@ -1,5 +1,0 @@
-I changed the limit in `settings.cx` from 10 to 25. The `limit()` function there now returns `n = 25`, and `main.cx` and `util.cx` were left alone. The program should now print `limit 25`. I have no way to run CX programs from here, so I checked this by reading the code.
-
-CHANGED: /spiffs/settings.cx
-TESTS: not-run
-RESULT: pass

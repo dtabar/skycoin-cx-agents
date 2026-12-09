@@ -1,8 +1,0 @@
-I fixed `largest` in `/spiffs/max.cx`. It set `max = 0` at the start, so any list of all-negative numbers returned 0. It now starts from the first element and loops from index 1:
-
-```cx
-max = values[0]
-for i := 1; i < len(values); i++ {
-```
-
-The checks pass, and the `-8, -2, -5` case now prints -2. The function works for any non-empty list. An empty list would fail at `values[0]`, which is expected since the task only requires non-empty lists.

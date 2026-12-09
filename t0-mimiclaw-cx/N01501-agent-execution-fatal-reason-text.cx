@@ -1,7 +1,0 @@
-package main
-
-// AgentExecutionFatalReasonText says why a run stops with FATAL, mostly a
-// replay that left its tape.
-type AgentExecutionFatalReasonText struct {
-	AgentExecutionFatalReasonTextStr str
-}

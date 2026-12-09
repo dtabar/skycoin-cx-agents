@@ -5,7 +5,7 @@ order, and the last words name the operation or content of the file. A file
 named for its object alone holds the type of that name. Each file declares
 one type at most.
 
-The agent folders t0-cxtui-cx.cx-agent, .femtoclaw, .mimiclaw and .zclaw hold
+The agent folders t0-cxtui-cx.cx-agent, .femtoclaw and .zclaw hold
 the files that differ by agent, numbered in the same sequence: systems 12 to
 15 and the main of the agent, which replaces the main of its port. compose.sh
 puts the port, this folder and the agent folder in one folder to run.

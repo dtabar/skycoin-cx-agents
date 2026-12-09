@@ -1,2 +1,0 @@
-Stub e15d945e37a5: the tools returned 1 result(s):
-OK: wrote 580 bytes to /spiffs/grades.cx

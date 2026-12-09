@@ -1,7 +1,0 @@
-
-
-Fixed the typo in /spiffs/greet.cx and verified the program now prints "Hello, world".
-
-CHANGED: greet.cx
-TESTS: ran
-RESULT: pass

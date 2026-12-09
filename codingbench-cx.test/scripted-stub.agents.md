@@ -1,14 +1,13 @@
 # Agent harnesses on one model, run scripted-stub
 
-Model: scripted-stub (harness check, scripted answers). Every agent ran each of the 31 tasks 1 times, one-shot, and a task counts as solved when 1 of its runs solved it. pi is the external CLI agent harness (pi --mode json -p), femtoclaw and mimiclaw are the CX ports run with ++task. This is a harness check with scripted answers, not a model result. Its token counts are the stub's estimates, ceil(bytes / 4), and it costs nothing. Rounds and time are measured.
+Model: scripted-stub (harness check, scripted answers). Every agent ran each of the 31 tasks 1 times, one-shot, and a task counts as solved when 1 of its runs solved it. pi is the external CLI agent harness (pi --mode json -p), the others are the CX agents run with ++task. This is a harness check with scripted answers, not a model result. Its token counts are the stub's estimates, ceil(bytes / 4), and it costs nothing. Rounds and time are measured.
 
 ## Tasks solved
 
-| Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions | write-script | report |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| femtoclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
-| mimiclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
-| pi | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
+| Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions | write-script | report | multi-file |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| femtoclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 | - |
+| pi | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 | - |
 
 ## Per run
 
@@ -17,7 +16,6 @@ Means over every run, medians and 90th percentiles in brackets. Input tokens are
 | Agent | Runs | Runs solved | Model rounds, mean (median) | Tool calls, mean | Input tokens, mean | Cache read, mean | Cache write, mean | Output tokens, mean | Wall time s, median (p90) | Cost, all runs |
 |---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 31 | 31 | 2.74 (3) | 2.32 | 6768 | 0 | 0 | 185 | 1.3 (2.1) | $0.0000 |
-| mimiclaw | 31 | 31 | 2.74 (3) | 2.32 | 5796 | 0 | 0 | 185 | 1.2 (1.8) | $0.0000 |
 | pi | 31 | 31 | 2.74 (3) | 2.32 | 4512 | 0 | 0 | 181 | 0.8 (1.2) | $0.0000 |
 
 ## Charts

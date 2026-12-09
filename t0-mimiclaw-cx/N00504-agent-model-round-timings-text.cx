@@ -1,7 +1,0 @@
-package main
-
-// AgentModelRoundTimingsText is the lines of ++round-timings-file, one per
-// model round and a total.
-type AgentModelRoundTimingsText struct {
-	AgentModelRoundTimingsTextStr str
-}

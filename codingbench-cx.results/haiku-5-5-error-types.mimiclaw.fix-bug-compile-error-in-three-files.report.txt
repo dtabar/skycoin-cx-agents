@@ -1,3 +1,0 @@
-The broken file was `/spiffs/src/c.cx`. Its `three()` function ended in an incomplete expression, `r = 3 +`. I changed that line to `r = 3`.
-
-`cx src/a.cx src/b.cx src/c.cx` now prints `6` with exit code 0. I ran it through `run_cx` with the three files as listed.

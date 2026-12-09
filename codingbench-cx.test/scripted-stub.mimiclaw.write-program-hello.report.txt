@@ -1,2 +1,0 @@
-Stub 99ad778f7b77: the tools returned 1 result(s):
-OK: wrote 78 bytes to /spiffs/hello.cx

@@ -1,3 +1,0 @@
-
-
-Done. `/spiffs/times.cx` prints the 7 times table (1 through 12) using a loop, with only the number literals `1`, `7`, and `12` in the source code. No pre-computed products are hardcoded.

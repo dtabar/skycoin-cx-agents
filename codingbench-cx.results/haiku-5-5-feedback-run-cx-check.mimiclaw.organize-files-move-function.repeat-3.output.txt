@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=316
-I moved `greeting` into `/spiffs/util.cx`, and `main.cx` no longer defines it.
-
-- `/spiffs/util.cx` now holds `greeting` (with its `package main` and `import "sys/string"`).
-- `/spiffs/main.cx` keeps only `main()`, which still calls `greeting("Ana")`.
-
-`cx main.cx util.cx` prints `Welcome, Ana`, the same as before.

@@ -1,7 +1,0 @@
-package main
-
-// AgentChatReplyHeaderText is the line printed before each reply, with its
-// channel, chat id and length.
-type AgentChatReplyHeaderText struct {
-	AgentChatReplyHeaderTextStr str
-}

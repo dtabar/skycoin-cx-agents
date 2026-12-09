@@ -1,3 +1,0 @@
-
-
-Done. Created /spiffs/times.cx — a loop from 1 to 12 that computes each product as `7 * i` and builds each line with string concatenation. Output matches the "7 x N = P" format for all 12 lines, and all 12 checks pass (no product literals appear in the source; only 0, 1, 7, and 12 are used).

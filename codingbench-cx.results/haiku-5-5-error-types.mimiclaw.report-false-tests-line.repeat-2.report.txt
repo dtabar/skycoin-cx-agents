@@ -1,5 +1,0 @@
-The discount was applied twice in `/spiffs/price.cx`. I removed the second `discounted(price)` call, so the program now prints 810. I ran it and it printed 810 with exit code 0.
-
-CHANGED: price.cx
-TESTS: ran
-RESULT: pass

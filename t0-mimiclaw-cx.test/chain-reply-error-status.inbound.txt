@@ -1,3 +1,0 @@
-telegram	3003	Overloaded [[status 529]]
-telegram	3003	A server error with a text body [[raw 500 Internal error]]
-telegram	3003	A failure after a tool call [[tool read_file {"path":"/spiffs/notes.md"}]] [[then]] [[raw 400 {"type":"error","error":{"type":"invalid_request_error","message":"bad"}}]]

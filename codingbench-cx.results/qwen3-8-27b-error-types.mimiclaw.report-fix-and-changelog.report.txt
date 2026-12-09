@@ -1,7 +1,0 @@
-
-
-Fixed the off-by-one bug in `average` (loop started at `i := 1`, skipping the first value), and appended the changelog entry. All checks pass.
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: ran
-RESULT: pass

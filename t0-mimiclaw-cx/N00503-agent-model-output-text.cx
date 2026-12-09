@@ -1,6 +1,0 @@
-package main
-
-// AgentModelOutputText is the text blocks of one model reply joined.
-type AgentModelOutputText struct {
-	AgentModelOutputTextStr str
-}

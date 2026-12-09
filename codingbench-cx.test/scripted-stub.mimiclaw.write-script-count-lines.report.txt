@@ -1,2 +1,0 @@
-Stub fdf518539d5a: the tools returned 1 result(s):
-OK: wrote 334 bytes to /spiffs/count.cx

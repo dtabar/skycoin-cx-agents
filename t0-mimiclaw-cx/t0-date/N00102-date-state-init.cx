@@ -1,8 +1,0 @@
-package dates
-
-// StateInit sets the port report state writes, whose line count the agent
-// keeps at reportLineCount.
-func StateInit(state *State, reportFilePath str, reportLineCount *i32) {
-	state.reportFilePath = reportFilePath
-	state.reportLineCount = reportLineCount
-}

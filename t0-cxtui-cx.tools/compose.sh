@@ -6,8 +6,8 @@
 # [override], plus the phone overrides of the .app folder of the port.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
-agent=${1:?usage: compose.sh femtoclaw|mimiclaw|zclaw|cx-agent DIR}
-dir=${2:?usage: compose.sh femtoclaw|mimiclaw|zclaw|cx-agent DIR}
+agent=${1:?usage: compose.sh femtoclaw|zclaw|cx-agent DIR}
+dir=${2:?usage: compose.sh femtoclaw|zclaw|cx-agent DIR}
 [ -d "$root/t0-cxtui-cx.$agent" ] || { echo "compose.sh: no agent $agent" >&2; exit 2; }
 port=$(sh "$root/t0-cxtui-cx.tools/port-folder.sh" "$agent")
 mkdir -p "$dir"

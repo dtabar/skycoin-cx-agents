@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=599
-I moved `greeting` into `/spiffs/util.cx`, and `main.cx` no longer defines it. I haven't run `cx main.cx util.cx`, because I can't run the compiler from here. It should still print `Welcome, Ana`, since the function body is unchanged.
-
-- **`/spiffs/util.cx`**: declares `package main` and imports `sys/string`. It holds `greeting` exactly as it was.
-- **`/spiffs/main.cx`**: now contains only `main()`, which still calls `greeting("Ana")`. I kept its `sys/string` import because `main()` uses `string.PrintLine`.
-
-Both files use `package main`, so `main.cx` can call `greeting` without importing it.

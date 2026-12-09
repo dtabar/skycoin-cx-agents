@@ -1,1 +1,0 @@
-I removed the `DEBUG name set` print line from `/spiffs/main.cx`. The rest of the file is unchanged.

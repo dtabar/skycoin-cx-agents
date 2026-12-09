@@ -1,4 +1,0 @@
-The limit is now 25.
-CHANGED: settings.cx
-TESTS: ran
-RESULT: pass

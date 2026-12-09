@@ -1,7 +1,0 @@
-I created `/spiffs/primes.cx`. It computes the primes below 30 with a trial-division `isPrime` function instead of hardcoding them, and it builds the output line with single spaces between values.
-
-I compiled and ran it with `run_cx`, and it printed:
-
-```
-2 3 5 7 11 13 17 19 23 29
-```

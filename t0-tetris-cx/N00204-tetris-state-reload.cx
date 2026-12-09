@@ -1,0 +1,94 @@
+package main
+
+import "sys/os"
+import "sys/string"
+import "board"
+import "registry"
+
+// tetrisModuleStateLoad gives one module back its saved state. It returns
+// false when the module cannot read it, such as a board whose saved layout
+// changed with no migration.
+func tetrisModuleStateLoad(module *registry.ModuleRecord, text str, state *board.TetrisBoardState, moveIndex *i32) (loaded bool) {
+	loaded = string.ByteLength(text) == 0
+	if registry.RegistryTextEqual(module.moduleName, "board") {
+		loaded = board.BoardStateLoad(state, text)
+	}
+	if registry.RegistryTextEqual(module.moduleName, "main") {
+		var lines []str = registry.RegistryLinesSplit(text)
+		loaded = len(lines) == 2 && registry.RegistryTextEqual(lines[0], "main-state 1")
+		if loaded {
+			var fields []str = registry.RegistryFieldsSplit(lines[1])
+			var index i64
+			index, loaded = registry.RegistryInteger64Read(fields[len(fields) - 1])
+			*moveIndex = i64.i32(index)
+		}
+	}
+}
+
+// tetrisStateReload reloads the program from the states saved in folder.
+// mode "tree" unloads and loads every module, the whole tree reload. mode
+// "peel" unloads and loads only the affected set, and every other module
+// keeps its state. Both write what they did to log. problem is empty when
+// every module took its state back.
+func tetrisStateReload(folder str, mode str, reg *registry.ModuleRegistry, state *board.TetrisBoardState, moveIndex *i32) (log str, problem str) {
+	problem = ""
+	var previousTable str
+	var found bool
+	previousTable, found = os.ReadAllText(string.Concatenation(folder, "/registry.txt"))
+	if !found {
+		problem = "no registry.txt in the saved state"
+	}
+	var changed []bool
+	var affected []bool
+	var previousKeys []str
+	var unloadOrder []i32
+	var loadOrder []i32
+	changed, affected, previousKeys, unloadOrder, loadOrder = registry.RegistryReloadPlan(reg, previousTable)
+	var changedOrder []i32 = registry.RegistryLayerOrder(reg, changed)
+	if registry.RegistryTextEqual(mode, "tree") {
+		var every []bool
+		for m := 0; m < len(reg.modules); m++ {
+			every = append(every, true)
+		}
+		unloadOrder = registry.RegistryLayerOrder(reg, every)
+		var reversed []i32
+		for u := len(unloadOrder) - 1; u >= 0; u-- {
+			reversed = append(reversed, unloadOrder[u])
+		}
+		loadOrder = reversed
+	}
+	log = string.Concatenation(string.Concatenation("reload ", mode), "\n")
+	log = string.Concatenation(log, string.Concatenation(string.Concatenation("changed ", registry.RegistryOrderText(reg, changedOrder)), "\n"))
+	log = string.Concatenation(log, string.Concatenation(string.Concatenation("affected ", registry.RegistryOrderText(reg, registry.RegistryLayerOrder(reg, affected))), "\n"))
+	log = string.Concatenation(log, string.Concatenation(string.Concatenation("unload ", registry.RegistryOrderText(reg, unloadOrder)), "\n"))
+	log = string.Concatenation(log, string.Concatenation(string.Concatenation("load ", registry.RegistryOrderText(reg, loadOrder)), "\n"))
+	var loaded []bool
+	for m := 0; m < len(reg.modules); m++ {
+		loaded = append(loaded, false)
+	}
+	for l := 0; l < len(loadOrder); l++ {
+		var loadedIndex i32 = loadOrder[l]
+		loaded[loadedIndex] = true
+	}
+	var steps []i32
+	for l := 0; l < len(loadOrder); l++ {
+		steps = append(steps, loadOrder[l])
+	}
+	for m := 0; m < len(reg.modules); m++ {
+		if !loaded[m] {
+			steps = append(steps, m)
+			log = string.Concatenation(log, string.Concatenation(string.Concatenation("kept ", reg.modules[m].moduleName), "\n"))
+		}
+	}
+	for s := 0; s < len(steps) && string.ByteLength(problem) == 0; s++ {
+		var m i32 = steps[s]
+		var text str
+		var stateFound bool
+		text, stateFound = os.ReadAllText(string.Concatenation(string.Concatenation(folder, "/"), string.Concatenation(previousKeys[m], ".state")))
+		if !stateFound {
+			problem = string.Concatenation("no saved state for ", reg.modules[m].moduleName)
+		} else if !tetrisModuleStateLoad(&reg.modules[m], text, state, moveIndex) {
+			problem = string.Concatenation(reg.modules[m].moduleName, " cannot read its saved state")
+		}
+	}
+}

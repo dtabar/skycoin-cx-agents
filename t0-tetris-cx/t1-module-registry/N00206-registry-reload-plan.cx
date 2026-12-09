@@ -1,0 +1,97 @@
+package registry
+
+import "sys/string"
+
+// RegistryReloadPlan compares the registry with the table of the previous
+// load and returns what a reload does. A module whose manifest hash
+// changed is changed. The affected set is the changed modules and every
+// module that imports one, directly or through others. A changed module
+// gets the next code revision and rebind revision 0, every other affected
+// module the next rebind revision, and the rest keep their version.
+// previousKeys holds, by id, the version key of each module before the
+// reload. The unload order is the affected set by layer, highest first,
+// and by id within a layer; the load order is its reverse.
+func RegistryReloadPlan(registry *ModuleRegistry, previousTable str) (changed []bool, affected []bool, previousKeys []str, unloadOrder []i32, loadOrder []i32) {
+	var previousLines []str = RegistryLinesSplit(previousTable)
+	for m := 0; m < len(registry.modules); m++ {
+		var moduleChanged bool = true
+		var previousKey str = ""
+		for p := 0; p < len(previousLines); p++ {
+			var fields []str = RegistryFieldsSplit(previousLines[p])
+			if len(fields) >= 10 && RegistryTextEqual(fields[1], registry.modules[m].moduleName) {
+				var version str = fields[6]
+				var dot i32 = string.ByteIndexOfFirstSubstring(version, ".")
+				registry.modules[m].codeRevision = RegistryNumberRead(string.SubstringByByteRange(version, 0, dot))
+				registry.modules[m].rebindRevision = RegistryNumberRead(string.SubstringByByteRange(version, dot + 1, string.ByteLength(version)))
+				moduleChanged = !RegistryTextEqual(fields[8], registry.modules[m].manifestHash)
+				previousKey = string.Concatenation(string.Concatenation(string.Concatenation(fields[1], "-"), string.Concatenation(version, "-")), fields[8])
+			}
+		}
+		changed = append(changed, moduleChanged)
+		affected = append(affected, moduleChanged)
+		previousKeys = append(previousKeys, previousKey)
+	}
+	var grown bool = true
+	for grown {
+		grown = false
+		for m := 0; m < len(registry.modules); m++ {
+			var importIds []i32 = registry.modules[m].importIds
+			if !affected[m] {
+				for i := 0; i < len(importIds); i++ {
+					var importId i32 = importIds[i]
+					if affected[importId] {
+						affected[m] = true
+						grown = true
+					}
+				}
+			}
+		}
+	}
+	for m := 0; m < len(registry.modules); m++ {
+		if changed[m] {
+			registry.modules[m].codeRevision = registry.modules[m].codeRevision + 1
+			registry.modules[m].rebindRevision = 0
+		} else if affected[m] {
+			registry.modules[m].rebindRevision = registry.modules[m].rebindRevision + 1
+		}
+	}
+	unloadOrder = RegistryLayerOrder(registry, affected)
+	for u := len(unloadOrder) - 1; u >= 0; u-- {
+		loadOrder = append(loadOrder, unloadOrder[u])
+	}
+}
+
+// RegistryOrderText names the modules of an order, separated by spaces.
+func RegistryOrderText(registry *ModuleRegistry, order []i32) (text str) {
+	text = ""
+	for o := 0; o < len(order); o++ {
+		if o > 0 {
+			text = string.Concatenation(text, " ")
+		}
+		var moduleIndex i32 = order[o]
+		text = string.Concatenation(text, registry.modules[moduleIndex].moduleName)
+	}
+	if len(order) == 0 {
+		text = "-"
+	}
+}
+
+// RegistryLayerOrder returns the selected modules by layer, highest first,
+// and by id within a layer: the order they unload in. Within a layer no
+// module imports another, so the id only makes the order the same on every
+// run.
+func RegistryLayerOrder(registry *ModuleRegistry, selected []bool) (order []i32) {
+	var highest i32 = 0
+	for m := 0; m < len(registry.modules); m++ {
+		if registry.modules[m].moduleLayer > highest {
+			highest = registry.modules[m].moduleLayer
+		}
+	}
+	for layer := highest; layer >= 0; layer-- {
+		for m := 0; m < len(registry.modules); m++ {
+			if selected[m] && registry.modules[m].moduleLayer == layer {
+				order = append(order, m)
+			}
+		}
+	}
+}

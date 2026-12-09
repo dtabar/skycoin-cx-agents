@@ -1,5 +1,0 @@
-I created `/spiffs/errors.cx`. I haven't run it, because I only have file tools here and no way to execute CX programs on the device.
-
-The script reads `log.txt` from the working folder with `os.ReadAllText`. It splits the text on newlines, numbers lines from 1, and prints `N: <line>` for each line containing `ERROR`. It finishes with `errors: N`. If `log.txt` can't be read, it prints `cannot read log.txt` and exits.
-
-The script uses `"\n"` as a string literal, which I assumed CX supports. If the compiler rejects it, that's the first place to look.

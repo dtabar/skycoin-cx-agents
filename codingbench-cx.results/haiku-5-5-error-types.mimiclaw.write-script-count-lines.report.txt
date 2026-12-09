@@ -1,3 +1,0 @@
-I created `/spiffs/count.cx`. It reads `data.txt` from the current folder, counts the newline characters, and prints the count as a number on one line. Both checks pass.
-
-The script counts newlines rather than lines, which matches your guarantee that every line ends with a newline. If `data.txt` is missing, it prints `0`.

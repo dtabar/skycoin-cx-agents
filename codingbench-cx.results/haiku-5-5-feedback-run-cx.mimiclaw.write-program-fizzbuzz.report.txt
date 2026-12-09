@@ -1,1 +1,0 @@
-I created `/spiffs/fizzbuzz.cx` and ran it. It exits with code 0 and prints 1 through 15, one per line, with Fizz for multiples of 3, Buzz for multiples of 5, and FizzBuzz for multiples of both.

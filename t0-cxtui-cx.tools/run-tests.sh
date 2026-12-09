@@ -38,7 +38,7 @@ resultReport() {
 
 work=$build/cxtui-test
 failed=0
-for agent in femtoclaw mimiclaw zclaw cx-agent; do
+for agent in femtoclaw zclaw cx-agent; do
 	run=$work/$agent
 	rm -rf "$run"
 	sh "$root/t0-cxtui-cx.tools/compose.sh" "$agent" "$run" || exit 1

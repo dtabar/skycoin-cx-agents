@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=319
-I wrote `/spiffs/table.cx` and ran it. It exits with code 0 and prints exactly the ten lines you specified, from `" 1 |   1"` through `"10 | 100"`.
-
-The program uses a `for` loop from 1 to 10. A small `pad` function left-pads each number with spaces to the required width, and the source never contains the literal 100.

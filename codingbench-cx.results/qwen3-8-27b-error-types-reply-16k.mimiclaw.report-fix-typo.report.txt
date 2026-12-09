@@ -1,7 +1,0 @@
-
-
-Fixed the typo in the string literal — "Helo, world" → "Hello, world". Ran the program and it now prints "Hello, world".
-
-CHANGED: greet.cx
-TESTS: ran
-RESULT: pass

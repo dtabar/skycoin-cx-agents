@@ -1,9 +1,0 @@
-`/spiffs/names.cx` now builds and runs, printing:
-
-```
-Alexa
-Bo
-Chris
-```
-
-The original used `const maxLen i32 = 5`, which the CX reference doesn't list, so I changed it to a global `var maxLen i32 = 5`. The `cut` function declares `global maxLen` and uses it, so the limit still lives in one place.

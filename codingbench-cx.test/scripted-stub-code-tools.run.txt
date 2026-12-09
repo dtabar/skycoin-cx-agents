@@ -1,6 +1,6 @@
 scripted	true
 repeats	1
 passes	1
-agents	femtoclaw,mimiclaw,pi
+agents	femtoclaw,pi
 code-tools	run_cx,check
 tasks	fix-bug-compile-error-in-three-files,fix-bug-greeting-typo,fix-bug-max-of-negatives,fix-bug-remove-debug-print,fix-bug-sum-off-by-one,fix-bug-three-bugs-two-files,follow-instructions-aligned-table,follow-instructions-change-version-only,follow-instructions-clamp-signature,follow-instructions-report-from-spec,follow-instructions-squares-csv,organize-files-change-setting-in-config,organize-files-copy-template,organize-files-move-function,organize-files-rename-global,organize-files-split-into-library,report-change-one-setting,report-fix-and-changelog,report-fix-typo,run-and-debug-calendar-tests,run-and-debug-compile-error,run-and-debug-failing-self-test,run-and-debug-index-out-of-range,write-program-fizzbuzz,write-program-hello,write-program-primes-below-30,write-program-sort-ints,write-program-square-function,write-script-count-lines,write-script-filter-errors,write-script-sum-by-name

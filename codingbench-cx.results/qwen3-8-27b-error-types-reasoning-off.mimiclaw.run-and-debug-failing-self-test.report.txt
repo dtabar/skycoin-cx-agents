@@ -1,1 +1,0 @@
-Fixed. The bug: `fahrenheit` used `celsius * 5 / 9 + 32` (the inverse formula). Changed to `celsius * 9 / 5 + 32`. All three checks now print PASS.

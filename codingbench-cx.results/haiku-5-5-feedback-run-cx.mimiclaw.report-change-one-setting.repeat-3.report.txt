@@ -1,5 +1,0 @@
-The limit is now 25, and the program prints "limit 25". I changed the single line `n = 10` to `n = 25` in `settings.cx`, which is where `limit()` is defined.
-
-CHANGED: /spiffs/settings.cx
-TESTS: ran
-RESULT: pass

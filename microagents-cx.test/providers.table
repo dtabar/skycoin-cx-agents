@@ -5,8 +5,7 @@
 # checks that two replays of the tape print the recorded output, that the
 # tape has the record kinds of the committed anthropic tape in the same
 # order, so the agent made the same calls, and with the store on that the
-# reference gets every request answered by it. mimiclaw is left
-# out because its recording makes a live HEAD request for the clock.
+# reference gets every request answered by it.
 anthropic-stub-memo-off	anthropic	off
 openai-stub-memo-off	openai	off
 openai-stub-memo-on	openai	on

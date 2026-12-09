@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=604
-I moved `greeting` out of `/spiffs/main.cx` into the new file `/spiffs/util.cx`. I haven't run `cx main.cx util.cx`, because I can't run programs on this device. I only re-read `main.cx` after the edit.
-
-- **`/spiffs/util.cx`** now has `package main`, the `sys/string` import and the unchanged `greeting` function.
-- **`/spiffs/main.cx`** no longer defines `greeting`. It keeps its `sys/string` import because `main` still uses `string.PrintLine`, and it still calls `greeting("Ana")`.
-
-Both files are in `package main`, so the call should resolve across files. The output should still be `Welcome, Ana`.

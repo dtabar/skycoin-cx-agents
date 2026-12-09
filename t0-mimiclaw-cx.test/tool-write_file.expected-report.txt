@@ -1,4 +1,0 @@
-json write_file input: no member content
-json write_file input: the member content is not a string
-json write_file input: no member path
-json write_file input: no member content

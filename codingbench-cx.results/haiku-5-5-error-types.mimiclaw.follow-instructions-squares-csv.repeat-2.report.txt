@@ -1,3 +1,0 @@
-I created `/spiffs/squares.cx`. It computes each square in a `for` loop (`i * i` for i from 1 to 5), joins them with commas, and prints the line. It doesn't write 16 or 25 in the source.
-
-I compiled and ran it, and the output is `1,4,9,16,25` with exit code 0.

@@ -1,2 +1,0 @@
-Stub 582462cdb7e9: the tools returned 1 result(s):
-OK: wrote 545 bytes to /spiffs/shapes.cx

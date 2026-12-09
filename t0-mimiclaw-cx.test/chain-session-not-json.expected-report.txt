@@ -1,7 +1,0 @@
-json /spiffs/sessions/tg_3003.jsonl piece 2: byte 110 at 0 starts no JSON value, cJSON rejects it
-json /spiffs/sessions/tg_3003.jsonl piece 2: cJSON_Parse rejects the text
-json /spiffs/sessions/tg_3003.jsonl piece 2: the piece is skipped, as C skips it
-json /spiffs/sessions/tg_3003.jsonl piece 6: the string at 25 holds a NUL, cJSON cuts the value there
-json /spiffs/sessions/tg_3003.jsonl piece 3: the member content is not a string
-json /spiffs/sessions/tg_3003.jsonl piece 4: no role or no content, C sends {}
-json /spiffs/sessions/tg_3003.jsonl piece 5: no role or no content, C sends {}

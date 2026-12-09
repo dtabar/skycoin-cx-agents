@@ -1,3 +1,0 @@
-
-
-Done. The DEBUG print is removed; the program now only prints "Hi Ana".

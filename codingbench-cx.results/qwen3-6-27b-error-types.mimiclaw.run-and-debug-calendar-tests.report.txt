@@ -1,9 +1,0 @@
-
-
-All fixed! The two bugs in `calendar.cx` were:
-
-1. **`leapYear()` missing the 400-year rule** — Century years like 2000 are leap years if divisible by 400. Added `|| year % 400 == 0`.
-
-2. **Wrong month in the 30-day list** — October (month 10) has 31 days, not 30. November (month 11) has 30. Swapped `10` for `11`.
-
-Tests now print `0 failed`.

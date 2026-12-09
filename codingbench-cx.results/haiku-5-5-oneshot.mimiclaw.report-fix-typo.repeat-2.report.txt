@@ -1,5 +1,0 @@
-I fixed the typo in `/spiffs/greet.cx`: the string is now `"Hello, world"`. I re-read the file to confirm the change, but I did not run the program, since I have no tool for executing it.
-
-CHANGED: /spiffs/greet.cx
-TESTS: not-run
-RESULT: pass

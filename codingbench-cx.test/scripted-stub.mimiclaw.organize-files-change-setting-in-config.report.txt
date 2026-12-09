@@ -1,2 +1,0 @@
-Stub 365418c95c07: the tools returned 1 result(s):
-OK: edited /spiffs/config.cx (replaced 13 bytes with 13 bytes)

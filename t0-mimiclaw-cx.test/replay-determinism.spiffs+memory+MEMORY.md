@@ -1,2 +1,0 @@
-# Memory
-- Ana likes chess.

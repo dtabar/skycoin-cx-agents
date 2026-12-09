@@ -1,7 +1,0 @@
-
-
-Done. Removed the `string.PrintLine("DEBUG name set")` line from `/spiffs/main.cx`. The program now prints only:
-
-```
-Hi Ana
-```

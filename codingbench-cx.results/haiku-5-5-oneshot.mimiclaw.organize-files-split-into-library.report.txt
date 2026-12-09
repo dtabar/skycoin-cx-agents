@@ -1,8 +1,0 @@
-I split the program into a library and updated `main.cx`. I couldn't run `cx main.cx lib/math.cx lib/text.cx` because I have no tool to execute programs, so the three-line output is unverified.
-
-- **`/spiffs/lib/math.cx`** now contains `square`, `area`, and `perimeter`, all unchanged.
-- **`/spiffs/lib/text.cx`** is new and contains `shapeLabel`, which was `label` renamed. It keeps the `sys/string` import it needs.
-- **`/spiffs/main.cx`** contains only `main`, which calls `shapeLabel` in place of `label`. It keeps the `sys/string` import for `PrintLine`.
-- **`/spiffs/lib/`** holds only `math.cx` and `text.cx`.
-
-The `square`, `area`, and `perimeter` calls in `main` are unchanged. The expected output is still `square: 16`, `area: 15`, and `perimeter: 16`.

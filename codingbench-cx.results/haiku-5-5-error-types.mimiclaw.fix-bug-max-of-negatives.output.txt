@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=241
-I fixed `largest` in `/spiffs/max.cx`. The bug was that it started with `max = 0`, so any list of all-negative numbers returned 0. It now starts from the first element, `max = values[0]`, so it works for any non-empty list. Both checks pass.

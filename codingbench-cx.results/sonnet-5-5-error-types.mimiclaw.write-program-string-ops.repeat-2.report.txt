@@ -1,5 +1,0 @@
-I wrote `/spiffs/unique.cx`, and both checks pass.
-
-It reads `names.txt` from the folder it runs in, so it works on other `names.txt` files too. It trims each line and skips blank ones. It keeps only the first occurrence of each name, in order, and prints them joined by ", " on one line. The next line is `unique N`, where N is the number of distinct names.
-
-A name that differs only in letter case counts as a different name, because the comparison is by byte value. I only ran the supplied checks, not any extra test files of my own.

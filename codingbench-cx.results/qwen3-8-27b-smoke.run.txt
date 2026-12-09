@@ -1,6 +1,6 @@
 scripted	false
 repeats	1
 passes	1
-agents	femtoclaw,mimiclaw,pi
+agents	femtoclaw,pi
 code-tools	run_cx,check
 tasks	write-program-hello

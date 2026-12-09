@@ -1,8 +1,0 @@
-I added `square` to `/spiffs/lib.cx` and updated `/spiffs/main.cx` to print `square(7)` after the existing `double(4)` output.
-
-I couldn't run `cx main.cx lib.cx`. My tools only read and write files, control GPIO, and search the web, and none of them can execute a program. You'll need to run it yourself. The expected output is:
-
-```
-8
-49
-```

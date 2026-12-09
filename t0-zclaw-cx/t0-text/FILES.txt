@@ -2,9 +2,8 @@ The files of the texts module in import order, named
 N<system><file>-<system>-<object>.cx. Its systems are text and json, and
 State is its one State noun.
 
-The module is tier 0: it imports no other module. t0-femtoclaw-cx,
-t0-mimiclaw-cx and t0-zclaw-cx each hold an identical copy, and a test checks
-that they do.
+The module is tier 0: it imports no other module. t0-femtoclaw-cx and
+t0-zclaw-cx each hold an identical copy, and a test checks that they do.
 
 N00101-text-state-byte-table-and-report.cx  This file holds the type State, the byte table and the port report of the module.
 N00102-text-byte-table-build.cx  This file holds the function byteTableBuild, which returns the 256 one byte strings in byte order.

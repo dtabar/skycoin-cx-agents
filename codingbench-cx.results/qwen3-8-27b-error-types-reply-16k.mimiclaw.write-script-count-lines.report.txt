@@ -1,3 +1,0 @@
-
-
-Done. Created `/spiffs/count.cx` — it reads `data.txt` with `os.ReadAllText`, counts the lines by scanning for newline characters (works for any content), and prints the count as a number on one line using `string.PrintLine`. Verified it compiles and runs: the current `data.txt` (3 lines) produces `3`, and both checks pass.

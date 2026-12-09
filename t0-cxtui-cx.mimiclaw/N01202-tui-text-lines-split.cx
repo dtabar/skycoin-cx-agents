@@ -1,9 +1,0 @@
-package main
-
-import "texts"
-
-// textLinesSplit is the split the shared TUI code calls. The agent keeps it
-// in its t0-text module, so the TUI build names it here.
-func textLinesSplit(whole str) (lines []str) {
-	lines = texts.LinesSplit(whole)
-}

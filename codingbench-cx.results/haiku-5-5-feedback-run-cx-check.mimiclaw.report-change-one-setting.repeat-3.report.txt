@@ -1,5 +1,0 @@
-I changed the limit from 10 to 25 in `/spiffs/settings.cx`, the only line that needed editing. Running `cx main.cx settings.cx util.cx` now prints `limit 25` with exit code 0.
-
-CHANGED: /spiffs/settings.cx
-TESTS: ran
-RESULT: pass

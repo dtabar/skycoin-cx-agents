@@ -1,7 +1,0 @@
-
-
-Fixed. The typo in `/spiffs/greet.cx` — "Helo, world" → "Hello, world" — is corrected, and the program now runs and prints:
-
-```
-Hello, world
-```

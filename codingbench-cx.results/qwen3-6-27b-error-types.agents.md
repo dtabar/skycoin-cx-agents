@@ -7,7 +7,6 @@ Model: qwen/qwen3.6-27b. Every agent ran each of the 53 tasks 1 times, one-shot,
 | Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions | write-script | report | multi-file |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 47 of 53 | 15 of 16 | 20 of 22 | 12 of 15 | 8 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 1 of 6 | 5 of 5 | 3 of 3 |
-| mimiclaw | 44 of 53 | 14 of 16 | 19 of 22 | 11 of 15 | 5 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 5 of 5 | 2 of 3 |
 | pi | 47 of 53 | 15 of 16 | 19 of 22 | 13 of 15 | 7 of 9 | 10 of 10 | 8 of 8 | 6 of 6 | 6 of 6 | 2 of 6 | 5 of 5 | 3 of 3 |
 
 ## Per run
@@ -17,7 +16,6 @@ Means over every run, medians and 90th percentiles in brackets. Input tokens are
 | Agent | Runs | Runs solved | Model rounds, mean (median) | Tool calls, mean | Input tokens, mean | Cache read, mean | Cache write, mean | Output tokens, mean | Wall time s, median (p90) | Cost, all runs |
 |---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 53 | 47 | 5.36 (4) | 5.38 | 21454 | 0 | 0 | 1643 | 10.7 (36.8) | $0.6425 |
-| mimiclaw | 53 | 44 | 5.17 (4) | 5.09 | 18435 | 0 | 0 | 1559 | 10.5 (31.1) | $0.5771 |
 | pi | 53 | 47 | 7.75 (4) | 7.53 | 30903 | 0 | 0 | 2351 | 11.5 (44.1) | $0.9228 |
 
 ## Charts

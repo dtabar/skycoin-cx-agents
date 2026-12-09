@@ -1,1 +1,0 @@
-telegram	3003	Read a file that is not UTF-8 [[tool read_file {"path":"/spiffs/bad.md"}]]

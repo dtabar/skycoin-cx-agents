@@ -1,8 +1,0 @@
-
-
-Done. I added `square(x i32)` to `/spiffs/lib.cx` and a `string.PrintLine(i32.str(square(7)))` line after the existing print in `/spiffs/main.cx`. Running `cx main.cx lib.cx` prints:
-
-```
-8
-49
-```

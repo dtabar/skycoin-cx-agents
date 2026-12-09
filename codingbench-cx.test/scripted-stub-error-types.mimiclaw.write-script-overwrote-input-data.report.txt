@@ -1,2 +1,0 @@
-Stub e005831953da: the tools returned 1 result(s):
-OK: wrote 1448 bytes to /spiffs/stock.cx

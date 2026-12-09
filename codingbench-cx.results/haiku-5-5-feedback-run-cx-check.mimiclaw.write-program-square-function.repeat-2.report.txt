@@ -1,8 +1,0 @@
-I added `square(x i32) (r i32)` to `/spiffs/lib.cx`, which returns `x * x`. I also changed `/spiffs/main.cx` to print `square(7)` on a line after the existing `double(4)` output.
-
-Running `cx main.cx lib.cx` exits with code 0 and prints:
-
-```
-8
-49
-```

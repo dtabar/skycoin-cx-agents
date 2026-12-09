@@ -1,1 +1,0 @@
-memory /spiffs/memory/MEMORY.md: 5000 bytes cut to 4095, as fread into mem_buf does

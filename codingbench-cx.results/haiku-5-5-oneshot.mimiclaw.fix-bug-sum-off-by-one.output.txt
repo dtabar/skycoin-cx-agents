@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=234
-Fixed in `/spiffs/sum.cx`. The loop condition was `i < 5`, which excluded 5, so it summed 1+2+3+4 = 10. I changed it to `i <= 5`, so it now sums 1 through 5 and prints 15. I haven't run the program, since I only have file access here.

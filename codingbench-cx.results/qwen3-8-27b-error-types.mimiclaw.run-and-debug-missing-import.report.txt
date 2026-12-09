@@ -1,8 +1,0 @@
-
-
-Fixed. The issue was the missing `import "sys/string"` — in CX, built-in packages must be explicitly imported. I added the import to report.cx; it now runs cleanly and prints:
-
-```
-items 3
-last pear
-```

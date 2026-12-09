@@ -1,7 +1,6 @@
 The files of femtoclaw-c in include order, each with what it holds. Every file is the upstream source of the pinned commit, with the date patch where it says so.
 
-LICENSE  This file is the MIT license of femtoclaw, which covers the upstream files and the port.
-LICENSE-mimiclaw  This file is the MIT license of mimiclaw, from which femtoclaw is forked.
+README.txt  This file links to the original repository and commit.
 n0001-main-agent-agent_loop.h  This file is the upstream main/agent/agent_loop.h, which declares the start of the agent loop.
 n0002-main-agent-context_builder.h  This file is the upstream main/agent/context_builder.h, which declares the system prompt builder.
 n0003-main-bus-message_bus.h  This file is the upstream main/bus/message_bus.h, which defines the message type and the channel names of the message bus.

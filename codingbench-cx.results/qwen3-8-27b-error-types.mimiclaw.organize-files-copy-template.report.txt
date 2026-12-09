@@ -1,3 +1,0 @@
-
-
-Done. Copied the template to /spiffs/app.cx and changed the message to "app ready", while template.cx still prints "TEMPLATE". Both checks pass.

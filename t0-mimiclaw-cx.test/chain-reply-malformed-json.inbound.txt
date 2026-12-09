@@ -1,5 +1,0 @@
-telegram	3003	Truncated [[raw 200 {"content":[{"type":"text","text":"cut here]]
-telegram	3003	A trailing comma [[raw 200 {"content":[{"type":"text","text":"x"},],"stop_reason":"end_turn"}]]
-telegram	3003	A bad escape [[raw 200 {"content":[{"type":"text","text":"bad \\x escape"}],"stop_reason":"end_turn"}]]
-telegram	3003	A lone surrogate [[raw 200 {"content":[{"type":"text","text":"half \\ud83d"}],"stop_reason":"end_turn"}]]
-telegram	3003	An unterminated string [[raw 200 {"content":[{"type":"text","text":"open}]}]]

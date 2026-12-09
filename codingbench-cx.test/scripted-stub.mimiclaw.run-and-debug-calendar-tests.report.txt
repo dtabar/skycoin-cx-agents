@@ -1,4 +1,0 @@
-Stub ac7706df1f18: the tools returned 2 result(s):
-OK: edited /spiffs/calendar.cx (replaced 32 bytes with 53 bytes)
----
-OK: edited /spiffs/calendar.cx (replaced 25 bytes with 25 bytes)

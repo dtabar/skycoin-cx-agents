@@ -1,6 +1,0 @@
-I found the broken file and fixed it, but I can't run the compiler, so I haven't confirmed that `cx src/a.cx src/b.cx src/c.cx` prints 6.
-
-- **`/spiffs/src/c.cx`** had `r = 3 +` with a dangling `+` and no right-hand operand. I changed it to `r = 3`.
-- **`/spiffs/src/a.cx`** and **`/spiffs/src/b.cx`** look syntactically correct. `one()` returns 1 and `two()` returns 2, so `a.cx` computes `one() + two() + three()` = 1 + 2 + 3 = 6.
-
-Running the command on the device is the remaining check.

@@ -1,3 +1,0 @@
-I created `/spiffs/count.cx`. It reads `data.txt` from the current folder and prints the number of newline characters, which equals the line count since every line ends with a newline. If the file can't be read, it prints `0`.
-
-Both checks pass: the output check and the unchanged `data.txt` check.

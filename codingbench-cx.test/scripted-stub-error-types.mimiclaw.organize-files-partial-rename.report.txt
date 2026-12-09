@@ -1,6 +1,0 @@
-Stub 152f0386c1e5: the tools returned 3 result(s):
-OK: wrote 184 bytes to /spiffs/lib/money.cx
----
-OK: wrote 148 bytes to /spiffs/main.cx
----
-OK: wrote 395 bytes to /spiffs/tests.cx

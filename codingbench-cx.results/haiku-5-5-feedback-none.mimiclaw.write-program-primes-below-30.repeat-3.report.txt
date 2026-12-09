@@ -1,7 +1,0 @@
-I wrote the program to `/spiffs/primes.cx` and read it back to confirm the contents. I can't compile or run CX on this device, so I haven't seen its output yet. Running `cx primes.cx` should print:
-
-```
-2 3 5 7 11 13 17 19 23 29
-```
-
-The program checks each number from 2 to 29 for primes by trial division up to its square root. It collects the primes into one string with single spaces and prints that line once with `string.PrintLine`.

@@ -1,7 +1,0 @@
-package main
-
-// The session history settings of mimi_config.h, the fgets line of
-// session_mgr.c and the history_json buffer, MIMI_LLM_STREAM_BUF_SIZE.
-var MimiAgentHistoryEntryMaximumCount i32 = 20
-var MimiSessionLineBufferBytes i32 = 2048
-var MimiHistoryBufferBytes i32 = 32768

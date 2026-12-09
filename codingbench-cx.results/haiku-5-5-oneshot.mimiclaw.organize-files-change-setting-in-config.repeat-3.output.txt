@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=271
-I changed `Limit` from 3 to 5 in `/spiffs/config.cx`, so `count.cx` should now print 1 through 5. I couldn't run it, though. I don't have a tool that executes programs or the `cx` command, so I can't do the `cx count.cx config.cx` run. You'll need to run it on your side.

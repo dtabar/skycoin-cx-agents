@@ -1,1 +1,0 @@
-The bug was an off-by-one in the loop condition. `for i := 1; i < 5; i++` stopped at 4, so the sum was 1+2+3+4 = 10. I changed it to `i <= 5` in `/spiffs/sum.cx`, so it now adds 1 through 5 and prints 15. The check passes.

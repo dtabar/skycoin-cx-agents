@@ -8,7 +8,6 @@ tests that compare the port with the reference.
 | Agent | C and header lines | C lines the harness compiles | Port files (CX lines) | Tests passing | License |
 |---|---|---|---|---|---|
 | [manjunathshiva/femtoclaw](../t0-femtoclaw-cx.tools/README.md) | 8765 | 2629 | 104 (3052) | 66 of 66 | MIT |
-| [memovai/mimiclaw](../t0-mimiclaw-cx.tools/README.md) | 9466 | 2393 | 105 (3087) | 54 of 54 | MIT |
 | [tnm/zclaw](../t0-zclaw-cx.tools/README.md) | 10531 | 4240 | 116 (3172) | 173 of 173 | MIT |
 
 The first column counts the `.c` and `.h` files under upstream `main/`. The
@@ -26,7 +25,7 @@ femtoclaw-c/            upstream files with the date patch, folders in the name:
 t0-femtoclaw-cx/        the CX port, N00101-agent-gid-bit-values.cx to N02501-agent-main.cx, by system
 t0-femtoclaw-cx.test/   the tests as flat files, and tests.table
 t0-femtoclaw-cx.tools/  host harness, ESP-IDF shims, build-reference.sh, README
-mimiclaw-c/ ...         the same for mimiclaw and for zclaw
+zclaw-c/ ...            the same for zclaw
 codingbench-cx/         the coding benchmark tasks
 codingbench-cx.test/    the scripted stub runs of the benchmark, which the tests replay
 codingbench-cx.results/ the live model runs, kept out of the Go module download by its own go.mod
@@ -100,7 +99,7 @@ the five largest model replies of the femtoclaw and zclaw tapes 100 times
 and reading their fields, the median of 7 runs on the old loop took 4.9 ms
 a reply for femtoclaw (6.2 before) and 5.2 ms for zclaw (6.3), and the
 median of 5 runs on cx.wasm 24.0 ms (28.9) and 25.7 ms (33.6), the start
-of cx taken off. mimiclaw has the femtoclaw reply code.
+of cx taken off.
 
 Nothing is passed over in silence. Where C ignores a problem, the port
 answers with the same bytes and adds a line to `port-report.txt` in its
@@ -124,7 +123,7 @@ cJSON or C goes past RFC 8259:
 | a member name twice, or twice ignoring case | names should be unique (4) | find the first, ignoring case |
 | bytes that are not UTF-8 in a string the agent writes | not allowed (8.1) | copy them into the request |
 
-The last row is output: femtoclaw and mimiclaw copy a file that is not
+The last row is output: femtoclaw copies a file that is not
 UTF-8 into the next request, and zclaw cuts a reply text to its 1023 byte
 buffer inside a character. The port writes the same bytes and reports it.
 `TestFunctionalTapeJSONIsStrict` checks every model request, reply and session line
@@ -133,8 +132,8 @@ cJSON. It lets a reply fail only where a `[[raw ...]]` directive sent it,
 and a request hold bytes that are not UTF-8 only where the port reported
 that C copied them.
 
-C crashes on a content block whose `type` is not a string (femtoclaw and
-mimiclaw call `strcmp` on its NULL valuestring), so no test sends one.
+C crashes on a content block whose `type` is not a string (femtoclaw
+calls `strcmp` on its NULL valuestring), so no test sends one.
 
 `json-bench.sh` measures the JSON layer and the hot path string sites of
 zclaw on one recorded test, in old loop steps (cx built with
@@ -149,7 +148,7 @@ CX=cx CX_OPCOUNT=cx-opcount sh microagents-cx.tools/json-bench.sh zclaw pair-cre
 ```
 
 The results and the JSON and string audit of each agent are in
-`t0-femtoclaw-cx.tools/femtoclaw-report.txt`, `t0-mimiclaw-cx.tools/mimiclaw-report.txt`
+`t0-femtoclaw-cx.tools/femtoclaw-report.txt`
 and `t0-zclaw-cx.tools/zclaw-report.txt`.
 
 ## Memoizing backend (R15)
@@ -169,7 +168,7 @@ for `read_file` when it names a `/spiffs/` path. A test can also steer it:
 `[[raw N BODY]]` makes it answer with status N and BODY as it is, up to the
 last `]]`, so a test can send a reply that is not valid JSON or that holds
 escapes and numbers the stub would never print. `[[head ok DATE]]` and
-`[[head error]]` choose what the HEAD request of the mimiclaw clock gets:
+`[[head error]]` choose what a HEAD request for the clock gets:
 the stub writes the answer to `head-reply.txt` in the run folder, and
 `backendstore head` prints that file instead of sending the request when
 it exists. `[[then]]` splits the
@@ -181,7 +180,7 @@ later call can depend on an earlier one.
 `backendstore post` is the HTTP client that the CX ports and the C
 harnesses use, since the CX tcp package cannot read or write a connection,
 and `backendstore head` prints the Date header of a HEAD request for the
-mimiclaw clock. `backendstore listdir` lists the files below a folder as
+clock. `backendstore listdir` lists the files below a folder as
 the flat SPIFFS namespace, for the `dir-list` host call and the harness, and
 `backendstore import` fills a store from the model records of a tape.
 
@@ -338,7 +337,6 @@ model requests in every test:
 | Agent | Tests | Old loop | cx.wasm under Node | vm |
 |---|---|---|---|---|
 | femtoclaw | 66 | 66 | 66 | does not lower |
-| mimiclaw | 54 | 54 | 54 | does not lower |
 | zclaw | 173 | 173 | 173 | does not lower |
 
 go-test, the three generated-tests checks, the three providers tests, the
@@ -352,7 +350,7 @@ and the rest passed.
 | file-layout | R13: every file of an agent folder, n0001-name.cx numbered in byte order, holds one function, one type with its methods, or one constant group, uses only names from files that sort before it, and has its line in FILES.txt |
 | replay-determinism | two replays of the port from the tape print byte identical output, equal to the recorded output |
 | before-after | the reference core, fed the inbound messages and clock reads of the tape (and for zclaw the uptimes), prints the same bytes as the port, and every one of its model requests is found in the store the port recorded |
-| replay-detects-divergence | a tape with one byte changed (SOUL.md for femtoclaw and mimiclaw, an inbound message for zclaw) stops the replay at the first model request it changes |
+| replay-detects-divergence | a tape with one byte changed (SOUL.md for femtoclaw, an inbound message for zclaw) stops the replay at the first model request it changes |
 | store-detects-divergence | the reference with one byte of its input changed (USER.md, or an inbound message for zclaw) gets replay misses from the store |
 | tool-*, pair-*, chain-* | generated from `tests.table`: before-after and replay-determinism in one, see below |
 | go-test | the unit tests of backendstore and codingbench, and testgen and codingbench build |
@@ -365,18 +363,12 @@ kind and the providers tests left out:
 ```
 PASS go-test: unit tests of backendstore, and testgen and codingbench build
 PASS femtoclaw/generated-tests: femtoclaw: 61 generated tests match tests.table
-PASS mimiclaw/generated-tests: mimiclaw: 49 generated tests match tests.table
 PASS zclaw/generated-tests: zclaw: 168 generated tests match tests.table
 PASS femtoclaw/before-after: before and after: 1357 identical bytes, every request of the reference found in the store
 PASS femtoclaw/file-layout: 124 files in 25 systems, one declaration each, every name declared before use, all in FILES.txt
 PASS femtoclaw/replay-detects-divergence: the replay stopped at the diverging request: FATAL net-request body of 8732 bytes differs from the 8732 recorded bytes
 PASS femtoclaw/replay-determinism: two replays: 1006 identical bytes, equal to expected-output.txt
 PASS femtoclaw/store-detects-divergence: the store refused 7 diverging requests and the reference printed only errors
-PASS mimiclaw/before-after: before and after: 1704 identical bytes, every request of the reference found in the store
-PASS mimiclaw/file-layout: 128 files in 26 systems, one declaration each, every name declared before use, all in FILES.txt
-PASS mimiclaw/replay-detects-divergence: the replay stopped at the diverging request: FATAL net-request body of 7273 bytes differs from the 7273 recorded bytes
-PASS mimiclaw/replay-determinism: two replays: 782 identical bytes, equal to expected-output.txt
-PASS mimiclaw/store-detects-divergence: the store refused 9 diverging requests and the reference printed only errors
 PASS zclaw/before-after: before and after: 7323 identical bytes, every request of the reference found in the store
 PASS zclaw/file-layout: 134 files in 27 systems, one declaration each, every name declared before use, all in FILES.txt
 PASS zclaw/replay-detects-divergence: the replay stopped at the diverging request: FATAL net-request body of 6416 bytes differs from the 6416 recorded bytes
@@ -385,15 +377,11 @@ PASS zclaw/store-detects-divergence: the store refused 4 diverging requests and 
 PASS femtoclaw/tool-*: 6 of 6 generated tests, before and after plus two identical replays
 PASS femtoclaw/pair-*: 36 of 36 generated tests, before and after plus two identical replays
 PASS femtoclaw/chain-*: 19 of 19 generated tests, before and after plus two identical replays
-PASS mimiclaw/tool-*: 5 of 5 generated tests, before and after plus two identical replays
-PASS mimiclaw/pair-*: 25 of 25 generated tests, before and after plus two identical replays
-PASS mimiclaw/chain-*: 19 of 19 generated tests, before and after plus two identical replays
 PASS zclaw/tool-*: 12 of 12 generated tests, before and after plus two identical replays
 PASS zclaw/pair-*: 144 of 144 generated tests, before and after plus two identical replays
 PASS zclaw/chain-*: 12 of 12 generated tests, before and after plus two identical replays
 PASS codingbench/scripted-stub/*: 93 of 93 agent and task tests, the recordings replay as recorded
 codingbench/scripted-stub summary femtoclaw: solved 31 of 31 tasks; easy 12 of 12, medium 12 of 12, hard 7 of 7; write-program 5 of 5, fix-bug 6 of 6, run-and-debug 4 of 4, organize-files 5 of 5, follow-instructions 5 of 5, write-script 3 of 3, report 3 of 3
-codingbench/scripted-stub summary mimiclaw: solved 31 of 31 tasks; easy 12 of 12, medium 12 of 12, hard 7 of 7; write-program 5 of 5, fix-bug 6 of 6, run-and-debug 4 of 4, organize-files 5 of 5, follow-instructions 5 of 5, write-script 3 of 3, report 3 of 3
 codingbench/scripted-stub summary pi: solved 31 of 31 tasks; easy 12 of 12, medium 12 of 12, hard 7 of 7; write-program 5 of 5, fix-bug 6 of 6, run-and-debug 4 of 4, organize-files 5 of 5, follow-instructions 5 of 5, write-script 3 of 3, report 3 of 3
 all tests passed
 ```
@@ -436,7 +424,7 @@ the stub:
   `[[raw N BODY]]`, and the errors of the HEAD request and of the listing.
   A chain can have inbound fields and fixture files of its own
   (`chaininbound`, `chainfile`, `chainnofile`) and many messages
-  (`chainrepeat`), see the comment at the top of `testgen.go`.
+  (`chainrepeat`), see the comment at the top of `testgen-table-tests.go`.
 
 A generated test is a before and after and a replay determinism test in
 one: two replays of the port print identical bytes equal to
@@ -624,7 +612,7 @@ TASK is the only inbound message (channel telegram, chat 1, as the
 benchmark always sent it), the mode defaults to `live`, standard output
 is only the final reply, and the exit status is 0, or 1 when the agent
 ended its turn with its error reply ("Sorry, I encountered an error." in
-femtoclaw and mimiclaw, a reply starting with "Error: " in zclaw).
+femtoclaw, a reply starting with "Error: " in zclaw).
 `++transcript-file=FILE` writes every outbound message in the form the agent
 prints without `++task`. Record and replay work as before, and a replay with
 `++task` stops with exit 3 when the tape's message is another one.
@@ -648,7 +636,7 @@ tested with pi 1.5.2 on Node 26:
 
 ```
 npm install --ignore-scripts --prefix PI_DIR @earendil-works/pi-coding-agent@1.5.2
-build/microagents/codingbench -mode record -scripted -run NAME -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -scripted -run NAME -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 ```
 
 pi runs inside bubblewrap (`-bwrap`, default `bwrap`) with a new root:
@@ -707,7 +695,7 @@ the prompt cache once and read from it after. A system string becomes one
 text block, and the last block of a block array gets the mark. Only the
 copy sent upstream changes, so the tape, the store and replay keep the
 port's request byte for byte. The prefix is about 3500 tokens for
-femtoclaw and 2900 for mimiclaw, above the 512 token minimum of the
+femtoclaw, above the 512 token minimum of the
 current models. `-max-cost-usd D` (default 5) prices the usage of every
 reply and stops the run cleanly after the run of an agent on a task that
 takes the total past D. A run that is cut off is shorter than asked, and
@@ -765,9 +753,7 @@ no run took more than 6 rounds.
 | Model | Agent | Solved | easy | medium | hard | Cost | Median round |
 |---|---|---|---|---|---|---|---|
 | claude-haiku-5-5 | femtoclaw | 19 of 25 | 8 of 10 | 8 of 10 | 3 of 5 | $0.0538 | 1.60 s |
-| claude-haiku-5-5 | mimiclaw | 19 of 25 | 8 of 10 | 8 of 10 | 3 of 5 | $0.0536 | 1.74 s |
 | claude-sonnet-5-5 | femtoclaw | 20 of 25 | 8 of 10 | 8 of 10 | 4 of 5 | $0.9616 | 2.14 s |
-| claude-sonnet-5-5 | mimiclaw | 22 of 25 | 9 of 10 | 9 of 10 | 4 of 5 | $0.9268 | 2.10 s |
 
 Every unsolved task asks for a new CX program. Most answers are Go,
 with no `package main` or with `import "fmt"`, and the agents have no tool
@@ -797,7 +783,7 @@ The tasks solved charts draw every bar at the length of its M tasks, on
 one scale for the chart, with one cell per task: the N solved in the
 agent's dark shade and the rest in a light shade of the same hue,
 labelled N of M and the percentage. Each agent keeps one hue on every
-chart, blue for femtoclaw, orange for mimiclaw and aqua for pi. The runs
+chart, blue for femtoclaw, purple for cx-agent and aqua for pi. The runs
 per task charts have a row per task, grouped by category with its tier,
 and a square per run, filled when it solved the task and outlined when it
 failed, with a mark for a task solved under the passes rule. They are
@@ -808,18 +794,17 @@ split by category into parts of at most 16 rows.
 D183 makes the benchmark a test of the harness: the same model, driven
 one-shot through each agent. The run `haiku-5-5-oneshot` was recorded on
 2026-11-30 with claude-haiku-5-5 (no OpenRouter key was set up, so the
-Anthropic key was used), all 31 tasks, femtoclaw, mimiclaw and pi 1.5.2,
+Anthropic key was used), all 31 tasks, femtoclaw and pi 1.5.2,
 `-repeats 3 -passes 2 -max-cost-usd 2`, in 38 minutes for $0.2582:
 
 ```
-build/microagents/codingbench -mode record -run haiku-5-5-oneshot -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 2 -repeats 3 -passes 2 -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -run haiku-5-5-oneshot -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 2 -repeats 3 -passes 2 -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 build/microagents/codingbench -mode agents -run haiku-5-5-oneshot
 ```
 
 | Agent | Solved | easy | medium | hard | write-script | report | Runs solved | Rounds per run | Tokens per run | Median wall time | Cost |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 0 of 3 | 3 of 3 | 66 of 93 | 3.39 | 14489 | 6.9 s | $0.0763 |
-| mimiclaw | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 0 of 3 | 3 of 3 | 66 of 93 | 3.41 | 12709 | 7.0 s | $0.0725 |
 | pi | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 0 of 3 | 3 of 3 | 66 of 93 | 4.53 | 22604 | 6.1 s | $0.1093 |
 
 The three harnesses solve the same 22 tasks, and fail the same 9 in every
@@ -854,7 +839,6 @@ Its full table is [scripted-stub.results.md](../codingbench-cx.test/scripted-stu
 | Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions | write-script | report |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
-| mimiclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
 | pi | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
 
 Its replay, which `run-tests.sh` runs, finds every file the port wrote
@@ -887,8 +871,8 @@ as before.
 
 Both run through one command, `backendstore tool -name NAME -input FILE
 -cx CX -spiffs DIR -checks DIR -task TASK`, which prints the output. A
-CX port calls it from `liveToolRun` (`agentHostCallLiveCodeToolRun` in femtoclaw and mimiclaw) with `++code-tool-command` and keeps
-each output on its tape as a `tool-run` record (`toolRun`, the tool call run system in femtoclaw and mimiclaw). A replay
+CX port calls it from `liveToolRun` (`agentHostCallLiveCodeToolRun` in femtoclaw) with `++code-tool-command` and keeps
+each output on its tape as a `tool-run` record (`toolRun`, the tool call run system in femtoclaw). A replay
 takes the output from the tape and runs no cx. The C reference registers
 the same tools when `CODE_TOOLS` names them and takes their output from
 the same records, so port and reference send byte identical requests.
@@ -900,7 +884,7 @@ names, descriptions, schemas and outputs are the same for all three
 agents, which `TestFunctionalCodeToolDefinitionsInPorts` checks.
 
 On the phone the app cannot start the backend, so `AGENT-cx.app`
-replaces `liveToolRun` (`agentHostCallLiveCodeToolRun` in femtoclaw and mimiclaw): run_cx compiles the files with the compiler
+replaces `liveToolRun` (`agentHostCallLiveCodeToolRun` in femtoclaw): run_cx compiles the files with the compiler
 library and runs the image on the vm. It returns compile errors and the
 exit code, but not what the program printed, since skycoin-cx cannot
 capture the output of an image run. That output goes to the terminal.
@@ -917,13 +901,13 @@ the files of the first output check and check, before a closing report,
 which then says `TESTS: ran`. The run `scripted-stub-code-tools` is that
 harness check for all 31 tasks and three agents.
 
-`codingbench_harness_test.go` tests the harness itself, so a harness bug
+`codingbench-harness_test.go` tests the harness itself, so a harness bug
 cannot pass for a model failure. It runs every check kind on a tree that
 meets it and on a plausible wrong one, checks that no script fixture or
 its expected output reaches the check tool, runs programs that write
 files, read outside their folder, or call the net and osproc libraries
 through run_cx, check and the judge, and compares the code tool
-definitions and outputs of femtoclaw, mimiclaw and pi on the
+definitions and outputs of femtoclaw and pi on the
 `scripted-stub-code-tools` tapes. It rebuilds and judges every first run
 of `haiku-5-5-feedback-run-cx-check` twice against the recorded verdicts,
 and checks that a changed tape or request is caught. The tests that run
@@ -946,29 +930,29 @@ one `-tasks-AGENT-N` grid per agent with a column per condition, and
 ### Feedback conditions
 
 Three runs on 2026-11-30 measure what feedback does, with
-claude-haiku-5-5, all 31 tasks, femtoclaw, mimiclaw and pi 1.5.2,
+claude-haiku-5-5, all 31 tasks, femtoclaw and pi 1.5.2,
 `-repeats 3 -passes 2`, cx at skycoin-cx main 887a0be and the CX reference
 in every message. They differ only in `-code-tools`:
 
 ```
-build/microagents/codingbench -mode record -run haiku-5-5-feedback-none -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 0.5 -repeats 3 -passes 2 -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -run haiku-5-5-feedback-none -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 0.5 -repeats 3 -passes 2 -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 build/microagents/codingbench -mode record -run haiku-5-5-feedback-run-cx -code-tools run_cx -max-cost-usd 1 ...
 build/microagents/codingbench -mode record -run haiku-5-5-feedback-run-cx-check -code-tools run_cx,check -max-cost-usd 1.2 ...
 build/microagents/codingbench -mode conditions -run haiku-5-5-feedback -compare haiku-5-5-oneshot,haiku-5-5-feedback-none,haiku-5-5-feedback-run-cx,haiku-5-5-feedback-run-cx-check -labels 'old prompt|no feedback|run_cx|run_cx, check'
 ```
 
-| Condition | Agent and task pairs solved | femtoclaw | mimiclaw | pi | Runs solved | Rounds per run | Tokens per run | Median wall time | Cost |
-|---|---|---|---|---|---|---|---|---|---|
-| old prompt, haiku-5-5-oneshot | 66 of 93 | 22 of 31 | 22 of 31 | 22 of 31 | 198 of 279 | 3.77 | 16601 | 6.8 s | $0.2582 |
-| no feedback | 91 of 93 | 31 of 31 | 30 of 31 | 30 of 31 | 272 of 279 | 2.96 | 12791 | 6.1 s | $0.2365 |
-| run_cx | 91 of 93 | 30 of 31 | 30 of 31 | 31 of 31 | 273 of 279 | 3.67 | 17076 | 6.4 s | $0.2765 |
-| run_cx and check | 93 of 93 | 31 of 31 | 31 of 31 | 31 of 31 | 275 of 279 | 3.80 | 17824 | 6.6 s | $0.2669 |
+| Condition | Agent and task pairs solved | femtoclaw | pi | Runs solved | Rounds per run | Tokens per run | Median wall time | Cost |
+|---|---|---|---|---|---|---|---|---|
+| old prompt, haiku-5-5-oneshot | 66 of 93 | 22 of 31 | 22 of 31 | 198 of 279 | 3.77 | 16601 | 6.8 s | $0.2582 |
+| no feedback | 91 of 93 | 31 of 31 | 30 of 31 | 272 of 279 | 2.96 | 12791 | 6.1 s | $0.2365 |
+| run_cx | 91 of 93 | 30 of 31 | 31 of 31 | 273 of 279 | 3.67 | 17076 | 6.4 s | $0.2765 |
+| run_cx and check | 93 of 93 | 31 of 31 | 31 of 31 | 275 of 279 | 3.80 | 17824 | 6.6 s | $0.2669 |
 
 The CX reference did most of the work: with it and no tools, 25 more
 agent and task pairs pass and the runs take fewer rounds. What fails
 then is write-script-sum-by-name, where the program adds an i32 to an
 i64 and does not compile. run_cx fixes that compile error for pi, but
-femtoclaw and mimiclaw now wrote their own test scores.csv over the
+femtoclaw and mimiclaw (a port since removed) now wrote their own test scores.csv over the
 task's file to try the program, which the `unchanged` check fails, and
 one of mimiclaw's three filter-errors runs failed. With check as well, the
 agents see that failure and the expected output, and all 93 pairs pass.
@@ -992,7 +976,7 @@ the C reference (`c-reference`), the CX port on the old loop
 (`cx-old-loop`) and the CX port on cx.wasm (`cx-wasm`).
 
 Each harness measures its own rounds. The CX ports take `++round-timings-file=FILE`
-and read `time.UnixNano` in `llmChatTools` (the HTTP call system in femtoclaw and mimiclaw) and the host call. The C
+and read `time.UnixNano` in `llmChatTools` (the HTTP call system in femtoclaw) and the host call. The C
 harnesses take a fourth argument, `METRICS_FILE`, and read clock_gettime
 around `llm_chat_tools` of the core, which the harness renames and wraps,
 and around `esp_http_client_perform`. A file holds one line per round and
@@ -1005,14 +989,14 @@ total	TOTAL_NS	TAIL_NS
 
 | Measure | CX ports | C references |
 |---|---|---|
-| encode | `llmRequestBody` (the request build and HTTP call systems in femtoclaw and mimiclaw), the request body built and printed | from the start of `llm_chat_tools` to the HTTP call: the cJSON tree built and printed |
-| network | `netPost` (the HTTP call system in femtoclaw and mimiclaw): in a recording `backendstore post`, in a replay the reply taken from the tape | `esp_http_client_perform`, `backendstore post` to the replay store |
-| decode | `llmParseReply` (the reply parse system in femtoclaw and mimiclaw) | from the end of the HTTP call to the end of `llm_chat_tools`: cJSON_Parse and the reply fields |
+| encode | `llmRequestBody` (the request build and HTTP call systems in femtoclaw), the request body built and printed | from the start of `llm_chat_tools` to the HTTP call: the cJSON tree built and printed |
+| network | `netPost` (the HTTP call system in femtoclaw): in a recording `backendstore post`, in a replay the reply taken from the tape | `esp_http_client_perform`, `backendstore post` to the replay store |
+| decode | `llmParseReply` (the reply parse system in femtoclaw) | from the end of the HTTP call to the end of `llm_chat_tools`: cJSON_Parse and the reply fields |
 | other | the total less encode, network and decode: tools, files and agent logic | the same |
 
 The two do not encode the same way. The C core copies the message tree
 with `cJSON_Duplicate`, parses the tools JSON and prints the whole tree.
-femtoclaw and mimiclaw encode their typed conversation once per call. In a replay the CX ports send
+femtoclaw encodes its typed conversation once per call. In a replay the CX ports send
 nothing, so their network time is the tape lookup and the TSV says
 `tape` in `network_source`. The C references and the recording send a
 real HTTP request to a server on the same host, `http`. The total starts
@@ -1053,7 +1037,7 @@ agent and harness) and writes the charts to `NAME.chart.html`. The chart
 page has a section per view: pass rate, harness against harness for each
 agent (rounds and stacked encode, decode, network and other time, network
 and non-network tasks apart), tokens per task, one grid per agent of
-every metric per task, and femtoclaw against mimiclaw on each metric.
+every metric per task, and, with two agents or more, the agents side by side on each metric.
 Opening it with `#ID` shows one section, and the report prints the size
 of each, so each renders to its own PNG:
 
@@ -1140,9 +1124,8 @@ provider and model. Recording listens on 127.0.0.1:18080, since femtoclaw
 puts that URL in its tape records, so only one recording can run on a
 host at a time; the providers tests record too. When the port is taken,
 the runner says so (`port 127.0.0.1:18080 is in use (another test run?)`)
-instead of a server that exits at once. The mimiclaw recording also needs
-network access for the HEAD request of `get_current_time`, unless the
-message gives a `[[head ...]]` directive. The tests only
+instead of a server that exits at once.
+The tests only
 replay, so they need neither the stub nor a network.
 
 ## CX issues met
@@ -1179,21 +1162,21 @@ Still open:
 ### Error type tasks on two models
 
 Two runs on 2026-12-01 measure the 53 tasks with the code tools run_cx
-and check, femtoclaw, mimiclaw and pi 1.5.2, `-repeats 2`, a task solved
+and check, femtoclaw and pi 1.5.2, `-repeats 2`, a task solved
 when both runs solve it, cx at skycoin-cx main 23768ed0:
 
 ```
-build/microagents/codingbench -mode record -run haiku-5-5-error-types -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 1 -repeats 2 -code-tools run_cx,check -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -run haiku-5-5-error-types -upstream https://api.anthropic.com/v1/messages -model claude-haiku-5-5 -api-key-file KEY_FILE -max-cost-usd 1 -repeats 2 -code-tools run_cx,check -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 build/microagents/codingbench -mode record -run sonnet-5-5-error-types -model claude-sonnet-5-5 -max-cost-usd 3.4 -tasks ELEVEN_TASKS ...
 build/microagents/codingbench -mode agents -run haiku-5-5-error-types
 build/microagents/codingbench -mode conditions -vary model -run models-5-5-error-types -compare haiku-5-5-error-types,sonnet-5-5-error-types -labels 'claude-haiku-5-5|claude-sonnet-5-5'
 ```
 
-| Run | Tasks | Agent and task pairs solved | femtoclaw | mimiclaw | pi | Runs solved | Cost |
-|---|---|---|---|---|---|---|---|
-| haiku-5-5-error-types | all 53 | 148 of 159 | 49 of 53 | 49 of 53 | 50 of 53 | 303 of 318 | $0.4160 |
-| haiku-5-5-error-types | the 11 Sonnet ran | 24 of 33 | 8 of 11 | 7 of 11 | 9 of 11 | 53 of 66 | $0.1478 |
-| sonnet-5-5-error-types | 11 new tasks | 30 of 33 | 11 of 11 | 8 of 11 | 11 of 11 | 62 of 66 | $2.1429 |
+| Run | Tasks | Agent and task pairs solved | femtoclaw | pi | Runs solved | Cost |
+|---|---|---|---|---|---|---|
+| haiku-5-5-error-types | all 53 | 148 of 159 | 49 of 53 | 50 of 53 | 303 of 318 | $0.4160 |
+| haiku-5-5-error-types | the 11 Sonnet ran | 24 of 33 | 8 of 11 | 9 of 11 | 53 of 66 | $0.1478 |
+| sonnet-5-5-error-types | 11 new tasks | 30 of 33 | 11 of 11 | 11 of 11 | 62 of 66 | $2.1429 |
 
 Sonnet ran only the 8 hard new tasks and the 3 new medium tasks Haiku
 failed, since all 53 tasks would have passed the $4 limit of the job. The
@@ -1218,20 +1201,20 @@ ran each task twice. qwen3.6 costs about five times as much per input
 token, so it ran each task once to stay inside a $4 limit for both:
 
 ```
-build/microagents/codingbench -mode record -run qwen3-8-27b-error-types -provider openrouter -upstream https://openrouter.ai/api/v1/chat/completions -model qwen/qwen3.8-27b -api-key-env OPENROUTER_API_KEY -api-key-file KEY_FILE -max-cost-usd 1.7 -repeats 2 -code-tools run_cx,check -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -run qwen3-8-27b-error-types -provider openrouter -upstream https://openrouter.ai/api/v1/chat/completions -model qwen/qwen3.8-27b -api-key-env OPENROUTER_API_KEY -api-key-file KEY_FILE -max-cost-usd 1.7 -repeats 2 -code-tools run_cx,check -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 build/microagents/codingbench -mode record -run qwen3-6-27b-error-types -model qwen/qwen3.6-27b -max-cost-usd 2.2 -repeats 1 ...
 build/microagents/codingbench -mode conditions -vary model -run models-qwen-error-types -compare haiku-5-5-error-types,qwen3-8-27b-error-types,qwen3-6-27b-error-types -labels 'claude-haiku-5-5|qwen3.8-27b|qwen3.6-27b'
 build/microagents/codingbench -mode conditions -vary model -run models-qwen-sonnet-error-types -compare haiku-5-5-error-types,sonnet-5-5-error-types,qwen3-8-27b-error-types,qwen3-6-27b-error-types -labels 'claude-haiku-5-5|claude-sonnet-5-5|qwen3.8-27b|qwen3.6-27b'
 ```
 
-| Run | Tasks | Agent and task pairs solved | femtoclaw | mimiclaw | pi | Runs solved | Cost |
-|---|---|---|---|---|---|---|---|
-| haiku-5-5-error-types | all 53 | 148 of 159 | 49 of 53 | 49 of 53 | 50 of 53 | 303 of 318 | $0.4160 |
-| qwen3-8-27b-error-types | all 53 | 135 of 159 | 46 of 53 | 44 of 53 | 45 of 53 | 278 of 318 | $1.5346 |
-| qwen3-6-27b-error-types, 1 run per task | all 53 | 138 of 159 | 47 of 53 | 44 of 53 | 47 of 53 | 138 of 159 | $2.1423 |
-| sonnet-5-5-error-types | 11 new tasks | 30 of 33 | 11 of 11 | 8 of 11 | 11 of 11 | 62 of 66 | $2.1429 |
-| qwen3-8-27b-error-types | the 11 Sonnet ran | 19 of 33 | 7 of 11 | 6 of 11 | 6 of 11 | 41 of 66 | $0.5380 |
-| qwen3-6-27b-error-types, 1 run per task | the 11 Sonnet ran | 25 of 33 | 9 of 11 | 7 of 11 | 9 of 11 | 25 of 33 | $0.9066 |
+| Run | Tasks | Agent and task pairs solved | femtoclaw | pi | Runs solved | Cost |
+|---|---|---|---|---|---|---|
+| haiku-5-5-error-types | all 53 | 148 of 159 | 49 of 53 | 50 of 53 | 303 of 318 | $0.4160 |
+| qwen3-8-27b-error-types | all 53 | 135 of 159 | 46 of 53 | 45 of 53 | 278 of 318 | $1.5346 |
+| qwen3-6-27b-error-types, 1 run per task | all 53 | 138 of 159 | 47 of 53 | 47 of 53 | 138 of 159 | $2.1423 |
+| sonnet-5-5-error-types | 11 new tasks | 30 of 33 | 11 of 11 | 11 of 11 | 62 of 66 | $2.1429 |
+| qwen3-8-27b-error-types | the 11 Sonnet ran | 19 of 33 | 7 of 11 | 6 of 11 | 41 of 66 | $0.5380 |
+| qwen3-6-27b-error-types, 1 run per task | the 11 Sonnet ran | 25 of 33 | 9 of 11 | 9 of 11 | 25 of 33 | $0.9066 |
 
 The costs are the bench's own, priced from the usage of the replies with
 OpenRouter's model list. OpenRouter billed $3.15 for both runs and the
@@ -1273,7 +1256,7 @@ and replays match as before. Both settings go into NAME.run.txt when they
 are not the default.
 
 ```
-build/microagents/codingbench -mode record -run qwen3-8-27b-error-types-reasoning-off -reasoning off -provider openrouter -upstream https://openrouter.ai/api/v1/chat/completions -model qwen/qwen3.8-27b -api-key-env OPENROUTER_API_KEY -api-key-file KEY_FILE -max-cost-usd 1 -repeats 1 -code-tools run_cx,check -agents femtoclaw,mimiclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
+build/microagents/codingbench -mode record -run qwen3-8-27b-error-types-reasoning-off -reasoning off -provider openrouter -upstream https://openrouter.ai/api/v1/chat/completions -model qwen/qwen3.8-27b -api-key-env OPENROUTER_API_KEY -api-key-file KEY_FILE -max-cost-usd 1 -repeats 1 -code-tools run_cx,check -agents femtoclaw,pi -pi PI_DIR -cx CX -backendstore BACKENDSTORE
 build/microagents/codingbench -mode record -run qwen3-8-27b-error-types-reply-16k -max-reply-tokens 16384 ... -max-cost-usd 1.1
 build/microagents/codingbench -mode conditions -vary model -run models-qwen-reply-limit-error-types -compare haiku-5-5-error-types,qwen3-6-27b-error-types,qwen3-8-27b-error-types,qwen3-8-27b-error-types-reasoning-off,qwen3-8-27b-error-types-reply-16k -labels 'claude-haiku-5-5|qwen3.6-27b|qwen3.8-27b default|qwen3.8-27b reasoning off|qwen3.8-27b 16384 reply limit'
 ```
@@ -1282,13 +1265,13 @@ Each new run is one run per task. The 16k run reached its $1.1 limit
 before write-script-sum-by-name, so it has 52 of the 53 tasks and the
 conditions report compares all five on those 52.
 
-| Condition | Pairs solved of 156 | femtoclaw | mimiclaw | pi | Replies cut at max_tokens | Bench cost |
-|---|---|---|---|---|---|---|
-| claude-haiku-5-5, 2 runs per task | 145 | 48 | 48 | 49 | | |
-| qwen3.6-27b, 1 run | 138 | 47 | 44 | 47 | | |
-| qwen3.8-27b default, 2 runs of 2 | 135 | 46 | 44 | 45 | 40 of 1599 replies | $1.5346 |
-| qwen3.8-27b reasoning off, 1 run | 136 | 44 | 43 | 49 | 4 of 1447 | $0.9432 |
-| qwen3.8-27b 16384 reply limit, 1 run | 147 | 47 | 48 | 52 | 2 of 959 | $1.1295 |
+| Condition | Pairs solved of 156 | femtoclaw | pi | Replies cut at max_tokens | Bench cost |
+|---|---|---|---|---|---|
+| claude-haiku-5-5, 2 runs per task | 145 | 48 | 49 | | |
+| qwen3.6-27b, 1 run | 138 | 47 | 47 | | |
+| qwen3.8-27b default, 2 runs of 2 | 135 | 46 | 45 | 40 of 1599 replies | $1.5346 |
+| qwen3.8-27b reasoning off, 1 run | 136 | 44 | 49 | 4 of 1447 | $0.9432 |
+| qwen3.8-27b 16384 reply limit, 1 run | 147 | 47 | 52 | 2 of 959 | $1.1295 |
 
 The cut replies are the cause. Reasoning off removes 36 of 40 cuts and the
 16k limit removes 38, and the 16k limit is the one that recovers the
@@ -1300,5 +1283,9 @@ bars differ (one run against two of two for the default), and the three
 Qwen rows are single runs of a model that varies from run to run. Reports:
 [models-qwen-reply-limit-error-types.conditions.md](../codingbench-cx.results/models-qwen-reply-limit-error-types.conditions.md).
 Every new tape replays to its recorded verdict for pi, and the port verdict
-of femtoclaw and mimiclaw too. Their reference column needs the before
+of femtoclaw too. Their reference column needs the before
 binaries, which were not built.
+
+## Memory
+
+`sh microagents-cx.tools/memorybench-run.sh` replays the scripted codingbench runs and prints the peak resident set and peak Go heap of every agent on each executor, the median of RUNS runs (default 3). EXECUTORS picks from old, vm and wasm (cx.wasm under Node, with CX_WASM set), and the C references are measured alongside. It needs the C references that make test builds. Results are kept in memorybench-results-DATE.md.

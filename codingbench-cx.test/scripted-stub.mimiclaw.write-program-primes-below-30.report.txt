@@ -1,2 +1,0 @@
-Stub 554d3fb4d6cc: the tools returned 1 result(s):
-OK: wrote 376 bytes to /spiffs/primes.cx

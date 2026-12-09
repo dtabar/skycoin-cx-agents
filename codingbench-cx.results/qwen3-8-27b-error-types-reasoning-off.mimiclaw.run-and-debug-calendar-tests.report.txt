@@ -1,7 +1,0 @@
-All fixed — the run now prints **`0 failed`**.
-
-The two bugs in `calendar.cx`:
-
-1. **`leapYear`** was missing the 400-year exception: `year % 4 == 0 && year % 100 != 0` incorrectly made **2000** a non-leap year. Fixed to `(year % 4 == 0 && year % 100 != 0) || year % 400 == 0`.
-
-2. **`daysInMonth`** listed the 30-day months as April, June, September, **October** — but October has 31 days; it's **November** that has 30. Changed `month == 10` to `month == 11`.

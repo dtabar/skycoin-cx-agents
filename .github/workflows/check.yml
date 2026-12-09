@@ -41,6 +41,7 @@ jobs:
         run: make generate && git diff --exit-code
       - name: the committed web GUI matches a fresh TinyGo build
         run: make webgui-check
+      - run: make check-file-names
       - run: make vet
       - run: make test-go
       - name: agent tests on native cx, with the scripted stub replays of codingbench
@@ -48,6 +49,7 @@ jobs:
       - name: agent tests on cx.wasm under Node
         run: make test-wasm
       - run: make test-tui
+      - run: make test-tetris
 
   # windows-latest is left out: the codingbench tests assume LF files, a cx
   # without .exe and slash paths, and nobody has run them on Windows yet.

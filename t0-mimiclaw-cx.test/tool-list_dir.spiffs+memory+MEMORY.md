@@ -1,1 +1,0 @@
-Sam likes tea.

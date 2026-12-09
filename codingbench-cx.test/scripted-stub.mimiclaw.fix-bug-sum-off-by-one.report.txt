@@ -1,2 +1,0 @@
-Stub 2e505888f0f2: the tools returned 1 result(s):
-OK: edited /spiffs/sum.cx (replaced 5 bytes with 6 bytes)

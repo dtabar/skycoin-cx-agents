@@ -1,4 +1,0 @@
-Both checks pass:
-
-1. **app.cx** outputs `app ready` ✓
-2. **template.cx** still outputs `TEMPLATE` (unchanged) ✓

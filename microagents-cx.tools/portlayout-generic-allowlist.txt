@@ -1,7 +1,7 @@
 # Files in the system layout whose name still holds a generic word, by path
 # from the repository root. portlayout rejects any other. This list only
 # shrinks. cx-agent has none. The femtoclaw files below wait for the
-# femtoclaw rename and the mimiclaw files for the mimiclaw rename. Each is a
+# femtoclaw rename. It is a
 # pull request of its own.
 t0-femtoclaw-cx/N00101-agent-gid-bit-values.cx
 t0-femtoclaw-cx/N00102-agent-gid-type-tag-values.cx
@@ -39,40 +39,3 @@ t0-femtoclaw-cx/N02101-agent-llm-http-call-system-update.cx
 t0-femtoclaw-cx/N02201-agent-llm-reply-parse-system-update.cx
 t0-femtoclaw-cx/N02301-agent-builtin-tool-call-run-system-update.cx
 t0-femtoclaw-cx/N02401-agent-chat-turn-end-system-update.cx
-t0-mimiclaw-cx/N00101-agent-gid-bit-values.cx
-t0-mimiclaw-cx/N00102-agent-gid-type-tag-values.cx
-t0-mimiclaw-cx/N00206-agent-file-system-configuration-values.cx
-t0-mimiclaw-cx/N00301-agent-device-error-code-values.cx
-t0-mimiclaw-cx/N00407-agent-chat-configuration-values.cx
-t0-mimiclaw-cx/N00411-agent-chat-user-request-mgn-operations.cx
-t0-mimiclaw-cx/N00506-agent-model-conversation-entry-role-values.cx
-t0-mimiclaw-cx/N00507-agent-model-configuration-values.cx
-t0-mimiclaw-cx/N00702-agent-session-configuration-values.cx
-t0-mimiclaw-cx/N00807-agent-builtin-tool-kind-values.cx
-t0-mimiclaw-cx/N00808-agent-builtin-tool-configuration-values.cx
-t0-mimiclaw-cx/N00815-agent-builtin-tool-definition-mgn-operations.cx
-t0-mimiclaw-cx/N00816-agent-builtin-tool-call-mgn-operations.cx
-t0-mimiclaw-cx/N00903-agent-llm-conversation-entry-kind-values.cx
-t0-mimiclaw-cx/N00914-agent-llm-request-mgn-operations.cx
-t0-mimiclaw-cx/N00915-agent-llm-reply-mgn-operations.cx
-t0-mimiclaw-cx/N00916-agent-llm-conversation-entry-mgn-operations.cx
-t0-mimiclaw-cx/N00917-agent-llm-conversation-entry-order-operations.cx
-t0-mimiclaw-cx/N01004-agent-host-call-recording-outcome-code-values.cx
-t0-mimiclaw-cx/N01005-agent-host-call-kind-values.cx
-t0-mimiclaw-cx/N01006-agent-host-call-mode-values.cx
-t0-mimiclaw-cx/N01011-agent-host-call-recording-line-mgn-operations.cx
-t0-mimiclaw-cx/N01012-agent-host-call-recording-operations.cx
-t0-mimiclaw-cx/N01104-agent-clock-override-mgn-operations.cx
-t0-mimiclaw-cx/N01203-agent-clock-server-configuration-values.cx
-t0-mimiclaw-cx/N01301-agent-settings-argument-code-values.cx
-t0-mimiclaw-cx/N01401-agent-chat-turn-phase-values.cx
-t0-mimiclaw-cx/N01405-agent-chat-turn-mgn-operations.cx
-t0-mimiclaw-cx/N01502-agent-execution-reply-values.cx
-t0-mimiclaw-cx/N01601-agent-state.cx
-t0-mimiclaw-cx/N01901-agent-chat-user-request-take-system-update.cx
-t0-mimiclaw-cx/N02001-agent-llm-instructions-build-system-update.cx
-t0-mimiclaw-cx/N02101-agent-llm-request-build-system-update.cx
-t0-mimiclaw-cx/N02201-agent-llm-http-call-system-update.cx
-t0-mimiclaw-cx/N02301-agent-llm-reply-parse-system-update.cx
-t0-mimiclaw-cx/N02401-agent-builtin-tool-call-run-system-update.cx
-t0-mimiclaw-cx/N02501-agent-chat-turn-end-system-update.cx

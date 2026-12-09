@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=545
-I created `/spiffs/primes.cx`. It computes the primes below 30 with trial division in an `is_prime` function, then prints them space-separated on one line. The expected output is:
-
-`2 3 5 7 11 13 17 19 23 29`
-
-I couldn't verify the syntax. Web search is unavailable on this device, and there was no CX reference or skill file in `/spiffs/`. I wrote the program in C-like style (`int` functions, `for` loops, `print`, `!`, `%`), so it may need adjusting to match the actual CX language. I also haven't run it, since I have no CX interpreter here.

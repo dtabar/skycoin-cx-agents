@@ -1,7 +1,0 @@
-package main
-
-// AgentFileSystemPathSandboxText is a path as the agent sees it, such as
-// /spiffs/config/SOUL.md.
-type AgentFileSystemPathSandboxText struct {
-	AgentFileSystemPathSandboxTextStr str
-}

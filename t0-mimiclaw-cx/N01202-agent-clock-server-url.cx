@@ -1,7 +1,0 @@
-package main
-
-// AgentClockServerUrl is the URL get_current_time sends a HEAD request to,
-// whose Date header gives the time.
-type AgentClockServerUrl struct {
-	AgentClockServerUrlStr str
-}

@@ -1,3 +1,0 @@
-I created `/spiffs/times.cx`, and it prints the 7 times table from 1 to 12 with one line per entry, for example `7 x 3 = 21`. Running it gave the expected output, from `7 x 1 = 7` through `7 x 12 = 84`.
-
-Each product is computed by an inner loop that adds 7 repeatedly. The file has no written-out products. The only number literals are 0, 1, 7 and 12.

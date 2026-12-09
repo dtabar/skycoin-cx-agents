@@ -1,7 +1,0 @@
-package main
-
-// AgentChatTranscriptText is every reply of a one-shot run with its header,
-// which hostCallsFinish writes to ++transcript-file.
-type AgentChatTranscriptText struct {
-	AgentChatTranscriptTextStr str
-}

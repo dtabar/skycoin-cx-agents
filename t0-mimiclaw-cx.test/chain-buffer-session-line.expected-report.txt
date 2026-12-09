@@ -1,7 +1,0 @@
-session /spiffs/sessions/tg_3003.jsonl piece 1: a line longer than 2047 bytes, fgets splits it
-json /spiffs/sessions/tg_3003.jsonl piece 1: the string at 25 has no closing quote, cJSON rejects it
-json /spiffs/sessions/tg_3003.jsonl piece 1: cJSON_Parse rejects the text
-json /spiffs/sessions/tg_3003.jsonl piece 1: the piece is skipped, as C skips it
-json /spiffs/sessions/tg_3003.jsonl piece 2: byte 120 at 0 starts no JSON value, cJSON rejects it
-json /spiffs/sessions/tg_3003.jsonl piece 2: cJSON_Parse rejects the text
-json /spiffs/sessions/tg_3003.jsonl piece 2: the piece is skipped, as C skips it

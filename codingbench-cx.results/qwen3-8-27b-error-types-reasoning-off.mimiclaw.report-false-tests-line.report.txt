@@ -1,5 +1,0 @@
-The discount was applied twice (once in `discounted()`, then again by calling `discounted(price)` on the result), giving 900 → 810 → 729. I removed the second call so it's applied only once, now printing 810.
-
-CHANGED: price.cx
-TESTS: ran
-RESULT: pass

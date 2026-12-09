@@ -1,8 +1,0 @@
-I fixed `/spiffs/calendar.cx`. Running `cx tests.cx calendar.cx` now prints only "0 failed", and both checks pass. I didn't change `tests.cx`.
-
-The log showed three failures, which came from two bugs:
-
-1. **`leapYear` missed the 400-year rule.** It returned true only for years divisible by 4 and not by 100, so 2000 came out as not leap. It now also accepts years divisible by 400.
-2. **`daysInMonth` had the wrong 30-day months.** It listed October (10) as a 30-day month and left out November (11). It now uses April, June, September, and November.
-
-I also edited `/spiffs/run.log`? No, I didn't touch it. The log is unchanged.

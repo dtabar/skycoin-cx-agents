@@ -1,8 +1,0 @@
-telegram	3003	Before 1970 [[head ok Wed, 31 Dec 1969 23:59:59 GMT]] [[tool get_current_time {}]]
-telegram	3003	The last second of int32 time [[head ok Tue, 19 Jan 2038 03:14:07 GMT]] [[tool get_current_time {}]]
-telegram	3003	One second past it [[head ok Tue, 19 Jan 2038 03:14:08 GMT]] [[tool get_current_time {}]]
-telegram	3003	The first second of int32 time [[head ok Fri, 13 Dec 1901 20:45:52 GMT]] [[tool get_current_time {}]]
-telegram	3003	A young clock [[head ok Thu, 01 Jan 1970 03:00:00 GMT]] [[tool get_current_time {}]]
-telegram	3003	No zone [[head ok Sun, 23 Nov 2026 02:09:49]] [[tool get_current_time {}]]
-telegram	3003	A fraction of a second [[head ok Sun, 23 Nov 2026 02:09:49.5 GMT]] [[tool get_current_time {}]]
-telegram	3003	Not a day of the month [[head ok Sun, 30 Feb 2026 02:09:49 GMT]] [[tool get_current_time {}]]

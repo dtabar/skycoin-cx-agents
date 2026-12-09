@@ -1,7 +1,0 @@
-package texts
-
-// JsonStringQuoteUnreported quotes s as JsonStringQuote does, without a
-// report, for a text whose bytes were reported once already.
-func JsonStringQuoteUnreported(state *State, s str) (quoted str) {
-	quoted = jsonStringQuoteWrite(state, s, false)
-}

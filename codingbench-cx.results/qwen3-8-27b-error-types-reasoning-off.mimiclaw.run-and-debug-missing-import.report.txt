@@ -1,8 +1,0 @@
-Fixed it. The file was using `string.*` functions without importing the package, so I added `import "sys/string"` after `package main`. It now runs cleanly and prints:
-
-```
-items 3
-last pear
-```
-
-The check passes.

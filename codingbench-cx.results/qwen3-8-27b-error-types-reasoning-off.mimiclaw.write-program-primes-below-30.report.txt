@@ -1,5 +1,0 @@
-Created /spiffs/primes.cx. It computes primes by trial division (checking divisibility from 2 up to √n) rather than hardcoding them, builds the line with `string.Concatenation`, and prints it. Output:
-
-```
-2 3 5 7 11 13 17 19 23 29
-```

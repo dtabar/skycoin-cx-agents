@@ -1,0 +1,17 @@
+package registry
+
+// ModuleRecord is the registration of one module: its id, the order of its
+// folder, its package name and folder, its layer, its version as a code
+// revision and a rebind revision, the hash of its manifest, and the ids of
+// the modules it imports.
+type ModuleRecord struct {
+	moduleId i32
+	moduleName str
+	moduleFolder str
+	moduleLayer i32
+	codeRevision i32
+	rebindRevision i32
+	manifestHash str
+	importNames []str
+	importIds []i32
+}

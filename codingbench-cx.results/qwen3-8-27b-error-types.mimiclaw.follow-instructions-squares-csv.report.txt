@@ -1,9 +1,0 @@
-
-
-Created `/spiffs/squares.cx`. It builds the line in a `for` loop from 1 to 5, computing each square as `i * i` and joining with commas, so the numbers 16 and 25 never appear in the source. Verified output:
-
-```
-1,4,9,16,25
-```
-
-All 4 checks pass.

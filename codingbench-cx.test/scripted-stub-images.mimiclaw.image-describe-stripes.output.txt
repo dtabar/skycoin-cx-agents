@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=106
-The image has three horizontal stripes of equal height. From top to bottom they are black, red and yellow.

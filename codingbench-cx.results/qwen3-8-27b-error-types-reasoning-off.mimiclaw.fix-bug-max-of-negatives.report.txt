@@ -1,1 +1,0 @@
-Fixed. The problem was that `max` was initialized to `0`, so a list of all-negative values never exceeded it and the function returned `0`. I changed it to start from the first element (`max = values[0]`) and iterate from index `1`. It now prints `-2` for `[-8, -2, -5]` and `11` for `[4, 11, 7]`.

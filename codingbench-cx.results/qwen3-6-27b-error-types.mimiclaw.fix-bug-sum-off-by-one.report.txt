@@ -1,3 +1,0 @@
-
-
-Fixed. The loop condition was `i < 5` which stopped at 4, giving 1+2+3+4 = 10. Changed it to `i <= 5` to include 5, and it now correctly prints 15.

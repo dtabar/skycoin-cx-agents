@@ -1,1 +1,0 @@
-I changed `Limit` in `/spiffs/config.cx` from 3 to 5. `count.cx` already counted from 1 to `Limit`, so it needed no changes. Running `cx count.cx config.cx` prints 1 through 5 and exits with code 0.

@@ -1,7 +1,0 @@
-I renamed `calc` to `invoiceTotal` in all three places it was used, and both programs still work.
-
-- `/spiffs/lib/money.cx`: the function definition.
-- `/spiffs/main.cx`: the call in `main`.
-- `/spiffs/tests.cx`: the three calls in `main`.
-
-`cx main.cx lib/money.cx` prints `invoice 1500`, and `cx tests.cx lib/money.cx` prints PASS for all three tests (no tax, tax, empty).

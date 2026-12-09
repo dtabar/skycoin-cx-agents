@@ -1,8 +1,0 @@
-telegram	3003	Hi, I am Sam
-telegram	3003	What time is it?
-telegram	3003	Read /spiffs/memory/MEMORY.md please
-telegram	3003	Read /spiffs/../etc/passwd
-telegram	3003	Turn on the lamp [[tool gpio_write {"pin":5,"state":1}]]
-websocket	ws1	Unicode: café — naïve ✓, a tab\there, <b>&</b> and a \\ backslash
-system	heartbeat	Check HEARTBEAT.md
-telegram	3003	This one fails [[status 529]]

@@ -1,9 +1,0 @@
-The tests now print only "0 failed". I fixed `/spiffs/calendar.cx` and left `tests.cx` unchanged.
-
-The log showed three failures, and I found three bugs:
-
-1. **`leapYear`** didn't apply the 400-year rule, so 2000 was treated as a non-leap year. It now reads `year % 4 == 0 && (year % 100 != 0 || year % 400 == 0)`.
-2. **`daysInMonth`** gave October 30 days. October has 31, so I removed it from the 30-day list.
-3. **`daysInMonth`** gave November 31 days. I added 11 to the 30-day list.
-
-I ran `tests.cx` with `calendar.cx` and the output was `0 failed`. I didn't update `/spiffs/run.log`, so it still shows the old run.

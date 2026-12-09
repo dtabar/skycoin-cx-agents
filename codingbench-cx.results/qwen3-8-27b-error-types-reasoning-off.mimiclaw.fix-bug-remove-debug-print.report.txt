@@ -1,1 +1,0 @@
-Done. I removed the `string.PrintLine("DEBUG name set")` line from /spiffs/main.cx and left the rest of the program intact.

@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=497
-Done. Created `/spiffs/receipt.cx`:
-
-- `func receipt(cents i32)` declares `global shopName` and `global taxPercent`, so it uses the actual values from settings.cx (not copies).
-- Prints the shop name, then `net CENTS`, then `total T` where `total = cents + cents * taxPercent / 100` (integer division rounds down).
-
-Verification: with the current settings (taxPercent 8), `receipt(1000)` prints `Corner Shop`, `net 1000`, `total 1080`. The full program also handles `receipt(255)` → `total 275`.

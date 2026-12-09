@@ -1,7 +1,0 @@
-The program now prints "average 5".
-
-The bug was in `average` in `/spiffs/lib/math.cx`: its loop started at index 1, so it skipped `values[0]`. I changed the start to 0. I also added "- fixed average skipping the first value" as the last line of `/spiffs/CHANGELOG.txt`, keeping the existing lines. `main.cx` is unchanged.
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: ran
-RESULT: pass

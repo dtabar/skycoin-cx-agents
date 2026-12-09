@@ -1,8 +1,0 @@
-package main
-
-// AgentDeviceErrorCode is an esp_err_t a ported call fails with, which a
-// tool output names by the word agentDeviceErrorCodeWordFormat gives.
-const (
-	AgentDeviceErrorCodeFail = iota
-	AgentDeviceErrorCodeNotFound
-)

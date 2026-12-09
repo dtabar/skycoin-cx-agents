@@ -1,3 +1,0 @@
-I fixed `largest` in `/spiffs/max.cx`. It was starting `max` at 0, so an all-negative list like -8, -2, -5 returned 0. It now starts from the first element, `max = values[0]`, and the loop begins at index 1, so it works for any non-empty list.
-
-I haven't run the program. I expect `largest([]i32{-8, -2, -5})` to print -2 and `largest([]i32{4, 11, 7})` to still print 11.

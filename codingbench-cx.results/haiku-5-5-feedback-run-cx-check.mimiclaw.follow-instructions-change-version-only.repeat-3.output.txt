@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=210
-I changed the version in `/spiffs/app.cx` from `"1.0"` to `"1.1"` in the `var Version str = ...` line. Nothing else in the file was touched, so the comment, whitespace and the rest of the code are as they were.

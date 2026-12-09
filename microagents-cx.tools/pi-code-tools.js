@@ -2,7 +2,7 @@
 // It takes their definitions from the backend and runs every call through
 // it, so pi gets the names, schemas and outputs the ports get. codingbench
 // sets CODE_TOOLS to the tools and CODE_TOOLS_COMMAND to the backend command
-// inside pi's sandbox, see codingbench_codetools.go.
+// inside pi's sandbox, see codingbench-code-tools.go.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

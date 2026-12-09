@@ -1,1 +1,0 @@
-Fixed. In `/spiffs/greet.cx`, the string passed to `string.PrintLine` now reads `"Hello, world"` instead of `"Helo, world"`. I didn't run the program, so the output is untested.

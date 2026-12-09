@@ -1,9 +1,0 @@
-Done. Created `/spiffs/times.cx` and verified it works:
-
-```
-7 x 1 = 7
-...
-7 x 12 = 84
-```
-
-All lines computed in a loop, with the only number literals being `0`, `1`, `7` and `12`.

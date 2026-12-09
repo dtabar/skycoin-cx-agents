@@ -1,5 +1,0 @@
-I created `/spiffs/squares.cx`. It loops `i` from 1 to 5, computes `i * i`, and appends each result to a string with commas between them. It then prints the line once.
-
-Expected output: `1,4,9,16,25`
-
-I haven't run it, since I can only write and read files on this device. The source doesn't contain the literals 16 or 25.

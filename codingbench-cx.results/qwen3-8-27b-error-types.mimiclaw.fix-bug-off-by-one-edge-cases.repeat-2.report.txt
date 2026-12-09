@@ -1,7 +1,0 @@
-
-
-Fixed. The bugs were:
-- The loop stopped at `len(values) - 1`, so the last element was never examined — e.g. `{1,1,2,2,2,3}` gave 2 instead of 3.
-- For an empty slice, `len(values) - 1` underflowed, so the empty case misbehaved.
-
-I changed `longestRun` to start with `best = 0`, loop over `i := 0; i < len(values); i++`, and guard the neighbour check with `i > 0`. Output is now 3, 4, 1, 0 and both checks pass. `main` is untouched.

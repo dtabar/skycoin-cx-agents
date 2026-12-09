@@ -1,1 +1,0 @@
-Done. The version in `/spiffs/app.cx` is now `1.1`; everything else (whitespace and the comment) is unchanged.

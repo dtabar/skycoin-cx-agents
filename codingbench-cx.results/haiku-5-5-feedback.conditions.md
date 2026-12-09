@@ -17,19 +17,15 @@ Each cell counts agent and task pairs, N of M.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | old prompt | all agents | 66 of 93 | 27 of 36 | 27 of 36 | 12 of 21 | 6 of 15 | 18 of 18 | 12 of 12 | 15 of 15 | 6 of 15 | 0 of 9 | 9 of 9 |
 | old prompt | femtoclaw | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 2 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 2 of 5 | 0 of 3 | 3 of 3 |
-| old prompt | mimiclaw | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 2 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 2 of 5 | 0 of 3 | 3 of 3 |
 | old prompt | pi | 22 of 31 | 9 of 12 | 9 of 12 | 4 of 7 | 2 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 2 of 5 | 0 of 3 | 3 of 3 |
 | no feedback | all agents | 91 of 93 | 36 of 36 | 36 of 36 | 19 of 21 | 15 of 15 | 18 of 18 | 12 of 12 | 15 of 15 | 15 of 15 | 7 of 9 | 9 of 9 |
 | no feedback | femtoclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
-| no feedback | mimiclaw | 30 of 31 | 12 of 12 | 12 of 12 | 6 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 2 of 3 | 3 of 3 |
 | no feedback | pi | 30 of 31 | 12 of 12 | 12 of 12 | 6 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 2 of 3 | 3 of 3 |
 | run_cx | all agents | 91 of 93 | 36 of 36 | 36 of 36 | 19 of 21 | 15 of 15 | 18 of 18 | 12 of 12 | 15 of 15 | 15 of 15 | 7 of 9 | 9 of 9 |
 | run_cx | femtoclaw | 30 of 31 | 12 of 12 | 12 of 12 | 6 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 2 of 3 | 3 of 3 |
-| run_cx | mimiclaw | 30 of 31 | 12 of 12 | 12 of 12 | 6 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 2 of 3 | 3 of 3 |
 | run_cx | pi | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
 | run_cx, check | all agents | 93 of 93 | 36 of 36 | 36 of 36 | 21 of 21 | 15 of 15 | 18 of 18 | 12 of 12 | 15 of 15 | 15 of 15 | 9 of 9 | 9 of 9 |
 | run_cx, check | femtoclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
-| run_cx, check | mimiclaw | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
 | run_cx, check | pi | 31 of 31 | 12 of 12 | 12 of 12 | 7 of 7 | 5 of 5 | 6 of 6 | 4 of 4 | 5 of 5 | 5 of 5 | 3 of 3 | 3 of 3 |
 
 ## Per run
@@ -58,15 +54,6 @@ A task of an agent is listed when the conditions do not all agree on it.
 | femtoclaw | write-script-count-lines | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
 | femtoclaw | write-script-filter-errors | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
 | femtoclaw | write-script-sum-by-name | not solved 0 of 3 | solved 2 of 3 | not solved 1 of 3 | solved 3 of 3 |
-| mimiclaw | follow-instructions-aligned-table | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | follow-instructions-report-from-spec | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | follow-instructions-squares-csv | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | write-program-fizzbuzz | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | write-program-primes-below-30 | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | write-program-sort-ints | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | write-script-count-lines | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
-| mimiclaw | write-script-filter-errors | not solved 0 of 3 | solved 3 of 3 | solved 2 of 3 | solved 3 of 3 |
-| mimiclaw | write-script-sum-by-name | not solved 0 of 3 | not solved 1 of 3 | not solved 0 of 3 | solved 3 of 3 |
 | pi | follow-instructions-aligned-table | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
 | pi | follow-instructions-report-from-spec | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
 | pi | follow-instructions-squares-csv | not solved 0 of 3 | solved 3 of 3 | solved 3 of 3 | solved 3 of 3 |
@@ -87,9 +74,7 @@ A task of an agent is listed when the conditions do not all agree on it.
 
 ![Runs per task, femtoclaw, claude-haiku-5-5, part 2 of 2](haiku-5-5-feedback.conditions-tasks-femtoclaw-2.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5, part 1 of 2](haiku-5-5-feedback.conditions-tasks-mimiclaw-1.png)
 
-![Runs per task, mimiclaw, claude-haiku-5-5, part 2 of 2](haiku-5-5-feedback.conditions-tasks-mimiclaw-2.png)
 
 ![Runs per task, pi, claude-haiku-5-5, part 1 of 2](haiku-5-5-feedback.conditions-tasks-pi-1.png)
 

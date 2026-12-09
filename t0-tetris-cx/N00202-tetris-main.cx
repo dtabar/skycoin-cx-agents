@@ -1,0 +1,141 @@
+package main
+
+import "sys/os"
+import "sys/string"
+import "board"
+import "input"
+import "registry"
+import "render"
+
+// tetrisReplay replays the moves of ++moves=FILE. It registers every module
+// first and stops on a refused import. ++turns=N stops after move N, and
+// ++save=FOLDER then saves the state of every module and the registry.
+// ++resume=tree or ++resume=peel with ++from=FOLDER reloads the program from
+// a saved state instead of starting the game, and goes on from the move it
+// stopped at. What the reload did is saved with the state, in reload.txt.
+func tetrisReplay(movesPath str) {
+	var state board.TetrisBoardState
+	var movesText str
+	var movesFound bool
+	movesText, movesFound = os.ReadAllText(movesPath)
+	var seed i64
+	var moves []i32
+	var parsed bool
+	seed, moves, parsed = input.InputMoveFileParse(movesText)
+	if !movesFound || !parsed {
+		string.PrintLine(string.Concatenation("tetris: cannot read the move file ", movesPath))
+		os.Exit(1)
+	}
+	var reg registry.ModuleRegistry = registry.RegistryScan(TetrisTopLayer)
+	if string.ByteLength(reg.problem) > 0 {
+		string.PrintLine(string.Concatenation("tetris: refused: ", reg.problem))
+		os.Exit(2)
+	}
+	var moveIndex i32 = 0
+	var reloadLog str = ""
+	var resumeMode str = tetrisArgumentValueRead("resume", "")
+	if string.ByteLength(resumeMode) > 0 {
+		var problem str
+		reloadLog, problem = tetrisStateReload(tetrisArgumentValueRead("from", ""), resumeMode, &reg, &state, &moveIndex)
+		if string.ByteLength(problem) > 0 {
+			string.PrintLine(string.Concatenation("tetris: reload refused: ", problem))
+			os.Exit(3)
+		}
+	} else {
+		board.BoardStateInitialize(&state, seed)
+		string.PrintLine(render.RenderFrameText(&state))
+	}
+	var turnsLimit i64
+	var turnsValid bool
+	turnsLimit, turnsValid = registry.RegistryInteger64Read(tetrisArgumentValueRead("turns", "0"))
+	for moveIndex < len(moves) && !state.over && (turnsLimit == 0L || i32.i64(moveIndex) < turnsLimit) {
+		tetrisTurnPlay(&state, moves[moveIndex])
+		moveIndex++
+	}
+	var savePath str = tetrisArgumentValueRead("save", "")
+	if string.ByteLength(savePath) > 0 {
+		if !tetrisStateSave(savePath, &reg, &state, moveIndex, reloadLog) {
+			string.PrintLine(string.Concatenation("tetris: cannot save the state to ", savePath))
+			os.Exit(1)
+		}
+	}
+}
+
+// tetrisLive plays from the keys typed on the terminal, one turn per key,
+// with ++seed=N, and writes the moves to ++record=FILE at the end.
+func tetrisLive() {
+	var state board.TetrisBoardState
+	var seedText str = tetrisArgumentValueRead("seed", "1")
+	var seed i64
+	var noMoves []i32
+	var parsed bool
+	seed, noMoves, parsed = input.InputMoveFileParse(string.Concatenation(seedText, "\n"))
+	if !parsed {
+		string.PrintLine(string.Concatenation("tetris: ++seed is not a number: ", seedText))
+		os.Exit(1)
+	}
+	board.BoardStateInitialize(&state, seed)
+	string.PrintLine(render.RenderFrameText(&state))
+	var played []i32
+	var found bool = true
+	for found && !state.over {
+		var keys str
+		keys, found = tetrisKeyLineRead()
+		var keyBytes []ui8 = string.BytesOfString(keys)
+		for k := 0; k < len(keyBytes) && !state.over; k++ {
+			var move i32
+			var valid bool
+			move, valid = input.InputMoveOfByte(ui8.i32(keyBytes[k]))
+			if valid {
+				played = append(played, move)
+				tetrisTurnPlay(&state, move)
+			}
+		}
+	}
+	var recordPath str = tetrisArgumentValueRead("record", "")
+	if string.ByteLength(recordPath) > 0 {
+		if !tetrisFileWrite(recordPath, input.InputMoveFileFormat(seed, played)) {
+			string.PrintLine(string.Concatenation("tetris: cannot write ", recordPath))
+			os.Exit(1)
+		}
+	}
+}
+
+// tetrisAutoplayPrint prints the move file of a game the autoplay plays from
+// ++seed=N until it is over or has at least ++autoplay=LIMIT moves, for the
+// test that the autoplay chooses the moves the Go reference chooses.
+func tetrisAutoplayPrint(limitText str) {
+	var seedText str = tetrisArgumentValueRead("seed", "1")
+	var seed i64
+	var limit i64
+	var noMoves []i32
+	var seedParsed bool
+	var limitParsed bool
+	seed, noMoves, seedParsed = input.InputMoveFileParse(string.Concatenation(seedText, "\n"))
+	limit, noMoves, limitParsed = input.InputMoveFileParse(string.Concatenation(limitText, "\n"))
+	if !seedParsed || !limitParsed {
+		string.PrintLine("tetris: ++seed and ++autoplay must be numbers")
+		os.Exit(1)
+	}
+	printf("%s", input.InputMoveFileFormat(seed, tetrisAutoplayGameMoves(seed, i64.i32(limit))))
+}
+
+// main replays ++moves=FILE, prints the autoplay game of ++autoplay=LIMIT,
+// plays on a tcell screen with ++screen=terminal
+// or ++screen=simulated, or plays live from the keys typed. The replay and
+// the live play print the frame before the first move and after every
+// move, and stop after the frame that shows the game over.
+func main() {
+	var movesPath str = tetrisArgumentValueRead("moves", "")
+	var screenMode str = tetrisArgumentValueRead("screen", "")
+	var autoplayLimit str = tetrisArgumentValueRead("autoplay", "")
+	if string.ByteLength(movesPath) > 0 {
+		tetrisReplay(movesPath)
+	} else if string.ByteLength(autoplayLimit) > 0 {
+		tetrisAutoplayPrint(autoplayLimit)
+	} else if string.ByteLength(screenMode) > 0 {
+		tetrisScreenPlay(screenMode)
+	} else {
+		tetrisLive()
+	}
+}

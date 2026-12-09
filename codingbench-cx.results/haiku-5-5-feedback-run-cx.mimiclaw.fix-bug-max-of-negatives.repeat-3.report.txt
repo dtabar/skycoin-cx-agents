@@ -1,3 +1,0 @@
-I fixed `largest` in `/spiffs/max.cx`. It now starts `max` at the first element and loops from the second, so it works for any non-empty list, including all-negative ones.
-
-The program now prints `11` for `{4, 11, 7}` and `-2` for `{-8, -2, -5}`.

@@ -1,6 +1,0 @@
-I moved `greeting` into a new file, `/spiffs/util.cx`, and removed it from `/spiffs/main.cx`.
-
-- **`/spiffs/util.cx`** now contains `package main`, `import "sys/string"`, and the unchanged `greeting` function.
-- **`/spiffs/main.cx`** keeps its `package main`, its import, and `func main()`, which still calls `greeting("Ana")`. It no longer defines `greeting`.
-
-I didn't run `cx main.cx util.cx` because I have no way to execute programs here. Based on the reference, it should print `Welcome, Ana` as before.

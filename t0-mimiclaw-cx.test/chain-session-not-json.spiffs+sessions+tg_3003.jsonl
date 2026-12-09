@@ -1,6 +1,0 @@
-{"role":"user","content":"first","ts":1}
-not json
-{"role":"assistant","content":7,"ts":2}
-{"content":"no role"}
-[1,2]
-{"role":"user","content":"cut \u0000here","ts":3}

@@ -1,6 +1,0 @@
-
-
-Fixed two bugs in `longestRun`:
-
-1. **Loop bound**: `len(values) - 1` → `len(values)` — the old version skipped comparing the last element.
-2. **Empty list**: Initialized `best = 0` and added an early return for empty slices, so it correctly returns `0` instead of `1`.

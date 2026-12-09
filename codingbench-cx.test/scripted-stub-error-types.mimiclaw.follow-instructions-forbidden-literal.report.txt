@@ -1,2 +1,0 @@
-Stub f22165d195f1: the tools returned 1 result(s):
-OK: wrote 303 bytes to /spiffs/times.cx

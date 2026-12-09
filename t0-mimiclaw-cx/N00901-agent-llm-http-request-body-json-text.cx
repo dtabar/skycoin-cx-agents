@@ -1,7 +1,0 @@
-package main
-
-// AgentLlmHttpRequestBodyJsonText is the body of one LLM request, encoded
-// once by the HTTP call system from the typed AgentLlmRequestDef.
-type AgentLlmHttpRequestBodyJsonText struct {
-	AgentLlmHttpRequestBodyJsonTextStr str
-}

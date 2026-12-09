@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=115
-
-
-The `greet.cx` file has been updated to work with the current CX library and now correctly prints both greetings.

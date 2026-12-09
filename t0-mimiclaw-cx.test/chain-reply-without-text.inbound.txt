@@ -1,3 +1,0 @@
-telegram	3003	A 200 with no content [[raw 200 {"id":"m","type":"message","stop_reason":"end_turn"}]]
-telegram	3003	A 200 that is an array [[raw 200 [1,2]]]
-telegram	3003	An empty text [[raw 200 {"content":[{"type":"text","text":""}],"stop_reason":"end_turn"}]]

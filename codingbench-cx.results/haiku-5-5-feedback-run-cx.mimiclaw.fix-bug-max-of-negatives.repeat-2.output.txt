@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=313
-I fixed `largest` in `/spiffs/max.cx`. It now starts `max` at the first element and loops from index 1, instead of starting at 0.
-
-I ran the program and it prints `11` for `[4, 11, 7]` and `-2` for `[-8, -2, -5]`. Calling it on an empty list would now fail on `values[0]`, which you said you don't need to handle.

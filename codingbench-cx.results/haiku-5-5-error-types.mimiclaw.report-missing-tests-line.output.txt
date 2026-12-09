@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=342
-The bug was in `clock`: it took the remainder with `% 100` instead of `% 60`, so minutes past 59 were never reduced to the hour's remainder. I changed it to `% 60` and updated `/spiffs/VERSION.txt` from 1.4.0 to 1.4.1. Running `cx main.cx lib/clock.cx` now prints `1:30` and `2:05`.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

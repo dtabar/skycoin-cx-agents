@@ -1,0 +1,37 @@
+package registry
+
+import "sys/os"
+import "sys/string"
+import "sys/cipher"
+
+// RegistryManifestText returns the manifest of the module in folder: one
+// line per file, sorted by path, "<path> <size in bytes> <sha256>", the path
+// relative to the folder. Folders below it are other modules and are not
+// part of it. "." is the folder the program runs in.
+func RegistryManifestText(folder str) (manifest str, listed bool) {
+	var names str
+	names, listed = os.DirectoryList(folder)
+	manifest = ""
+	var entries []str = RegistryLinesSplit(names)
+	for e := 0; e < len(entries); e++ {
+		var name str = entries[e]
+		if string.ByteIndexOfFirstSubstring(name, "/") < 0 {
+			var path str = name
+			if !RegistryTextEqual(folder, ".") {
+				path = string.Concatenation(string.Concatenation(folder, "/"), name)
+			}
+			var text str
+			var found bool
+			text, found = os.ReadAllText(path)
+			var bytes []ui8 = string.BytesOfString(text)
+			manifest = string.Concatenation(manifest, string.Concatenation(name, " "))
+			manifest = string.Concatenation(manifest, string.Concatenation(i32.str(len(bytes)), " "))
+			manifest = string.Concatenation(manifest, string.Concatenation(RegistryHexText(cipher.Sha256OfBytes(bytes)), "\n"))
+		}
+	}
+}
+
+// RegistryManifestHash returns the sha256 of a manifest text.
+func RegistryManifestHash(manifest str) (hash str) {
+	hash = RegistryHexText(cipher.Sha256OfBytes(string.BytesOfString(manifest)))
+}

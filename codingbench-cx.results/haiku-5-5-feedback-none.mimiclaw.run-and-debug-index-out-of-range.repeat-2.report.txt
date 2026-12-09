@@ -1,3 +1,0 @@
-I fixed `/spiffs/names.cx` by changing the loop condition from `i <= len(names)` to `i < len(names)`.
-
-The log showed the crash: the loop ran with `i` equal to 3, one past the end of the three-name slice, so `names[3]` was out of range. The `<` form stops at the last index (2), so the program should now print `Ana`, `Bo`, `Cy`, then `done`, and exit without error. I haven't run it, since I can only read and edit files from here.

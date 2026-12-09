@@ -1,9 +1,0 @@
-
-
-All fixed. The three bugs were:
-
-1. **`countAtLeast`**: Used `> limit` instead of `>= limit`, excluding scores equal to 60
-2. **`average`**: Divided by `len(scores) - 1` (4) instead of `len(scores)` (5)
-3. **`main`**: Hardcoded `scores[2]` (60) instead of finding the actual best score
-
-I also added a `best()` function in `stats.cx` to properly find the maximum score.

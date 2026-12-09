@@ -1,5 +1,0 @@
-Fixed. The bug was `rest = minutes % 100` instead of `% 60`.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

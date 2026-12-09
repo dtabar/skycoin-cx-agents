@@ -1,8 +1,0 @@
-package main
-
-// The model settings of mimi_config.h for the anthropic provider with the
-// build-time defaults: the model a request names, the most tokens a reply
-// may hold and the URL of the messages endpoint.
-var MimiModelIdentifierName AgentModelIdentifierName = AgentModelIdentifierName{AgentModelIdentifierNameStr: "claude-opus-4-5"}
-var MimiModelReplyTokenMaximumCount i32 = 4096
-var MimiModelEndpointUrl AgentModelEndpointUrl = AgentModelEndpointUrl{AgentModelEndpointUrlStr: "https://api.anthropic.com/v1/messages"}

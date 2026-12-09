@@ -1,2 +1,0 @@
-Stub 3993496507ec: the tools returned 1 result(s):
-OK: wrote 716 bytes to /spiffs/errors.cx

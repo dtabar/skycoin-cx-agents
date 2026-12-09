@@ -1,8 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=397
-I created `/spiffs/errors.cx`. It reads `log.txt` from the folder it runs in with `os.ReadAllText`, then prints each line containing "ERROR" as `<line number>: <line>`, followed by `errors: N`.
-
-I ran it against `/spiffs/log.txt`. It printed `2: ERROR disk full`, `5: ERROR timeout`, and `errors: 2`. Both checks pass.
-
-If the file can't be read, the script prints `errors: 0` rather than failing.

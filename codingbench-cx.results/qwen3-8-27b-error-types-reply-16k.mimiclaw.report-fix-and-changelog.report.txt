@@ -1,7 +1,0 @@
-
-
-Fixed. The loop in `average` started at index 1, skipping the first value; it now starts at 0. The program prints "average 5".
-
-CHANGED: /spiffs/lib/math.cx, /spiffs/CHANGELOG.txt
-TESTS: ran
-RESULT: pass

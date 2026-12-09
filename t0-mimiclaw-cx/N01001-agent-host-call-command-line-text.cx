@@ -1,7 +1,0 @@
-package main
-
-// AgentHostCallCommandLineText is a command the port runs on the host,
-// backendstore or the code tool command.
-type AgentHostCallCommandLineText struct {
-	AgentHostCallCommandLineTextStr str
-}

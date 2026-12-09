@@ -1,9 +1,0 @@
-I wrote `/spiffs/sum.cx`. I couldn't compile or run it because I have no `cx` runner here, so it's untested.
-
-The script:
-- Reads `scores.csv` from the current folder with `os.ReadAllText` and prints an error line if the file can't be read.
-- Skips the header line, then splits the rest on newlines. It ignores blank lines and trims whitespace around names and numbers.
-- Parses each points value with `string.ParseDecimalI64` and adds it to that name's running total. Names are kept in order of first appearance.
-- Prints one `NAME TOTAL` line per name, then `total T` with the sum of all points.
-
-It assumes `string.ParseDecimalI64` returns a single i64, as the reference describes. If it returns a second value, the call will need adjusting.

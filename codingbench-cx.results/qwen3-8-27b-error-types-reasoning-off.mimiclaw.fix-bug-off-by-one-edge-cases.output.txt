@@ -1,4 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=291
-Fixed. The old loop went only to `len(values) - 1`, missing the final element's comparison (so the trailing `{7,7,7,7}` run read as 3), and it started `best`/`run` at 1, so an empty list wrongly reported 1. Now the loop covers every index, and `best` starts at 0. Output is now `3, 4, 1, 0`.

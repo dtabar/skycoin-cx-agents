@@ -8,17 +8,14 @@ Cost: $0.0008 from the usage of the replies
 | Task | Tier | Category | Network tag | Agent | Run | Solved | Model turns | Tool calls | Bytes sent | Bytes received | Tokens in | Tokens out | Encode ms | Decode ms | Network ms | Other ms | Wall time | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | write-program-hello | easy | write-program | no | femtoclaw | 1 | yes | 2 | 1 | 17695 | 3130 | 373 | 396 | 16.511 | 12.874 | 3250.429 | 353.633 | 3.8 s |  |
-| write-program-hello | easy | write-program | no | mimiclaw | 1 | yes | 3 | 3 | 23241 | 5433 | 889 | 675 | 22.602 | 25.353 | 4511.581 | 471.403 | 5.2 s |  |
 
 | Agent | all | easy | medium | hard | write-program | fix-bug | run-and-debug | organize-files | follow-instructions |
 |---|---|---|---|---|---|---|---|---|---|
 | femtoclaw | 1 of 1 | 1 of 1 | 0 of 0 | 0 of 0 | 1 of 1 | 0 of 0 | 0 of 0 | 0 of 0 | 0 of 0 |
-| mimiclaw | 1 of 1 | 1 of 1 | 0 of 0 | 0 of 0 | 1 of 1 | 0 of 0 | 0 of 0 | 0 of 0 | 0 of 0 |
 
 zclaw is not run: it has no file tools.
 
 summary femtoclaw: solved 1 of 1 tasks; easy 1 of 1, medium 0 of 0, hard 0 of 0; write-program 1 of 1, fix-bug 0 of 0, run-and-debug 0 of 0, organize-files 0 of 0, follow-instructions 0 of 0
-summary mimiclaw: solved 1 of 1 tasks; easy 1 of 1, medium 0 of 0, hard 0 of 0; write-program 1 of 1, fix-bug 0 of 0, run-and-debug 0 of 0, organize-files 0 of 0, follow-instructions 0 of 0
 
 ## Metrics per harness
 
@@ -38,10 +35,6 @@ This section shows what each harness measured on each task. It is written by `co
 | claude-haiku-5-5 | femtoclaw | cx-old-loop | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
 | claude-haiku-5-5 | femtoclaw | cx-wasm | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
 | claude-haiku-5-5 | femtoclaw | cx-old-loop (record) | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
-| claude-haiku-5-5 | mimiclaw | c-reference | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
-| claude-haiku-5-5 | mimiclaw | cx-old-loop | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
-| claude-haiku-5-5 | mimiclaw | cx-wasm | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
-| claude-haiku-5-5 | mimiclaw | cx-old-loop (record) | 1 of 1 | 100% | 1 of 1 | 0 of 0 | 0 of 0 |
 
 ### Totals per agent, harness and network tag
 
@@ -55,14 +48,6 @@ This section shows what each harness measured on each task. It is written by `co
 | femtoclaw | cx-wasm | no | 1 | 2 | 373 | 396 | 93.000 | 76.000 | 10.000 | 307.000 | 138.000 | 317.000 |
 | femtoclaw | cx-old-loop (record) | yes | 0 | | | | | | | | | |
 | femtoclaw | cx-old-loop (record) | no | 1 | 2 | 373 | 396 | 16.511 | 12.874 | 3250.429 | 383.018 | 353.633 | 3633.447 |
-| mimiclaw | c-reference | yes | 0 | | | | | | | | | |
-| mimiclaw | c-reference | no | 1 | 3 | 889 | 675 | 0.370 | 0.136 | 19.901 | 13.682 | 13.176 | 33.583 |
-| mimiclaw | cx-old-loop | yes | 0 | | | | | | | | | |
-| mimiclaw | cx-old-loop | no | 1 | 3 | 889 | 675 | 27.233 | 23.787 | 2.195 | 75.135 | 24.115 | 77.330 |
-| mimiclaw | cx-wasm | yes | 0 | | | | | | | | | |
-| mimiclaw | cx-wasm | no | 1 | 3 | 889 | 675 | 145.000 | 137.000 | 9.000 | 455.000 | 173.000 | 464.000 |
-| mimiclaw | cx-old-loop (record) | yes | 0 | | | | | | | | | |
-| mimiclaw | cx-old-loop (record) | no | 1 | 3 | 889 | 675 | 22.602 | 25.353 | 4511.581 | 519.358 | 471.403 | 5030.939 |
 
 ### Per task, agent, run and harness
 
@@ -72,7 +57,3 @@ This section shows what each harness measured on each task. It is written by `co
 | write-program-hello | no | femtoclaw | 1 | cx-old-loop | yes | 2 | 373 | 396 | 17.135 | 12.492 | 1.755 | 47.107 | 17.480 | 48.862 |
 | write-program-hello | no | femtoclaw | 1 | cx-wasm | yes | 2 | 373 | 396 | 93.000 | 76.000 | 10.000 | 307.000 | 138.000 | 317.000 |
 | write-program-hello | no | femtoclaw | 1 | cx-old-loop (record) | yes | 2 | 373 | 396 | 16.511 | 12.874 | 3250.429 | 383.018 | 353.633 | 3633.447 |
-| write-program-hello | no | mimiclaw | 1 | c-reference | yes | 3 | 889 | 675 | 0.370 | 0.136 | 19.901 | 13.682 | 13.176 | 33.583 |
-| write-program-hello | no | mimiclaw | 1 | cx-old-loop | yes | 3 | 889 | 675 | 27.233 | 23.787 | 2.195 | 75.135 | 24.115 | 77.330 |
-| write-program-hello | no | mimiclaw | 1 | cx-wasm | yes | 3 | 889 | 675 | 145.000 | 137.000 | 9.000 | 455.000 | 173.000 | 464.000 |
-| write-program-hello | no | mimiclaw | 1 | cx-old-loop (record) | yes | 3 | 889 | 675 | 22.602 | 25.353 | 4511.581 | 519.358 | 471.403 | 5030.939 |

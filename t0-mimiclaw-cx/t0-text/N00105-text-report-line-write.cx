@@ -1,8 +1,0 @@
-package texts
-
-// ReportLineWrite adds line to the port report, where the agent reports
-// what C passes over without a word.
-func ReportLineWrite(state *State, line str) {
-	state.reportLines = append(state.reportLines, line)
-	reportLinesWrite(state)
-}

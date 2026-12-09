@@ -1,1 +1,0 @@
-Done. I created /spiffs/app.cx with the message "app ready" (instead of "TEMPLATE"), and template.cx is left unchanged.

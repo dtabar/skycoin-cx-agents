@@ -1,2 +1,0 @@
-Stub be6ac86f67c2: the tools returned 1 result(s):
-OK: wrote 879 bytes to /spiffs/dice.cx

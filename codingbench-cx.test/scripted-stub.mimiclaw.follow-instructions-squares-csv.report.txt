@@ -1,2 +1,0 @@
-Stub 37a06a8b518f: the tools returned 1 result(s):
-OK: wrote 235 bytes to /spiffs/squares.cx

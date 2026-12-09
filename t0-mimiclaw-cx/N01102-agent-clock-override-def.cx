@@ -1,7 +1,0 @@
-package main
-
-// AgentClockOverrideDef is one value of ++clock-override-file, a unix time
-// the clock host call returns in place of the clock.
-type AgentClockOverrideDef struct {
-	unixSeconds i64
-}

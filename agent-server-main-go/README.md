@@ -1,7 +1,7 @@
 # agent-server
 
 `agent-server` runs cx-agent, the default agent, and the reference agents
-femtoclaw, mimiclaw and zclaw in sandboxes. It is the only program that starts cx and tool processes and the
+femtoclaw and zclaw in sandboxes. It is the only program that starts cx and tool processes and the
 only one that reads model keys. `agent-server-cli` and the web GUI are two
 clients of its HTTP API, and every GUI operation is a CLI command too.
 
@@ -17,7 +17,7 @@ make cx server                       # cx at the pinned version, the server with
 build/agent-server/agent-server &    # prints the GUI address with the token
 C=build/agent-server/agent-server-cli
 $C sandbox create work               # a folder for the agent, its /spiffs
-# the agent is cx-agent unless -agent names femtoclaw, mimiclaw or zclaw
+# the agent is cx-agent unless -agent names femtoclaw or zclaw
 $C run start -sandbox work -follow \
   -message '[[tool write_file {"path":"/spiffs/a.txt","content":"one\ntwo\n"}]]'
 $C run list                          # the run id, r-...
@@ -154,4 +154,4 @@ SSH tunnel). The GUI is served at `/` and takes the token from
   `policy_refused`, at sandbox create and at run start, because the server
   could not enforce it.
 - zclaw keeps its memory in RAM, so its turns do not carry over between
-  processes; femtoclaw and mimiclaw keep the conversation in spiffs/.
+  processes; femtoclaw keeps the conversation in spiffs/

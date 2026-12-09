@@ -1,2 +1,0 @@
-Stub f641fdca923c: the tools returned 1 result(s):
-OK: wrote 1300 bytes to /spiffs/sum.cx

@@ -1,1 +1,0 @@
-Renamed `gCount` to `gTotal` in both files and verified it runs correctly, printing `20`.

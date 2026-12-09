@@ -1,6 +1,0 @@
-Stub 261a71ef7e60: the tools returned 3 result(s):
-OK: edited /spiffs/stats.cx (replaced 17 bytes with 18 bytes)
----
-OK: edited /spiffs/stats.cx (replaced 36 bytes with 171 bytes)
----
-OK: edited /spiffs/main.cx (replaced 18 bytes with 21 bytes)

@@ -1,3 +1,0 @@
-I created `/spiffs/table.cx`. It runs with exit code 0 and prints exactly the ten lines you specified, from `" 1 |   1"` through `"10 | 100"`.
-
-The program loops over n from 1 to 10. It right-aligns n and n*n using a small `padLeft` helper that adds spaces on the left. The source never contains the literal 100.

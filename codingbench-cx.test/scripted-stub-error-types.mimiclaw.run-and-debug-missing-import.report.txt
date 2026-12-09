@@ -1,2 +1,0 @@
-Stub 1eb87e67ab7b: the tools returned 1 result(s):
-OK: wrote 243 bytes to /spiffs/report.cx

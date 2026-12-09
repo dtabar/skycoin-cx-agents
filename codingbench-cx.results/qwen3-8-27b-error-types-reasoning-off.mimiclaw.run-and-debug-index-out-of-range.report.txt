@@ -1,9 +1,0 @@
-Fixed. The bug was an off-by-one: the loop condition `i <= len(names)` let `i` reach 3, indexing `names[3]` (out of range). I changed it to `i < len(names)`.
-
-Now it runs cleanly, printing each name once followed by `done`:
-```
-Ana
-Bo
-Cy
-done
-```

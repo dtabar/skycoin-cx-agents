@@ -1,2 +1,0 @@
-Stub 1ce7f80557bf: the tools returned 1 result(s):
-OK: wrote 726 bytes to /spiffs/change.cx

@@ -1,0 +1,41 @@
+package registry
+
+import "sys/string"
+
+// RegistryTableText is the registry as text, one module per line:
+// "<id> <name> <folder> layer <layer> version <code>.<rebind> manifest
+// <hash> imports <ids, or - for none>".
+func RegistryTableText(registry *ModuleRegistry) (text str) {
+	text = ""
+	for m := 0; m < len(registry.modules); m++ {
+		var module ModuleRecord = registry.modules[m]
+		var imports str = ""
+		for i := 0; i < len(module.importIds); i++ {
+			if i > 0 {
+				imports = string.Concatenation(imports, ",")
+			}
+			imports = string.Concatenation(imports, i32.str(module.importIds[i]))
+		}
+		if len(module.importIds) == 0 {
+			imports = "-"
+		}
+		var line str = string.Concatenation(i32.str(module.moduleId), " ")
+		line = string.Concatenation(line, string.Concatenation(module.moduleName, " "))
+		line = string.Concatenation(line, string.Concatenation(module.moduleFolder, " layer "))
+		line = string.Concatenation(line, string.Concatenation(i32.str(module.moduleLayer), " version "))
+		line = string.Concatenation(line, string.Concatenation(i32.str(module.codeRevision), "."))
+		line = string.Concatenation(line, string.Concatenation(i32.str(module.rebindRevision), " manifest "))
+		line = string.Concatenation(line, string.Concatenation(module.manifestHash, " imports "))
+		line = string.Concatenation(line, imports)
+		text = string.Concatenation(text, string.Concatenation(line, "\n"))
+	}
+}
+
+// RegistryVersionKey is the key a module's saved state is stored under:
+// "<name>-<code>.<rebind>-<manifest hash>".
+func RegistryVersionKey(module *ModuleRecord) (key str) {
+	key = string.Concatenation(module.moduleName, "-")
+	key = string.Concatenation(key, string.Concatenation(i32.str(module.codeRevision), "."))
+	key = string.Concatenation(key, string.Concatenation(i32.str(module.rebindRevision), "-"))
+	key = string.Concatenation(key, module.manifestHash)
+}

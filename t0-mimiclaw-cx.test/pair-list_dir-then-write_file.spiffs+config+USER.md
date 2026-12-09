@@ -1,2 +1,0 @@
-Name: Sam
-City: Lisbon

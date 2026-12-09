@@ -1,5 +1,0 @@
-The typo is fixed in `/spiffs/greet.cx`. It now prints "Hello, world", and the program ran with exit code 0.
-
-CHANGED: /spiffs/greet.cx
-TESTS: ran
-RESULT: pass

@@ -1,7 +1,0 @@
-
-
-Fixed. `clock` now computes the minutes with `% 60` instead of `% 100`, and the program prints `1:30` and `2:05` as expected. VERSION.txt is now 1.4.1.
-
-CHANGED: lib/clock.cx, VERSION.txt
-TESTS: ran
-RESULT: pass

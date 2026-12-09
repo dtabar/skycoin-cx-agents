@@ -1,8 +1,0 @@
-I created `/spiffs/fizzbuzz.cx` and verified its contents. It loops from 1 to 15 and prints:
-
-- `FizzBuzz` when the number is divisible by both 3 and 5 (checked first)
-- `Fizz` when divisible by 3
-- `Buzz` when divisible by 5
-- the number itself otherwise
-
-I haven't run it, since I don't have a tool that executes `.cx` files. The syntax is C-like, and I assumed `print` and `for` loops are supported by your `.cx` runtime. If the interpreter uses different syntax, let me know and I'll adjust the file.

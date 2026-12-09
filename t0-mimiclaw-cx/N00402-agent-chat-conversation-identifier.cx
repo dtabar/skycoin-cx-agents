@@ -1,7 +1,0 @@
-package main
-
-// AgentChatConversationIdentifier is the chat id of a conversation, which
-// also names its session file.
-type AgentChatConversationIdentifier struct {
-	AgentChatConversationIdentifierStr str
-}

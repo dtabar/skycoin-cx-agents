@@ -1,7 +1,0 @@
-package main
-
-// AgentBuiltinToolInputSchemaJsonText is the JSON schema of the input of a
-// tool, compact, so cJSON prints it back unchanged.
-type AgentBuiltinToolInputSchemaJsonText struct {
-	AgentBuiltinToolInputSchemaJsonTextStr str
-}

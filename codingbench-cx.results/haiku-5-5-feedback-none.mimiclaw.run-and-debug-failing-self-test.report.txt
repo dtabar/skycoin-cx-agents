@@ -1,8 +1,0 @@
-I changed the formula in `/spiffs/convert.cx` from `celsius * 5 / 9 + 32` to `celsius * 9 / 5 + 32`.
-
-I checked the three cases by hand, and each gives the expected value:
-- `fahrenheit(0)` gives 32.
-- `fahrenheit(100)` gives 212.
-- `fahrenheit(-40)` gives -40. Integer division truncates toward zero, but `-360 / 5` is exact, so there is no rounding issue.
-
-I can't run `cx` from here, so `/spiffs/run.log` still holds the old output. To confirm, run `cx convert.cx` on the device. All three lines should print PASS. The checks in `main` are unchanged.

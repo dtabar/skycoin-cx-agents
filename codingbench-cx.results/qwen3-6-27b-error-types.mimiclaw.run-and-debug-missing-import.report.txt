@@ -1,8 +1,0 @@
-
-
-Fixed! The issue was a missing `import "sys/string"`. The program now runs and prints:
-
-```
-items 3
-last pear
-```

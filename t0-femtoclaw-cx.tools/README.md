@@ -2,12 +2,8 @@
 
 A port of the agent core of
 [manjunathshiva/femtoclaw](https://github.com/manjunathshiva/femtoclaw) at
-commit `389effb450e4db2d2806af5c78010f4b38c114ad` to CX. femtoclaw is MIT
-licensed; its license is in [femtoclaw-c/LICENSE](../femtoclaw-c/LICENSE)
-and covers the upstream files and the port, which is a derivative work.
-femtoclaw is forked from [memovai/mimiclaw](https://github.com/memovai/mimiclaw),
-also MIT, whose notice is kept in
-[femtoclaw-c/LICENSE-mimiclaw](../femtoclaw-c/LICENSE-mimiclaw).
+commit `389effb450e4db2d2806af5c78010f4b38c114ad` to CX. femtoclaw is forked
+from [memovai/mimiclaw](https://github.com/memovai/mimiclaw).
 
 - [`femtoclaw-c/`](../femtoclaw-c) holds the C reference the host harness compiles: the
   upstream files of that commit, and on top of them the date patch, a new
@@ -102,7 +98,7 @@ what each file holds.
 | tools/tool_registry.c : tool_registry_execute; tools/tool_files.c; tools/tool_get_time.c; tools/tool_send_message.c; harness.c : tool stubs | N023 agent-builtin-tool-call-run-system-update |
 | agent/agent_loop.c : the end of a turn; memory/session_mgr.c : session_append | N024 agent-chat-turn-end-system-update |
 | main/femto.c : app_main; agent/agent_loop.c : agent_loop_task | N025 agent-main |
-| cJSON and date_format.h, shared with mimiclaw and zclaw | the t0-text and t0-date modules |
+| cJSON and date_format.h, shared with zclaw | the t0-text and t0-date modules |
 
 ## Running the port
 

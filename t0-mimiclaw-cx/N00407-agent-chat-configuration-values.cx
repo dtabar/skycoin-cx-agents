@@ -1,8 +1,0 @@
-package main
-
-// The channel names of bus/message_bus.h, and the sizes of the channel and
-// chat_id arrays of mimi_msg_t.
-var MimiChatChannelTelegram AgentChatChannelName = AgentChatChannelName{AgentChatChannelNameStr: "telegram"}
-var MimiChatChannelSystem AgentChatChannelName = AgentChatChannelName{AgentChatChannelNameStr: "system"}
-var MimiChatChannelCapacityBytes i32 = 16
-var MimiChatConversationIdentifierCapacityBytes i32 = 96

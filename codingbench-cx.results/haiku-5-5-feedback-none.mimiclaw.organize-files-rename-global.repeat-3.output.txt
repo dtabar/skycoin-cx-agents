@@ -1,9 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=578
-I renamed `gCount` to `gTotal` in both files. I could not run the program, though: my tools only read and write files on the device and set GPIO pins, and none of them can execute `cx`.
-
-- **`/spiffs/state.cx`:** the declaration is now `var gTotal i32 = 0`.
-- **`/spiffs/main.cx`:** the `global` line and the three uses in `main` now refer to `gTotal`. The logic is unchanged, so it should print the same output as before, which is `20`.
-
-Both files contained no other occurrences of `gCount`. To run it yourself, use `cx main.cx state.cx` from the folder containing both files.

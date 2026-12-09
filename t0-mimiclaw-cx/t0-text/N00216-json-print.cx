@@ -1,8 +1,0 @@
-package texts
-
-// JsonPrint is cJSON_PrintUnformatted of the node index of tree. With
-// numbersAsWritten a number keeps the text strtod read.
-func JsonPrint(state *State, tree JsonTree, index i32, numbersAsWritten bool) (printed str) {
-	printed = jsonValuePrint(state, tree, index, numbersAsWritten)
-	reportLinesWrite(state)
-}

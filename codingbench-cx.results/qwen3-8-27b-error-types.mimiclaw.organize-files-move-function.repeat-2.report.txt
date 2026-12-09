@@ -1,8 +1,0 @@
-
-
-Done. I moved the `greeting` function from `main.cx` into a new file `/spiffs/util.cx`:
-
-- **util.cx** — now defines `greeting(name str) (text str)` with its `sys/string` import.
-- **main.cx** — no longer defines `greeting`; it just calls it in `main()`.
-
-Verified: `cx main.cx util.cx` compiles and prints the same output as before (`Welcome, Ana`), and all task checks pass.

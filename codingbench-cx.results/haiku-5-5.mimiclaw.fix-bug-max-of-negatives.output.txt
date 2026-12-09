@@ -1,6 +1,0 @@
---- outbound channel=telegram chat_id=1 bytes=22
-🐱mimi is working...
---- outbound channel=telegram chat_id=1 bytes=476
-I fixed `largest` in `/spiffs/max.cx`. The function started with `max = 0`, so any list whose values were all negative kept that 0 as its result. It now starts from the first element, `max = values[0]`, and the loop begins at index 1.
-
-For the list -8, -2, -5 the function now returns -2. Because it starts from the first element, it works for any non-empty list, including lists with all negative values. I haven't compiled or run the file, since I only have file tools here.

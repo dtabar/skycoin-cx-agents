@@ -1,5 +1,0 @@
-Fixed it. The files are `a.cx`, `b.cx`, and `c.cx`.
-
-The problem was in `c.cx` — the function `three()` ended with an incomplete expression `r = 3 +` (a dangling operator). I changed it to `r = 3`.
-
-Now `cx src/a.cx src/b.cx src/c.cx` compiles and prints **6**.

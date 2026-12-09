@@ -1,3 +1,0 @@
-I created `/spiffs/fizzbuzz.cx` and ran it. It exits with code 0 and prints 1 through 15 one per line, with Fizz, Buzz and FizzBuzz where they belong.
-
-The program checks for multiples of 15 first, then 3, then 5, and prints the number otherwise.

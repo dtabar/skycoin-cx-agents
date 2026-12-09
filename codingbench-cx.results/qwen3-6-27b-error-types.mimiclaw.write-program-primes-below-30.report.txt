@@ -1,5 +1,0 @@
-
-
-The program is created and working. It computes the primes using a simple trial division method and prints them on one line:
-
-**2 3 5 7 11 13 17 19 23 29**

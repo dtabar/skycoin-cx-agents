@@ -1,1 +1,0 @@
-date: the HTTP Date 'garbage' is not an IMF-fixdate: it has 7 bytes, an IMF-fixdate has 29

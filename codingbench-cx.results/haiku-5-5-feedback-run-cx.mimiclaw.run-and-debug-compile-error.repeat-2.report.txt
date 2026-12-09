@@ -1,8 +1,0 @@
-The cause was a typo in `/spiffs/main.cx` line 8: `nmae` instead of `name`. The compiler reported it as an undefined identifier, and the second error ("expected input argument of type 'str'") came from the same bad reference.
-
-I changed `nmae` to `name`. The program now compiles and prints:
-
-```
-sensor ready
-sensor stopped
-```

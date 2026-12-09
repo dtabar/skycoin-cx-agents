@@ -1,8 +1,0 @@
-package main
-
-// AgentBuiltinToolCallInputEchoJsonText is the input of one tool call as the
-// reply parse prints it from its tool_use block, or "" when the block had
-// none. It goes back unchanged in the next request and to the code tools.
-type AgentBuiltinToolCallInputEchoJsonText struct {
-	AgentBuiltinToolCallInputEchoJsonTextStr str
-}

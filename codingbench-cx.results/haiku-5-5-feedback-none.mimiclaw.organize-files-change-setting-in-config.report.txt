@@ -1,7 +1,0 @@
-I changed `Limit` to 5 in `/spiffs/config.cx`, and moved `global Limit` onto its own line in `/spiffs/count.cx`. I can't run `cx count.cx config.cx` because I have no tool to execute programs. I can only read and write files on SPIFFS and control GPIO pins.
-
-The program should print 1 through 5, one per line, when you run it on the device:
-
-```
-cx count.cx config.cx
-```

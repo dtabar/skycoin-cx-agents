@@ -1,6 +1,6 @@
 #!/bin/sh
 # run.sh AGENT [++arguments] runs cx-tui with the micro agent AGENT
-# (femtoclaw, mimiclaw, zclaw or cx-agent) in this terminal. It puts the agent's port,
+# (femtoclaw, zclaw or cx-agent) in this terminal. It puts the agent's port,
 # the TUI files and the TUI overrides of t0-cxtui-cx.AGENT in one folder under
 # build/cxtui, with the spiffs/ folder the agent writes into, and runs cx there.
 # Live by default, the model requests go through backendstore post to BACKEND
@@ -9,7 +9,7 @@
 # model address from the tape, because the agent compares it with each request.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
-agent=${1:?usage: run.sh femtoclaw|mimiclaw|zclaw|cx-agent [++arguments]}
+agent=${1:?usage: run.sh femtoclaw|zclaw|cx-agent [++arguments]}
 shift
 [ -d "$root/t0-cxtui-cx.$agent" ] || { echo "run.sh: no agent $agent" >&2; exit 2; }
 build=$root/build/microagents

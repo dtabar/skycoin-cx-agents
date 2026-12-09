@@ -1,6 +1,0 @@
-The bug was a typo: line 8 used `nmae` instead of the variable `name`, which caused the compiler error. Fixed it, and the program now prints:
-
-```
-sensor ready
-sensor stopped
-```

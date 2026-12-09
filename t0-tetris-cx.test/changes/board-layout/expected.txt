@@ -1,0 +1,4 @@
+result loaded
+output reference
+affected main input render board
+versions registry=1.0 pieces=1.0 board=2.0 input=1.1 render=1.1 main=1.1
