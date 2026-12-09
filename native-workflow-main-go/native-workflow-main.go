@@ -128,7 +128,7 @@ func AgentInputsCopy(SourceDirectory, SandboxDirectory string) error {
 	if Failure != nil {
 		return Failure
 	}
-	defer Root.Close()
+	defer func() { _ = Root.Close() }()
 	Paths := []string{}
 	Failure = fs.WalkDir(Root.FS(), ".", func(Relative string, Entry fs.DirEntry, Failure error) error {
 		if Failure != nil {
@@ -168,16 +168,16 @@ func AgentInputsCopy(SourceDirectory, SandboxDirectory string) error {
 		}
 		Opened, Failure := Input.Stat()
 		if Failure != nil || !Opened.Mode().IsRegular() {
-			Input.Close()
+			_ = Input.Close()
 			return fmt.Errorf("input changed or is not a regular file: %s", Relative)
 		}
 		Output, Failure := os.OpenFile(Destination, os.O_WRONLY|os.O_CREATE|os.O_EXCL, 0600)
 		if Failure != nil {
-			Input.Close()
+			_ = Input.Close()
 			return Failure
 		}
 		_, Failure = io.Copy(Output, Input)
-		Input.Close()
+		_ = Input.Close()
 		CloseFailure := Output.Close()
 		if Failure != nil {
 			return Failure
@@ -330,7 +330,7 @@ func AgentRoleRun(Context context.Context, Options AgentRoleOptionsDef) (ExitCod
 	if Failure != nil {
 		return ExitCode, Failure
 	}
-	defer BackendLog.Close()
+	defer func() { _ = BackendLog.Close() }()
 	Backend, Failure := AgentCommandStart(BackendPath, []string{"serve", "-memo=false", "-provider", Options.Provider, "-upstream", Options.Upstream, "-model", Options.Model, "-api-key-env", "CX_WORKFLOW_PROVIDER_KEY", "-max-tokens", fmt.Sprint(Options.MaxTokens), "-listen", "127.0.0.1:0", "-address-file", filepath.Join(Work, "backend.address")}, BackendEnvironment, Work, BackendLog, BackendLog)
 	if Failure != nil {
 		return ExitCode, Failure
@@ -350,12 +350,12 @@ func AgentRoleRun(Context context.Context, Options AgentRoleOptionsDef) (ExitCod
 	if Failure != nil {
 		return ExitCode, Failure
 	}
-	defer Output.Close()
+	defer func() { _ = Output.Close() }()
 	ErrorOutput, Failure := os.OpenFile(filepath.Join(Work, "stderr.txt"), os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0600)
 	if Failure != nil {
 		return ExitCode, Failure
 	}
-	defer ErrorOutput.Close()
+	defer func() { _ = ErrorOutput.Close() }()
 	AgentContext, Cancel := context.WithTimeout(Context, time.Duration(Options.TimeoutSeconds*float64(time.Second)))
 	defer Cancel()
 	Agent, Failure := AgentCommandStart(RuntimePath, Arguments, Environment, Work, Output, ErrorOutput)

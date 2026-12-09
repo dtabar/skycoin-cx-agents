@@ -71,7 +71,7 @@ func AgentTestProxyStopped(Test *testing.T, Work string) {
 	}
 	Connection, Failure := net.DialTimeout("tcp", Address.Host, time.Second)
 	if Failure == nil {
-		Connection.Close()
+		_ = Connection.Close()
 		Test.Error("proxy is still accepting connections")
 	}
 }
@@ -290,7 +290,7 @@ func TestAgentDescendantsStopped(Test *testing.T) {
 	if Failure != nil {
 		Test.Fatal(Failure)
 	}
-	defer Output.Close()
+	defer func() { _ = Output.Close() }()
 	Running, Failure := AgentCommandStart("/bin/sh", []string{"-c", "(trap '' TERM; sleep 1; echo leaked > survivor) & echo ready > ready; wait"}, AgentEnvironmentRead(), Root, Output, Output)
 	if Failure != nil {
 		Test.Fatal(Failure)
